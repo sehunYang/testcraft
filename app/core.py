@@ -760,6 +760,10 @@ def import_cards(raw):
         for col,k in COLS.items():
             v = row[col-1]
             c[k] = '' if v is None or (isinstance(v,str) and v.startswith('#')) else v
+        if c.get('points') not in ('',None):     # 엑셀의 배점 표기(4.0)는 저장값(4)으로 되돌린다(2026-11-30)
+            from decimal import Decimal, InvalidOperation
+            try: c['points']=f"{Decimal(str(c['points']).strip()).normalize():f}"
+            except InvalidOperation: pass
         for label,k in [('내용 영역','concepts'),('해설','explanation'),('모범 답안','model_answer'),('채점 기준','rubric'),('답안 조건','conditions')]:
             if label in headers:
                 c[k] = row[headers[label]-1] or ''
@@ -857,6 +861,9 @@ def export_xlsx(cards, path):
             for col,k in columns.items():
                 value = c.get(k,'')
                 if k in ('ai_requested','labels_initialized','image_text_none','partial_credit'): value='Yes' if value else 'No'
+                if k=='points':                       # 배점은 소수 한 자리로 보인다(2026-11-30, 저장값은 그대로)
+                    from tools.gen import score_text
+                    value=score_text(value)
                 if k=='image_labels': value=json.dumps(value or [],ensure_ascii=False)
                 if k=='material_request_kinds': value=json.dumps(value or [],ensure_ascii=False)
                 if k=='materials':

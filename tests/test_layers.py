@@ -48,6 +48,17 @@ class LayerTests(unittest.TestCase):
         c=image_card('mixed');svg='<svg viewBox="0 0 1000 640"><g id="geometry"><g data-element="floor"/></g><g id="illustration"><g data-element="ball"/></g></svg>'
         images.validate_mode_layers(svg,'mixed',c)
         with self.assertRaises(ValueError):images.validate_mode_layers(svg.replace('data-element="ball"','data-element="floor"'),'mixed',c)
+    def test_text_edit_after_figure_needs_plan_check_not_a_new_figure(self):
+        """2026-11-27: 선지 글자만 고친 3번이 '그림을 다시 만들라'며 출력이 막혔다. 계획을 다시 확인하면 기존 그림을 확정할 수 있어야 한다."""
+        c=image_card();c['labels_initialized']=True
+        e=core.save_exam(dict(id=core.uid(),title='시험',subject='12역학',cards=[c],exports=[],revision=0,card_approval={'digest':core.cards_digest([c])}))
+        buf=io.BytesIO();Image.new('RGB',(1000,640),'white').save(buf,'PNG')
+        c['image']=server.make_image(e['id'],c,buf.getvalue());server.finalize_image(e['id'],c)
+        c['choices']=c['choices'].replace('①','① 고친')                          # 문항 글을 고친다
+        self.assertNotEqual(c['image']['context'],core.image_context(c))
+        c['image_plan_approval']={'context':core.image_plan_context(c)}            # 교사가 제작 계획을 다시 확인
+        server.finalize_image(e['id'],c)
+        self.assertEqual(c['image']['context'],core.image_context(c));self.assertTrue(c['image']['approved'])
     def test_label_edit_preserves_card_approval_but_invalidates_final(self):
         c=image_card();digest=core.cards_digest([c]);before=core.image_final_digest(c)
         c['image_labels']=[dict(id=core.uid(),kind='physics',text='v_0',x=100,y=100,size=28,rotation=0)];c['labels_initialized']=True

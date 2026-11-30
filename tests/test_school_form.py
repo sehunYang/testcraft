@@ -24,8 +24,15 @@ def printed(records,**kw):
         hml=gen.build(str(core.TEMPLATE),str(Path(tmp)/'t.hml'),tmp,title='제목',records=records,**kw)
     return hml,ET.fromstring(hml.split('?>',1)[1])
 
+def _visible(node):
+    """인쇄되는 글자: 묶음 빈칸(NBSPACE)은 띄어쓰기로 읽는다."""
+    out=node.text or ''
+    for child in node:
+        out+=(' ' if child.tag=='NBSPACE' else _visible(child))+(child.tail or '')
+    return out
+
 def lines(root):
-    return [''.join(p.itertext()).replace('∼','~') for p in root.find('BODY/SECTION').findall('P')]
+    return [_visible(p).replace('∼','~') for p in root.find('BODY/SECTION').findall('P')]
 
 class PaperLayoutTests(unittest.TestCase):
     def test_paper_is_b4_two_columns_with_school_and_subject_in_the_header(self):
@@ -53,8 +60,8 @@ class PaperLayoutTests(unittest.TestCase):
         a=choice(1,data_kind='text',material='자료 글');b=choice(2,stem='상황 설명.',data_kind='text',material='자료 글')
         _,root=printed(server.cards_to_records([a,b]))
         section=[x for x in lines(root) if x.strip()]
-        i=next(k for k,x in enumerate(section) if x.startswith('1.'));self.assertIn('옳은 것은? [50점]',section[i]);self.assertIn('자료 글',section[i+1])
-        j=next(k for k,x in enumerate(section) if x.startswith('2.'));self.assertIn('상황 설명.',section[j]);self.assertIn('자료 글',section[j+1]);self.assertIn('옳은 것은? [50점]',section[j+2])
+        i=next(k for k,x in enumerate(section) if x.startswith('1.'));self.assertIn('옳은 것은? [50.0점]',section[i]);self.assertIn('자료 글',section[i+1])
+        j=next(k for k,x in enumerate(section) if x.startswith('2.'));self.assertIn('상황 설명.',section[j]);self.assertIn('자료 글',section[j+1]);self.assertIn('옳은 것은? [50.0점]',section[j+2])
 
     def test_bogi_box_grows_with_statements_and_short_four_share_rows(self):
         for n in (2,3,4,5):
@@ -151,7 +158,11 @@ class LineBreakTests(unittest.TestCase):
         return [(''.join(p[1] for t in line for p in t['parts']),pct) for line,pct in gen._lay_out(tokens,gen.CS_BODY,width,width,0)]
 
     def test_paragraphs_break_at_words_not_inside_them(self):
-        self.assertIn('BreakNonLatinWord="false"',gen.HEAD);self.assertNotIn('BreakNonLatinWord="true"',gen.HEAD)
+        self.assertIn('BreakNonLatinWord="false"',gen.HEAD)   # "false" = 어절(HWPX 이름은 BREAK_WORD)
+        # 글자 단위("true")는 '바탕글' 스타일의 정의 하나뿐이다. 학교 양식과 같아야 붙여 넣어도 문단의 어절 설정이 남는다(2026-11-30).
+        self.assertEqual(gen.HEAD.count('BreakNonLatinWord="true"'),1)
+        self.assertRegex(gen.HEAD,rf'<STYLE [^>]*Id="0"[^>]*Name="바탕글"[^>]*ParaShape="{gen.PS_STYLE_BASE}"')
+        self.assertEqual(gen.PARAS[gen.PS_STYLE_BASE].get('BreakNonLatinWord'),'true')
 
     def test_a_word_barely_over_squeezes_the_line(self):
         # 넷째 어절이 한 줄을 조금만 넘친다: 어절을 끌어와 자간을 줄인다.
@@ -195,7 +206,7 @@ class QuestionWordingTests(unittest.TestCase):
         c=choice(1,question='다음은 갑과 을의 대화이다. 이에 대한 설명으로 옳은 것은?')
         section=[x for x in lines(printed(server.cards_to_records([c]))[1]) if x.strip()]
         i=next(k for k,x in enumerate(section) if x.startswith('1.'))
-        self.assertEqual(section[i],'1. 다음은 갑과 을의 대화이다.');self.assertEqual(section[i+1],'이에 대한 설명으로 옳은 것은? [50점]')
+        self.assertEqual(section[i],'1. 다음은 갑과 을의 대화이다.');self.assertEqual(section[i+1],'이에 대한 설명으로 옳은 것은? [50.0점]')
         self.assertEqual(gen.split_question('다음 중 옳은 것은?'),('','다음 중 옳은 것은?'))
         self.assertEqual(gen.split_question('옳은 것은? (단, g는 상수이다.)')[0],'')
 
@@ -255,7 +266,10 @@ class KeepAndLinesTests(unittest.TestCase):
         first=next(i for i,p in enumerate(body) if ''.join(p.itertext()).startswith('1.'))
         self.assertIn(body[first].get('ParaShape'),kept)
         shapes=root.find('.//PARASHAPELIST');self.assertEqual(int(shapes.get('Count')),len(shapes))
-        self.assertEqual({p.get('BreakNonLatinWord') for p in shapes},{'false'})   # every paragraph breaks only between words
+        self.assertEqual({p.get('BreakNonLatinWord') for p in shapes if p.get('Id')!=gen.PS_STYLE_BASE},{'false'})   # every paragraph breaks only between words
+        used={p.get('ParaShape') for p in root.iter('P')}
+        self.assertNotIn(gen.PS_STYLE_BASE,used)   # 바탕글 스타일의 정의(글자 단위)는 어떤 문단도 직접 쓰지 않는다
+        self.assertEqual(root.find(".//STYLE[@Id='0']").get('ParaShape'),gen.PS_STYLE_BASE)
 
     def test_the_blank_after_a_table_stays_with_its_question(self):
         c=choice(1,stem='표를 보시오.',data_kind='table',material='| 가 |\n|---|\n| 1 |')
@@ -353,7 +367,7 @@ class EquationCommandTests(unittest.TestCase):
 
 class WrittenQuestionTests(unittest.TestCase):
     def test_written_questions_print_their_own_number_and_score_form(self):
-        cards=[choice(1),written(2,partial_credit=True,conditions='‘~(이)다’로 끝낸다.\n계산 과정을 쓴다.'),written(3,'단답형')]
+        cards=[choice(1),dict(written(2,partial_credit=True),question='계산식을 모두 쓰고 그 과정을 서술하시오.',conditions='‘~(이)다’로 끝낸다.\n계산 과정을 쓴다.'),written(3,'단답형')]
         hml,root=printed(server.cards_to_records(cards),subject='정치')
         section=lines(root)
         self.assertTrue(any(x.startswith('서답형 1.') for x in section))
@@ -391,7 +405,7 @@ class WrittenQuestionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(dir=core.ROOT/'.runtime') as tmp:
             hml=answers.build_answer_hml('t',[choice(1),written(2,partial_credit=True)],Path(tmp)/'a.hml')
         root=ET.fromstring(hml.split('?>',1)[1]);text=' '.join(''.join(p.itertext()) for p in root.iter('P'))
-        self.assertIn('서답형 1  ·  서술형  ·  50점',text);self.assertIn('부분 점수 있음',text);self.assertIn('모범 답안',text);self.assertIn('요소별 2점',text)
+        self.assertIn('서답형 1  ·  서술형  ·  50.0점',text);self.assertIn('부분 점수 있음',text);self.assertIn('모범 답안',text);self.assertIn('요소별 2점',text)
         self.assertEqual(root.find('.//PAGEDEF').get('Width'),'59528')              # the booklet stays A4
 
     def test_ai_gets_written_rules_only_for_written_cards(self):
@@ -407,5 +421,76 @@ class WrittenQuestionTests(unittest.TestCase):
         self.assertEqual((out['choices'],out['answer'],out['model_answer'],out['partial_credit']),('','','답',True))
         result['model_answer']=''
         with self.assertRaisesRegex(ValueError,'모범 답안'):server.apply_question_result(written(1),result)
+
+class TeacherHwpxEditTests(unittest.TestCase):
+    """2026-11-26 교사가 HWPX에서 손으로 고친 것을 앱 출력이 바로 하도록(2026-11-27)."""
+    def test_meaning_units_are_tied_with_no_break_spaces(self):
+        tokens=gen._glue(gen._tokens('증류수 $90$ g에 녹인 $A$, $B$, $C$의 아래쪽 유리구 $A$를 옳지 않은 것은? 각각 $c_{A}$이다.',gen.CS_BODY),gen.COLUMN_W)
+        plain=[gen._plain(t).replace(gen.NBSP,' ') for t in tokens]
+        for unit in ('90 g에','A, B, C의','유리구 A를','옳지 않은'): self.assertTrue(any(unit in x for x in plain),unit)
+        self.assertIn('각각',plain)                                                  # 부사 뒤는 붙이지 않는다                                   # 부사 뒤는 붙이지 않는다
+        hml,root=printed(server.cards_to_records([choice(1,stem='그림은 아래쪽 유리구 $A$를 손으로 감싼 모습을 나타낸 것이다.')]))
+        self.assertIn('<NBSPACE',hml);self.assertTrue(any('유리구 A를' in x for x in lines(root)))
+
+    def test_student_copy_drops_highlight_but_keeps_no_break_spaces(self):
+        char=ET.fromstring('<CHAR><MARKPENBEGIN Color="1"/>유리구<NBSPACE/>A를<MARKPENEND/></CHAR>')
+        root=ET.fromstring('<HWPML><BODY><SECTION><P><TEXT>'+ET.tostring(char,encoding='unicode')+'</TEXT></P></SECTION></BODY></HWPML>')
+        for ch in root.iter('CHAR'):
+            for n in [n for n in ch if n.tag in ('MARKPENBEGIN','MARKPENEND')]:
+                kids=list(ch); i=kids.index(n); tail=n.tail or ''
+                if i: kids[i-1].tail=(kids[i-1].tail or '')+tail
+                else: ch.text=(ch.text or '')+tail
+                ch.remove(n)
+        ch=root.find('.//CHAR');self.assertEqual([n.tag for n in ch],['NBSPACE']);self.assertEqual(_visible(ch),'유리구 A를')
+        import inspect
+        from app import images
+        self.assertIn("ch.remove(n)",inspect.getsource(images))                     # 앱 코드도 같은 방식으로 뺀다
+
+    def test_blanks_asked_by_fill_in_question_print_as_boxed_letters(self):
+        cards=[choice(1,type='짝짓기형',stem='압력이 일정할 때 기체의 부피는 ( A )에 비례한다.',question='( A ), ( B )에 들어갈 말로 옳은 것은?',
+                      choices='( A ) / ( B )\n① 가 / 나\n② 가 / 다\n③ 나 / 다\n④ 다 / 가\n⑤ 다 / 나')]
+        hml,root=printed(server.cards_to_records(cards))
+        boxed=[t for t in root.iter('TEXT') if (t.findtext('CHAR') or '')==' A ']
+        self.assertTrue(boxed);shape=root.find(f".//CHARSHAPE[@Id='{boxed[0].get('CharShape')}']")
+        self.assertEqual(shape.get('BorderFillId'),gen.BOX_BORDER)
+        self.assertTrue(any(x.strip().startswith('A, B에 들어갈 말로') for x in lines(root)))
+        self.assertNotIn('( A )',hml)
+
+    def test_negative_words_in_the_question_are_underlined(self):
+        hml,root=printed(server.cards_to_records([choice(1,question='이에 대한 설명으로 옳지 않은 것은?')]))
+        underlined=[t for t in root.iter('TEXT') if t.get('CharShape') in ('42',) or root.find(f".//CHARSHAPE[@Id='{t.get('CharShape')}']/UNDERLINE") is not None]
+        self.assertIn('않은',''.join(_visible(t) for t in underlined))
+        self.assertEqual(gen.underline_negative('옳은 것만을 고른 것은?'),'옳은 것만을 고른 것은?')
+
+    def test_score_tag_moves_to_its_own_line_when_it_only_fits_by_squeezing(self):
+        """2026-11-27 6번: 배점 줄을 자간으로 줄여 넣었더니 한글에서 [3.4점]이 셋째 줄 왼쪽에 떨어졌다."""
+        line=' 윗글의 법칙들에 대한 설명으로 옳지 [[않은]] 것은? (단, 기체는 이상 기체이고, ②, ③, ⑤에서 기체의 양은 일정하다.)'
+        ps=gen.question_paragraphs(line,'[3.4점]',gen.PS_ITEM,'6.')
+        self.assertEqual(len(ps),2);self.assertEqual(ps[1].get('ParaShape'),gen.PS_RIGHT);self.assertEqual(_visible(ps[1]),'[3.4점]')
+        short=gen.question_paragraphs(' 이에 대한 설명으로 옳은 것은?','[3점]',gen.PS_ITEM,'1.')
+        self.assertEqual(len(short),1);self.assertTrue(_visible(short[0]).endswith('[3점]'))
+
+    def test_question_after_a_stem_indents_only_its_first_line(self):
+        """2026-11-27 교사 지적: 1학기 시험지처럼 발문은 첫 줄만 문두 둘째 줄 자리에서 시작하고, 다음 줄은 단 왼쪽 끝에서 시작한다."""
+        hml,root=printed(server.cards_to_records([choice(1,stem='그림은 물체의 운동을 나타낸 것이다.')]))
+        p=next(p for p in root.find('BODY/SECTION').findall('P') if _visible(p).startswith('옳은 것은?'))
+        margin=root.find(f".//PARASHAPE[@Id='{p.get('ParaShape')}']").find('PARAMARGIN')
+        self.assertEqual((margin.get('Left'),margin.get('Indent')),('0',str(gen.ITEM_HANG*2)))
+
+    def test_narrow_table_cells_break_between_words(self):
+        self.assertEqual(gen._cell_lines('고체 비열',4000),['고체','비열'])
+        self.assertEqual(gen._cell_lines('$c_{A}$ 값',100),['$c_{A}$ 값'])          # 수식 칸은 한글에 맡긴다
+        hml,root=printed(server.cards_to_records([choice(1,materials=[{'id':'a'*16,'kind':'table','label':'','content':'| 물질 | 고체 비열 | 액체 비열 | 기체 정적 비열 | 융해열 | 기화열 |\n|---|---|---|---|---|---|\n| 물 | 2.0 | 4.2 | 1.4 | 330 | 2260 |'}])]))
+        cell=next(c for c in root.iter('CELL') if _visible(c).replace(' ','')=='고체비열')
+        self.assertEqual([_visible(p) for p in cell.find('PARALIST').findall('P')],['고체','비열'])
+
+    def test_short_fraction_choices_use_the_one_line_form_and_numbers_are_centered(self):
+        rows=[('$\\frac{4}{3}$',),('$\\frac{11}{8}$',),('$\\frac{11}{6}$',),('$\\frac{13}{7}$',),('$\\frac{9}{4}$',)]
+        self.assertEqual(gen.pick_kind('짧은',rows),'짧은')
+        long=[('$\\left(3+\\frac{3\\pi^{2}}{8}\\right)\\frac{mg}{k}$',)]*5
+        self.assertEqual(gen.pick_kind('짧은',long),'중간')                         # 2026-11-26 교사 편집: 22번이 3개+2개 양식에 들어감
+        hml,root=printed(server.cards_to_records([choice(1)]))
+        number=next(c for c in root.iter('CELL') if _visible(c).strip()=='①')
+        self.assertEqual(number.find('PARALIST').get('VertAlign'),'Center')
 
 if __name__=='__main__':unittest.main()

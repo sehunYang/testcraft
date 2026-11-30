@@ -35,4 +35,4 @@ if __name__=='__main__':
         # Browser tests must never consume the teacher's CLI allowance.
         cli.discover=lambda provider:'fixture-cli'
         cli.execute=fake_execute
-        server.serve(8766)
+        server.serve(int(sys.argv[1]) if len(sys.argv) > 1 else 8766)   # 다른 개발 서버와 겹치면 포트를 준다

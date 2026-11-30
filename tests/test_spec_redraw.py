@@ -114,5 +114,21 @@ class PreviewAndPageTests(unittest.TestCase):
         source=(ROOT/'app/server.py').read_text(encoding='utf-8')
         self.assertIn("'/spec-form.js'",source);self.assertIn("'/spec-form.css'",source);self.assertIn("'/api/diagram-preview'",source)
 
+    def test_value_form_edits_the_right_axis(self):
+        # 2026-11-26: 계열마다 막대/꺾은선·왼쪽/오른쪽 축을 고르고, 오른쪽 축 계열이 있으면 y2 칸을 보인다
+        form=(ROOT/'app/static/spec-form.js').read_text(encoding='utf-8')
+        self.assertIn("specSelect(s,[...base,'series',j],'as'",form)
+        self.assertIn("specSelect(s,[...base,'series',j],'axis'",form)
+        self.assertIn("specSelect(g,base,['lines',i,'axis']",form)
+        self.assertEqual(form.count("specAxis(g,base,'y2','오른쪽 세로축')"),2)
+        self.assertIn("g.y2={}",form)
+        right=chart([12,18,25]).replace('"values": [12, 18, 25]}','"values": [12, 18, 25], "axis": "right"}')
+        self.assertIn('"axis": "right"',right)
+        self.assertTrue(any('y2' in e for e in images.diagram_preview(right)['errors']))
+        try: labels.render('korean','(%)',20)
+        except ValueError: self.skipTest('한글 글씨 렌더링 환경(한컴오피스)이 없습니다.')
+        fixed=right.replace('"y": {','"y2": {}, "y": {')
+        self.assertFalse(any('y2' in e for e in images.diagram_preview(fixed).get('errors',[])))
+
 if __name__=='__main__':
     unittest.main()

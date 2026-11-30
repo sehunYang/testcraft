@@ -11,9 +11,9 @@ from .maps import _label
 
 FRAME = (0, 0, W, H)
 # 글씨 규칙(instructions/그래프-자료-지침.md): 그래프 안 글씨는 본문 명조 하나, 크기는 두 단계뿐이다.
-# 그림 1000 px가 시험지에서 약 10 cm(1 px ≈ 0.29 pt)이므로 MAIN 26 px ≈ 7.5 pt(본문 10 pt의 3/4), SMALL 22 px ≈ 6.4 pt.
-MAIN = 26        # 눈금 수, 축 이름·단위, 항목 이름, 범례, 제목, (가)(나)
-SMALL = 22       # 막대·점 위의 값, 띠 안의 수, 각주·출처
+# 그림 1000 px가 시험지에서 약 10 cm(1 px ≈ 0.29 pt)이므로 MAIN 34 px ≈ 9.9 pt(본문과 비슷하게, 2026-11-27 교사 요청), SMALL 28 px ≈ 8.1 pt.
+MAIN = 34        # 눈금 수, 축 이름·단위, 항목 이름, 범례, 제목, (가)(나)
+SMALL = 28       # 막대·점 위의 값, 띠 안의 수, 각주·출처
 KINDS = ('bar', 'line', 'pie', 'band', 'scatter')
 BAR_FILLS = ('#bdbdbd', LINE, 'white', 'hatch', '#6f6f6f')
 BAND_FILLS = ('white', '#d2d2d2', 'hatch', '#9c9c9c', 'cross', '#efefef', 'hatch2', '#7a7a7a')
@@ -44,6 +44,14 @@ def _text(text, x, y, size, align='center'):
     # maps._label은 $를 지워 평문으로 만든다. 그래프는 $X$를 수식 글씨로 남겨 _fonts_safe가 나눈다.
     return {'kind': 'korean', 'text': text, 'x': round(max(12, min(W - wide - 14, cx - wide / 2)), 1),
             'y': round(max(12, min(H - size - 16, y - size / 2)), 1), 'size': size, 'rotation': 0}
+
+
+def _lift_names(right, ay, ay2, box, size):
+    """두 세로축 이름이 한 줄에 들어가지 않으면((가)(나) 반 폭 그래프) 왼쪽 축 이름을 한 줄 위로 올린다. 올린 높이를 돌려준다(2026-11-26)."""
+    a, b = (ay or {}).get('label'), (ay2 or {}).get('label')
+    if not (right and a and b): return 0
+    w = lambda t: _text_width(re.sub(r'\$|\\[A-Za-z]+|[{}_^]', '', str(t)), size)
+    return size + 10 if w(a) + w(b) + 24 > box[2] - box[0] - 16 else 0
 
 
 GAP = 30          # 물결로 자른 구간이 차지하는 높이(px)
@@ -258,7 +266,8 @@ def _bars_lines(spec, parts, labels, box):
     xlab = (spec.get('x') or {}).get('label', '')
     L = box[0] + 40 + tick_w; R = box[2] - (50 + max(_text_width(_fmt(t), size) for t in ticks2) if right else 40)
     if xlab and not right: R -= _text_width(xlab, size) + 6      # 가로축 단위는 축 끝 오른쪽에(평가원 꼴)
-    T = box[1] + top + 52; B = box[3] - 58
+    lift = _lift_names(right, spec.get('y'), spec.get('y2'), box, size)
+    T = box[1] + top + 52 + lift; B = box[3] - 58
     Y, gap = _ymap(lo, hi, T, B, spec.get('y'))
     Y2 = (lambda v: B - (v - lo2) / (hi2 - lo2) * (B - T)) if right else Y
     if gap: shown = [(t, x) for t, x in shown if not (spec['y']['break'][0] < t < spec['y']['break'][1])]
@@ -275,7 +284,7 @@ def _bars_lines(spec, parts, labels, box):
             parts.append(_line((R, Y2(t)), (R + 8, Y2(t)), 1.6)); labels.append(_text(text, R + 14, Y2(t), size, 'left'))
         if (spec.get('y2') or {}).get('label'): labels.append(_text(spec['y2']['label'], box[2] - 8, T - 36, size, 'right'))
     if (spec.get('y') or {}).get('label'):         # 오른쪽 축이 있으면 두 축 이름이 겹치지 않게 칸의 양 끝에 붙인다
-        labels.append(_text(spec['y']['label'], box[0] + 8, T - 36, size, 'left') if right else _text(spec['y']['label'], L - 8, T - 36, size, 'center'))
+        labels.append(_text(spec['y']['label'], box[0] + 8, T - 36 - lift, size, 'left') if right else _text(spec['y']['label'], L - 8, T - 36, size, 'center'))
     slot = (R - L) / len(cats)
     names = [(i, str(c)) for i, c in enumerate(cats) if str(c).strip()]
     sequential = len(names) == len(cats) and all(re.match(r'\s*[\d(]', c) for _, c in names)      # 연도·월처럼 차례가 있는 수
@@ -418,7 +427,8 @@ def _scatter(spec, parts, labels, box):
     top = _legend(items, box, parts, labels, size, spec)
     L = box[0] + 40 + (max(_text_width(text, size) for _, text in sy) if show_y else 10)
     R = box[2] - (50 + max([_text_width(text, size) for _, text in sy2] or [10]) if right else 60)
-    T, B = box[1] + 60 + top, box[3] - 62 - (size + 6 if show_x and ax.get('label') else 0)
+    lift = _lift_names(right, ay, ay2, box, size)
+    T, B = box[1] + 60 + top + lift, box[3] - 62 - (size + 6 if show_x and ax.get('label') else 0)
     X = lambda v: L + (v - lo_x) / (hi_x - lo_x) * (R - L)
     Y, gap = _ymap(lo_y, hi_y, T, B, ay)
     Y2 = (lambda v: B - (v - lo2) / (hi2 - lo2) * (B - T)) if right else Y
@@ -431,7 +441,7 @@ def _scatter(spec, parts, labels, box):
         for t, text in sy2: parts.append(_line((R, Y2(t)), (R + 8, Y2(t)), 1.6)); labels.append(_text(text, R + 14, Y2(t), size, 'left'))
         if ay2.get('label'): labels.append(_text(ay2['label'], box[2] - 8, T - 44, size, 'right'))
     if ay.get('label'):                            # 오른쪽 축이 있으면 두 축 이름이 겹치지 않게 칸의 양 끝에 붙인다
-        labels.append(_text(ay['label'], box[0] + 8, T - 44, size, 'left') if right else _text(ay['label'], L, T - 44, size))
+        labels.append(_text(ay['label'], box[0] + 8, T - 44 - lift, size, 'left') if right else _text(ay['label'], L, T - 44, size))
     if ax.get('label'): labels.append(_text(ax['label'], R + (0 if right else 20), B + 26 + (size + 6 if show_x else 0), size, 'right'))
     for p in pts:
         x, y = X(p['x']), Y(p['y'])

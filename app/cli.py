@@ -57,7 +57,7 @@ def discover(provider):
 def command(provider, folder, schema, model='', images=()):
     exe=discover(provider)
     if not exe: raise ValueError(f'{provider} CLI가 없습니다. 먼저 설치하고 로그인해 주세요.')
-    if images and provider!='codex': raise ValueError('기출 변형은 원본 그림을 함께 읽는 Codex CLI에서만 쓸 수 있습니다.')
+    if images and provider!='codex': raise ValueError('기출 변형은 원본 그림을 함께 읽는 Codex에서만 쓸 수 있습니다.')
     if provider=='codex':
         # 원본 그림은 다른 플래그 앞에 둔다. --image 는 값을 여러 개 받아서 끝의 '-'(stdin)까지 그림으로 읽을 수 있다.
         args=[exe,'exec',*[a for path in images for a in ('--image',str(path))],'--skip-git-repo-check','--sandbox','read-only','--color','never','--json','--output-schema',str(folder/'schema.json'),'-o',str(folder/'result.json')]
@@ -104,18 +104,26 @@ def execute(provider, folder, prompt, schema, model='', cancel=None, images=()):
 def _execute(provider, folder, prompt, schema, model='', cancel=None, images=()):
     folder.mkdir(parents=True,exist_ok=True)
     atomic(folder/'schema.json',schema)
+    workdir=folder
     (folder/'prompt.txt').write_text(prompt,encoding='utf-8')
-    args=command(provider,folder,schema,model,images)
+    try:
+        return _run(provider,folder,workdir,prompt,schema,model,cancel,images)
+    finally:
+        if workdir!=folder: shutil.rmtree(workdir,ignore_errors=True)
+
+def _run(provider, folder, workdir, prompt, schema, model='', cancel=None, images=()):
+    args=command(provider,workdir,schema,model,images)
     env=(runtime.codex_environment(ROOT, executable=discover('codex')) if provider=='codex' and runtime.installed_mode()
          else runtime.node_environment(ROOT))
     env['PYTHONIOENCODING']='utf-8'
     env.setdefault('HOME',str(Path.home()))
     flags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0
     with (folder/'events.log').open('w',encoding='utf-8') as log:
-        p=subprocess.Popen(args,cwd=folder,stdin=subprocess.PIPE,stdout=log,stderr=subprocess.STDOUT,env=env,creationflags=flags)
+        p=subprocess.Popen(args,cwd=workdir,stdin=subprocess.PIPE,stdout=log,stderr=subprocess.STDOUT,env=env,creationflags=flags)
         with GUARD: PROCESSES[folder.name]=p
         try:
-            p.stdin.write(prompt.encode('utf-8')); p.stdin.close()
+            data=prompt
+            p.stdin.write(data.encode('utf-8')); p.stdin.close()
             started=time.monotonic()
             while p.poll() is None:
                 if (cancel and cancel.is_set()) or time.monotonic()-started>1200:
@@ -261,7 +269,9 @@ def question_instructions(subject_id='', written=False):
     # 영어 도표 문항(수능 25번 꼴)도 앱이 그래프를 그린다(2026-11-12). 그래프 글씨는 영어로 쓴다.
     if group == '영어': map_help += diagrams_chart.PROMPT + ENGLISH_CHART
     if group == '수학': map_help += diagrams_function.PROMPT
-    return '\n\n'.join(x for x in (agent, style, map_help, phrasing, reference) if x.strip())
+    rules_file = ROOT / 'instructions' / '교사-출제-규칙.md'      # 공동 출제에서 교사가 지적한 규칙(2026-11-26)
+    rules = rules_file.read_text(encoding='utf-8') if science and rules_file.exists() else ''
+    return '\n\n'.join(x for x in (agent, style, map_help, phrasing, reference, rules) if x.strip())
 
 
 def language_rule(subject_id=''):
@@ -312,7 +322,7 @@ def codex_home(env):
 def generate_png(provider, folder, prompt, model='', cancel=None):
     """Codex의 image_generation 도구로 PNG 한 장을 만들고 그 바이트를 돌려준다.
     Codex는 그림을 CODEX_HOME/generated_images/<thread_id>/ 에 저장한다(2026-11-26 실측)."""
-    if provider!='codex': raise ValueError('창작 요소 PNG는 Codex(ChatGPT 로그인)로만 만들 수 있습니다.')
+    if provider!='codex': raise ValueError('창작 요소 PNG는 Codex로만 만들 수 있습니다.')
     started=time.time()
     execute(provider,folder,prompt,PNG_SCHEMA,model,cancel)
     env=(runtime.codex_environment(ROOT, executable=discover('codex')) if runtime.installed_mode() else dict(os.environ))
@@ -338,7 +348,7 @@ def prompt_for(card, kind, feedback='', subject='', background_svg='', subject_i
         return f'시험용 글씨 없는 SVG 선화만 생성한다. JSON으로 응답한다.\n{IMAGE_POLICY}\n{raster}{image_prompt(card)}\n{KICE_STYLE}\n흰 바탕·충분한 여백. 외부 참조·script·style·image·use·foreignObject는 금지. constraints는 SVG에 실제로 쓴 좌표·길이 숫자만으로 만든 등식이다. x, y, width 같은 속성 이름이나 미지수는 쓰지 않고, 좌표쌍은 괄호로 묶어도 된다(예: lhs "(350+230, 280+160/2)", rhs "(580, 360)"). review_note는 사람이 확인할 기하 조건이다. 수정 요청도 글씨 없는 그림에만 적용한다.\n수정 요청: {feedback}'
     if kind=='labels':
         prompts={k:card.get(k,'') for k in ('image_text_physics','image_text_math','image_text_korean')}
-        return f'다음 글씨 프롬프트만 편집 가능한 객체 목록으로 바꾼다. 그림 자체를 만들지 않는다.\n{json.dumps(prompts,ensure_ascii=False)}\n기존 글씨 객체(절대 중복 추가하지 말 것): {json.dumps(card.get("image_labels",[]),ensure_ascii=False)}\n배경 그림 SVG(좌표 배치 참고{". 창작 요소는 자리 상자로만 표시되어 있고, 첨부한 그림이 실제 배경이다(1000×640 캔버스와 같은 비율)" if card.get("image",{}) and (card.get("image") or {}).get("raster") else ""}): {background_svg[:200000]}\n배경 설명: {image_prompt(card)}\nJSON labels 배열에 kind(physics/math/korean), text, x,y,size,rotation을 반환한다. 기호·수식은 LaTeX, 한글은 평문이다. 각각 독립 선택·이동 가능한 객체로 나눈다. x,y는 1000×640 캔버스의 글씨 상자 왼쪽 위 좌표, size는 8~120(기본 28), rotation은 -180~180도. 영역 밖·선 겹침을 피한다. 지정된 글씨가 없으면 빈 배열. 프롬프트에 없는 정답·설명은 추가하지 않는다.'
+        return f'다음 글씨 프롬프트만 편집 가능한 객체 목록으로 바꾼다. 그림 자체를 만들지 않는다.\n{json.dumps(prompts,ensure_ascii=False)}\n기존 글씨 객체(절대 중복 추가하지 말 것): {json.dumps(card.get("image_labels",[]),ensure_ascii=False)}\n배경 그림 SVG(좌표 배치 참고{". 창작 요소는 자리 상자로만 표시되어 있고, 첨부한 그림이 실제 배경이다(1000×640 캔버스와 같은 비율)" if card.get("image",{}) and (card.get("image") or {}).get("raster") else ""}): {background_svg[:200000]}\n배경 설명: {image_prompt(card)}\nJSON labels 배열에 kind(physics/math/korean), text, x,y,size,rotation을 반환한다. 기호·수식은 LaTeX, 한글은 평문이다. 각각 독립 선택·이동 가능한 객체로 나눈다. x,y는 1000×640 캔버스의 글씨 상자 왼쪽 위 좌표, size는 8~120(기본 36: 시험지에서 본문 글씨와 비슷한 크기, 보조 글씨도 30 이상. 여러 줄 글씨는 text 안에서 줄바꿈 \\n으로 나눈다), rotation은 -180~180도. 영역 밖·선 겹침을 피한다. 지정된 글씨가 없으면 빈 배열. 프롬프트에 없는 정답·설명은 추가하지 않는다.'
     instructions=question_instructions(subject_id,card.get('type') in SUBJECTIVE_TYPES) if kind=='question' else ''
     task='기존 문항 내용은 바꾸지 말고 material의 기존 이미지 프롬프트를 그림 프롬프트 두 영역과 글씨 프롬프트 세 종류로 분리·정리한다. 선택된 유형을 유지하고 해당 스키마 필드만 응답한다.' if kind=='plan' else ('교사 입력의 과목·성취기준·유형·난이도·아이디어를 보존하여 문항·상세해설을 작성한다. 배점(points)은 생성하지 않는다. 본문·자료·보기·선택지·해설의 기호·변수·물리량·수식은 항상 LaTeX로 작성한다. '+MATH_WRITING_RULE+' 답지는 ①~⑤ 다섯 줄, 짝짓기 열은 /로 구분. 계산은 calculation=true, checks에 Python식 + - * / ** sqrt sin cos tan Abs exp log(x) log(x, 밑) pi 등식(lhs/rhs)을 넣는다. estimate와 discrimination은 0~1. 자료는 순서가 있는 materials 배열에 image/text/table 블록으로 작성하며 필요하면 그림·글상자·표와 (가)(나) 그림을 한 문항에 함께 둔다. 각 블록의 id, 순서, kind, label, content를 기존 materials에서 그대로 보존하고, 기존 그림의 image_mode가 비어 있지 않으면 바꾸지 않는다. 새 블록은 id를 빈 문자열로 둔다. image에는 계획 프롬프트 필드만 작성하고 image, image_plan_approval, image_scene 등 승인·자산 상태는 만들지 않는다. 구형 호환 필드 material/data_kind는 첫 자료를 나타낸다. 그림이면 현재 분리 규칙을 적용한다. 글상자는 content를 본문으로 쓰고 자료 표는 content에 Markdown 표를 쓴다. review_note에는 교사 검토 사항을 정직하게 적는다.')
     prompt_card=copy.deepcopy(card)

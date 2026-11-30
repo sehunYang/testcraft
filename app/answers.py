@@ -77,7 +77,7 @@ def build_answer_hml(title: str, cards: list[dict], destination: Path) -> str:
     rows = [['문항', '정답', '배점', '난이도', '성취기준']]
     written = {card['no']: order for order, card in enumerate((c for c in cards if c.get('type') in SUBJECTIVE_TYPES), 1)}
     label = lambda card: f"서답형 {written[card['no']]}" if card['no'] in written else f"{card['no']}번"
-    rows.extend([[label(card), card['type'] if card['no'] in written else '①②③④⑤'[int(card['answer'])-1], f"{card['points']}점",
+    rows.extend([[label(card), card['type'] if card['no'] in written else '①②③④⑤'[int(card['answer'])-1], f"{gen.score_text(card['points'])}점",
                   str(card.get('difficulty') or ''), official_code(str(card.get('standard') or ''))] for card in cards])
     table = gen.data_table(rows)
     page = secdef.find('PAGEDEF'); margin = page.find('PAGEMARGIN')
@@ -126,10 +126,10 @@ def build_answer_hml(title: str, cards: list[dict], destination: Path) -> str:
     for index, card in enumerate(cards):
         if card['no'] in written:
             partial = '  ·  부분 점수 있음' if card.get('partial_credit') else ''
-            append(f"{label(card)}  ·  {card['type']}  ·  {card['points']}점{partial}", 'first_heading' if index == 0 else 'heading', 'heading')
+            append(f"{label(card)}  ·  {card['type']}  ·  {gen.score_text(card['points'])}점{partial}", 'first_heading' if index == 0 else 'heading', 'heading')
         else:
             answer = '①②③④⑤'[int(card['answer'])-1]
-            append(f"{card['no']}번  ·  정답 {answer}  ·  {card['points']}점", 'first_heading' if index == 0 else 'heading', 'heading')
+            append(f"{card['no']}번  ·  정답 {answer}  ·  {gen.score_text(card['points'])}점", 'first_heading' if index == 0 else 'heading', 'heading')
         metadata = f"{official_code(card.get('standard', ''))} {card.get('standard_name', '')}".strip()
         if card.get('concepts'): metadata += f"  |  {card['concepts']}"
         if metadata: append(metadata, 'meta')

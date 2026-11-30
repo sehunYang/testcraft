@@ -81,7 +81,16 @@ def render(kind,text,size):
         if not png.exists() or not meta.exists():
             request=CACHE/(key+'.request.json')
             request.write_text(json.dumps(item,ensure_ascii=False),encoding='utf-8')
-            if kind=='korean':
+            lines=[x for x in text.strip().split('\n') if x.strip()]
+            if kind!='korean' and len(lines)>1:      # 여러 줄 수식 글씨: 줄마다 그려 가운데 맞춰 쌓는다(2026-11-27)
+                parts=[render(kind,x,size) for x in lines]
+                glyphs=[Image.open(CACHE/(p['key']+'.png')).convert('RGBA') for p in parts]
+                gap=round(size*0.3*3);width=max(g.width for g in glyphs);height=sum(g.height for g in glyphs)+gap*(len(glyphs)-1)
+                if width>3000 or height>1920: raise ValueError('글씨가 캔버스보다 큽니다. 크기를 줄이세요.')
+                sheet=Image.new('RGBA',(width,height),(0,0,0,0));y=0
+                for g in glyphs: sheet.alpha_composite(g,((width-g.width)//2,y));y+=g.height+gap
+                sheet.save(png);width,height=width/3,height/3;font='Latin Modern Math'
+            elif kind=='korean':
                 proc=subprocess.run([sys.executable,str(ROOT/'app/hwp_label.py'),str(request),str(png)],capture_output=True,encoding='utf-8',errors='replace',timeout=45,creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
                 if proc.returncode or not png.exists(): raise ValueError('신명 중명조 렌더링 실패. 설치된 한글을 확인하세요. '+proc.stderr[-500:])
                 with Image.open(png) as im: width,height=im.width/3,im.height/3

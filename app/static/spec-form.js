@@ -29,6 +29,7 @@ const SPEC_KINDS={
  numnull:v=>specNum(v),
  opt:v=>{const n=specNum(v);return n===null?undefined:n},
  optext:v=>String(v).trim()?v:undefined,
+ choice:v=>v||undefined,  // 고르기 칸: 기본값(빈 값)이면 키를 지운다
  bool:(v,el)=>el.checked,
  pair:v=>{const t=String(v).trim();if(!t)return undefined;const p=t.split(/[,~]/).map(specNum);return p.length===2&&p.every(Number.isFinite)?p:NaN},
  ticks:v=>{const t=String(v).trim();if(!t)return undefined;if(t==='숨김')return false;const p=t.split(',').map(specNum);return p.every(Number.isFinite)?p:NaN},
@@ -49,6 +50,12 @@ function specInput(spec,base,key,kind,attrs=''){
 function specField(spec,base,key,kind,label,hint='',cls=''){
  return `<label class="spec-field ${cls}"><span>${label}</span>${specInput(spec,base,key,kind,hint?`placeholder="${esc(hint)}"`:'')}</label>`;
 }
+// 계열을 막대/꺾은선, 왼쪽/오른쪽 축으로 고르는 칸(2026-11-26). 바꾸면 폼을 다시 그려 오른쪽 축 칸을 보이거나 숨긴다.
+function specSelect(spec,base,key,options,label){
+ const rel=Array.isArray(key)?key:[key],value=specGet(spec,rel)||'';
+ return `<select data-spec-path="${esc(JSON.stringify([...base,...rel]))}" data-spec-kind="choice" data-spec-base="${esc(JSON.stringify(base))}" data-spec-rebuild="1" aria-label="${esc(label)}">${options.map(([k,l])=>`<option value="${k}" ${value===k?'selected':''}>${l}</option>`).join('')}</select>`;
+}
+const SPEC_SIDES=[['','왼쪽 축'],['right','오른쪽 축']];
 function specOp(op,base,label,extra=''){return `<button type="button" class="small-btn" data-spec-op="${op}" data-spec-base="${esc(JSON.stringify(base))}" ${extra}>${label}</button>`}
 
 function specAxis(spec,base,axis,name){
@@ -62,14 +69,16 @@ function specChart(g,base){
  }
  if(kind==='scatter'){
   const pts=(g.points||[]).map((p,i)=>`<tr><td>${specInput(g,base,['points',i,'label'],'text','aria-label="점 이름"')}</td><td>${specInput(g,base,['points',i,'x'],'num','aria-label="가로 값"')}</td><td>${specInput(g,base,['points',i,'y'],'num','aria-label="세로 값"')}</td></tr>`).join('');
-  const lines=(g.lines||[]).map((l,i)=>`<tr><td>${specInput(g,base,['lines',i,'name'],'text','aria-label="선 이름"')}</td><td colspan="2">${specInput(g,base,['lines',i,'points'],'points','aria-label="선의 점 (x, y; x, y)"')}</td></tr>`).join('');
-  return `${pts?`<table class="spec-table"><thead><tr><th>점</th><th>가로 값</th><th>세로 값</th></tr></thead><tbody>${pts}</tbody></table>`:''}${lines?`<table class="spec-table"><thead><tr><th>선</th><th colspan="2">점 목록 · x, y; x, y</th></tr></thead><tbody>${lines}</tbody></table>`:''}<div class="spec-ops">${g.points?specOp('add-point',base,'+ 점')+specOp('del-point',base,'− 마지막 점'):''}</div>${specAxis(g,base,'x','가로축')}${specAxis(g,base,'y','세로축')}`;
+  const lines=(g.lines||[]).map((l,i)=>`<tr><td>${specInput(g,base,['lines',i,'name'],'text','aria-label="선 이름"')}</td><td colspan="2">${specInput(g,base,['lines',i,'points'],'points','aria-label="선의 점 (x, y; x, y)"')}</td><td>${specSelect(g,base,['lines',i,'axis'],SPEC_SIDES,'선의 세로축')}</td></tr>`).join('');
+  const right=(g.lines||[]).some(l=>l?.axis==='right');
+  return `${pts?`<table class="spec-table"><thead><tr><th>점</th><th>가로 값</th><th>세로 값</th></tr></thead><tbody>${pts}</tbody></table>`:''}${lines?`<table class="spec-table"><thead><tr><th>선</th><th colspan="2">점 목록 · x, y; x, y</th><th>세로축</th></tr></thead><tbody>${lines}</tbody></table>`:''}<div class="spec-ops">${g.points?specOp('add-point',base,'+ 점')+specOp('del-point',base,'− 마지막 점'):''}</div>${specAxis(g,base,'x','가로축')}${specAxis(g,base,'y',right?'왼쪽 세로축':'세로축')}${right?specAxis(g,base,'y2','오른쪽 세로축'):''}`;
  }
  const series=(g.series||[]).filter(s=>s&&typeof s==='object');
- const head=`<tr><th>항목</th>${series.map((s,j)=>`<th>${specInput(g,base,['series',j,'name'],'text','aria-label="계열 이름"')}</th>`).join('')}</tr>`;
+ const head=`<tr><th>항목</th>${series.map((s,j)=>`<th>${specInput(g,base,['series',j,'name'],'text','aria-label="계열 이름"')}<div class="spec-series-opts">${kind==='bar'?specSelect(s,[...base,'series',j],'as',[['','막대'],['line','꺾은선']],'계열 모양'):''}${specSelect(s,[...base,'series',j],'axis',SPEC_SIDES,'계열의 세로축')}</div></th>`).join('')}</tr>`;
+ const right=series.some(s=>s.axis==='right');
  const rows=(g.categories||[]).map((c,i)=>`<tr><th>${specInput(g,base,['categories',i],'text','aria-label="항목 이름"')}</th>${series.map((s,j)=>`<td>${specInput(g,base,['series',j,'values',i],'numnull',`aria-label="${esc(String(s.name||'계열'))} ${esc(String(c))} 값" placeholder="빈 값"`)}</td>`).join('')}</tr>`).join('');
  const sums=kind==='band'?`<p class="hint">띠그래프는 줄마다 합이 ${g.total??100}이어야 합니다.</p>`:'';
- return `<div class="spec-table-wrap"><table class="spec-table"><thead>${head}</thead><tbody>${rows}</tbody></table></div>${sums}<div class="spec-ops">${specOp('add-cat',base,'+ 항목')}${specOp('del-cat',base,'− 마지막 항목')}${specOp('add-series',base,'+ 계열')}${specOp('del-series',base,'− 마지막 계열')}</div>${specAxis(g,base,'y','세로축')}${kind==='line'?`<div class="spec-axis"><b>가로축</b>${specField(g,base,['x','label'],'optext','이름','예: (년)')}</div>`:''}<div class="spec-axis">${specField(g,base,'title','optext','제목','')}<label class="spec-field spec-check">${specInput(g,base,'values','bool',`type="checkbox" ${g.values?'checked':''}`)}<span>막대·점 위에 값 쓰기</span></label></div>`;
+ return `<div class="spec-table-wrap"><table class="spec-table"><thead>${head}</thead><tbody>${rows}</tbody></table></div>${sums}<div class="spec-ops">${specOp('add-cat',base,'+ 항목')}${specOp('del-cat',base,'− 마지막 항목')}${specOp('add-series',base,'+ 계열')}${specOp('del-series',base,'− 마지막 계열')}</div>${specAxis(g,base,'y',right?'왼쪽 세로축':'세로축')}${right?specAxis(g,base,'y2','오른쪽 세로축'):''}${kind==='line'?`<div class="spec-axis"><b>가로축</b>${specField(g,base,['x','label'],'optext','이름','예: (년)')}</div>`:''}<div class="spec-axis">${specField(g,base,'title','optext','제목','')}<label class="spec-field spec-check">${specInput(g,base,'values','bool',`type="checkbox" ${g.values?'checked':''}`)}<span>막대·점 위에 값 쓰기</span></label></div>`;
 }
 function specFunction(g,base){
  const ends=(path,i)=>{const v=(specGet(g,[...path])||[])[i]||'none';return `<select data-spec-path="${esc(JSON.stringify([...base,...path,i]))}" data-spec-kind="text" aria-label="${i?'오른쪽':'왼쪽'} 끝점">${[['none','표시 없음'],['closed','● 닫힘'],['open','○ 열림']].map(([k,l])=>`<option value="${k}" ${v===k?'selected':''}>${l}</option>`).join('')}</select>`};
@@ -118,7 +127,7 @@ document.addEventListener('input',e=>{
   if(e.target.matches?.('[data-field="image_locked"]')&&!specEd.writing){const section=document.querySelector('.spec-form');clearTimeout(specEd.rebuild);specEd.rebuild=setTimeout(()=>{if(section)specRebuild(section,e.target.value);else if(specFormHtml(e.target.value))render()},500)}
   return;
  }
- if(el.type==='checkbox')return;  // change 이벤트에서 처리
+ if(el.type==='checkbox'||el.tagName==='SELECT')return;  // change 이벤트에서 처리(고르기 칸은 다시 그리므로 두 번 쓰지 않는다)
  specApply(el);
 },true);
 document.addEventListener('change',e=>{const el=e.target.closest?.('[data-spec-path]');if(el&&(el.type==='checkbox'||el.tagName==='SELECT'))specApply(el)},true);
@@ -128,6 +137,11 @@ function specApply(el){
  if(typeof value==='number'&&Number.isNaN(value)){el.setAttribute('aria-invalid','true');section.querySelector('[data-spec-errors]').textContent='수로 읽을 수 없는 칸이 있습니다. 고칠 때까지 명세에 반영하지 않습니다.';return}
  el.removeAttribute('aria-invalid');
  specSet(spec,JSON.parse(el.dataset.specPath),value);
+ if(el.dataset.specRebuild){       // 오른쪽 축으로 보내면 y2 눈금 칸이 있어야 검사를 통과한다
+  const path=JSON.parse(el.dataset.specPath),g=specGet(spec,path.slice(0,path.indexOf(path.includes('series')?'series':'lines')));
+  if(value==='right'&&g&&(g.y2==null||typeof g.y2!=='object'))g.y2={};
+  return specWrite(section,spec,true);
+ }
  specWrite(section,spec,false);
 }
 document.addEventListener('click',e=>{

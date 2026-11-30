@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HWP 수식 폭·높이 모델 — 예시.hml 실측 25개로 교정"""
+"""HWP 수식 폭·높이 모델 — 예시.hml 실측 25개로 교정, 2026-11-27 교사 편집 HWPX의 수식 105종(한글이 다시 잰 폭)으로 폭을 다시 맞춤(예전 모형은 중앙값 1.43배로 넓게 잡았다)"""
 import re
 
 def grab(s,i):
@@ -25,9 +25,12 @@ SYM = {
     'VDOTS':'⋮','DDOTS':'⋱','IMAG':'ℑ','VERT':'∥','vert':'|','EMPTYSET':'∅',
     'TRIANGLE':'△','THEREFORE':'∴','BECAUSE':'∵',
 }
-W_LOWER, W_UPPER, W_DIGIT, W_OP, W_PAREN, W_SPACE, W_SYM, W_RAD = 660,800,550,1100,385,60,700,760
-PAD = 150
-SUB = 0.72
+W_LOWER, W_UPPER, W_DIGIT, W_OP, W_PAREN, W_SPACE, W_SYM, W_RAD = 376,599,467,963,286,60,418,760
+PAD = 202
+SUB = 0.55
+W_TICK, W_TILDE = 98, 550           # HWP 수식의 ` (1/4 칸)과 ~ (한 칸)
+W_FUNC = 1770                       # cos, sin, tan (세 글자 로만체)
+LETTER_SCALE = {'m': 1.7, 'w': 1.5, 't': 0.75, 'i': 0.75, 'l': 0.75, 'j': 0.75, 'M': 1.3, 'W': 1.4}
 
 def _pre(s):
     for k,v in SYM.items():
@@ -72,13 +75,28 @@ def _leading_group(s):
                 return s[i + 1:j], s[j + 1:]
     return s[i + 1:], ''
 
+def _last_group(s):
+    """' over ' 바로 앞의 한 덩어리(중괄호 묶음이나 낱말)와 그 앞부분. HWP의 over는 바로 앞 덩어리만 분자로 받는다."""
+    s = s.rstrip()
+    if s.endswith('}'):
+        depth = 0
+        for j in range(len(s) - 1, -1, -1):
+            if s[j] == '}': depth += 1
+            elif s[j] == '{':
+                depth -= 1
+                if depth == 0: return s[:j], s[j + 1:-1]
+        return '', s
+    j = len(s)
+    while j > 0 and not s[j - 1].isspace(): j -= 1
+    return s[:j], s[j:]
+
 def _fraction_width(s, sc=1.0):
     split = _top_level_over(s)
     if split is None:
         return None
-    numerator = s[:split]
+    prefix, numerator = _last_group(s[:split])
     denominator, tail = _leading_group(s[split + len(' over '):])
-    return max(_w(numerator, sc), _w(denominator, sc)) + _w(tail, sc) + PAD * 2
+    return _w(prefix, sc) + max(_w(numerator, sc), _w(denominator, sc)) + _w(tail, sc) + PAD * 2
 
 def _contains_fraction(s):
     if _top_level_over(s) is not None:
@@ -128,6 +146,8 @@ def _w(s, sc=1.0):
                 t += W_RAD*sc + _w(s[i],sc); i+=1
             continue
         if s.startswith('rm',i) and (i+2>=len(s) or not (s[i+2].isalnum())): i+=2; continue
+        if s.startswith(('LEFT','RIGHT'),i):                     # 괄호 크기 명령어는 글자가 아니다
+            i += 4 if s.startswith('LEFT',i) else 5; continue
         if s.startswith('vec',i): i+=3; continue
         if c in '_^':
             i+=1
@@ -138,11 +158,14 @@ def _w(s, sc=1.0):
         if c=='{': a,i=grab(s,i); t += _w(a,sc); continue
         if c=='}': i+=1; continue
         if c.isdigit(): t += W_DIGIT*sc
-        elif 'a'<=c<='z': t += W_LOWER*sc
-        elif 'A'<=c<='Z': t += W_UPPER*sc
+        elif 'a'<=c<='z': t += W_LOWER*sc*LETTER_SCALE.get(c,1)
+        elif 'A'<=c<='Z': t += W_UPPER*sc*LETTER_SCALE.get(c,1)
+        elif c in '㏄㏛㏇': t += W_FUNC*sc
         elif c in '+-=<>:∼×·': t += W_OP*sc
         elif c in '(),.': t += W_PAREN*sc
         elif c==' ': t += W_SPACE*sc
+        elif c=='`': t += W_TICK*sc
+        elif c=='~': t += W_TILDE*sc
         elif c=='°': t += 420*sc
         else: t += W_SYM*sc
         i+=1
@@ -166,4 +189,4 @@ def metrics(script):
         elif has_sub:                    h,b = 1350,71
         elif has_sup:                    h,b = 1350,85
         else:                            h,b = 1125,85
-    return int(min(24000, max(700, w*1.05))), h, b     # 5% 여유
+    return int(min(24000, max(400, w*1.10))), h, b     # 10% 여유(실측 대비 중앙값 약 1.09, 최소 약 0.94)

@@ -1,0 +1,15 @@
+/* 배치 순서 제안(2026-11-27, 2026-11-30) */
+.layout-order { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--studio-line, #d9ded6); }
+.layout-order h3 { margin: 0; font-size: 16px; }
+.layout-order p { margin: 4px 0 8px; font-size: 13px; }
+.layout-order-dialog { max-width: min(880px, calc(100vw - 32px)); width: 100%; border: 1px solid var(--studio-line, #d9ded6); border-radius: 12px; padding: 20px; }
+.layout-order-dialog h2 { margin: 0 0 6px; font-size: 18px; }
+.layout-order-summary { margin: 0 0 12px; font-size: 14px; }
+.layout-order-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.layout-order-compare h3 { margin: 0 0 6px; font-size: 14px; }
+.layout-order-compare h3 small { font-weight: 400; color: var(--studio-muted, #66706a); }
+.layout-order-compare ol { list-style: none; margin: 0; padding: 0; max-height: 52vh; overflow: auto; }
+.layout-order-compare li { display: grid; grid-template-columns: 82px 1fr auto; gap: 8px; padding: 5px 2px; border-bottom: 1px solid var(--studio-line, #eef0ec); font-size: 13px; }
+.layout-order-compare li em { font-style: normal; color: var(--studio-muted, #66706a); }
+.layout-order-compare mark { background: #fff2a8; padding: 0 2px; border-radius: 3px; }
+@media (max-width: 640px) { .layout-order-compare { grid-template-columns: 1fr; } }

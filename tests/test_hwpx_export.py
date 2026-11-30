@@ -66,10 +66,22 @@ class HwpxExportTests(unittest.TestCase):
         return SimpleNamespace(returncode=0,stdout='모의 변환 성공',stderr='')
 
     def export_with_mock_converter(self):
+        # 단 균등 정렬은 한글로 시험지를 그려야 하므로 여기서는 건너뛴다(test_layout_falls_back_* 참고).
         with patch.object(server,'hwp_conversion_available',return_value=True), \
+             patch.object(server,'_balance_paper',return_value=server._conversion('skipped','')), \
              patch.object(server.subprocess,'run',side_effect=self.successful_process) as run:
             bundle=server.export_exam(self.exam)
         return bundle,run
+
+    def test_layout_falls_back_to_the_plain_paper_when_hancom_cannot_draw_it(self):
+        with patch.object(server,'hwp_conversion_available',return_value=True), \
+             patch.object(server.subprocess,'run',side_effect=self.successful_process):
+            bundle=server.export_exam(self.exam)
+        self.assertEqual(bundle['layout']['status'],'failed')
+        self.assertIn('기본 배치',bundle['layout']['message'])
+        self.assertEqual(bundle['conversion']['status'],'ready')
+        folder=core.exam_path(self.exam['id'])/'exports'/bundle['id']
+        self.assertFalse(any((folder/name).exists() for name in server.LAYOUT_SCRATCH))
 
     def store_bundle(self,bundle):
         exam=core.read_exam(self.exam['id'])

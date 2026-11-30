@@ -23,8 +23,12 @@ def main():
         for margin in ('LeftMargin','RightMargin','TopMargin','BottomMargin'):setattr(page.PageDef,margin,1000)
         page.PageDef.HeaderLen=0;page.PageDef.FooterLen=0
         hwp.set_pagedef(page)
-        hwp.insert_text(data['text'])
+        lines=str(data['text']).replace('\r\n','\n').split('\n')    # 여러 줄 글씨(말풍선 등, 2026-11-27): 줄마다 문단을 나눈다
+        for i,line in enumerate(lines):
+            if i: hwp.BreakPara()
+            if line: hwp.insert_text(line)
         hwp.HAction.Run('SelectAll')
+        if len(lines)>1: hwp.HAction.Run('ParagraphShapeAlignCenter')
         shape=hwp.CharShape
         for lang in ('Hangul','Latin','Hanja','Japanese','Other','Symbol','User'):
             shape.SetItem('FaceName'+lang,'신명 중명조')
@@ -42,7 +46,11 @@ def main():
         # Keep proof of the font the PDF actually used, not only a requested face name.
         out.with_suffix('.font.json').write_text(json.dumps({'face':applied.Item('FaceNameHangul'),'type':applied.Item('FontTypeHangul'),'pdf_fonts':doc[0].get_fonts(full=True)},ensure_ascii=False),encoding='utf-8')
         # Hancom emits its HFT outlines as anonymous Type3 fonts (T1, T2...).
-        if not fonts or not all(f[2]=='Type3' for f in doc[0].get_fonts(full=True)): raise ValueError('신명 중명조 HFT 윤곽선 출력 확인 실패')
+        # 신명 중명조에 없는 기호(Ⅰ·Ⅱ·■·□ 등)는 한글이 다른 글꼴로 대신 그린다. 글자(한글·영문·숫자)가 아닌 기호 조각만 허용한다(2026-11-27).
+        kinds={f[3].split('+')[-1]:f[2] for f in doc[0].get_fonts(full=True)}|{f[4]:f[2] for f in doc[0].get_fonts(full=True)}
+        letters=lambda t:any(ch.isalnum() and not ('Ⅰ'<=ch<='ⅿ') for ch in t)
+        if not fonts or not any(kinds.get(s['font'].split('+')[-1])=='Type3' for s in spans) or any(kinds.get(s['font'].split('+')[-1])!='Type3' and letters(s['text']) for s in spans):
+            raise ValueError('신명 중명조 HFT 윤곽선 출력 확인 실패')
         pix=doc[0].get_pixmap(matrix=pymupdf.Matrix(3,3),alpha=False)
         image=Image.frombytes('RGB',(pix.width,pix.height),pix.samples)
         mask=ImageOps.invert(image.convert('L'));box=mask.getbbox()

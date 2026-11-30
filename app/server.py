@@ -20,6 +20,7 @@ import urllib.parse
 import zipfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from . import core, cli, codex_setup, diagrams, formats, images, kice, labels, literature, maps, runtime, updates, variants, vectors
+from . import layout_order, paper_layout, quality
 from .catalog import subjects, subject_name, GROUP_OF
 from .hwpx import validate_hwpx_package
 
@@ -149,8 +150,9 @@ def export_exam(exam, *, convert_hwpx=True):
     eid=exam['id']; folder=core.exam_path(eid)
     stamp=core.uid(); out=folder/'exports'/stamp; out.mkdir(parents=True)
     from tools import gen
-    hml=gen.build(src=str(core.TEMPLATE),out=str(out/'문항지_초안.hml'),exam=str(folder),title=exam['title'],records=cards_to_records(exam['cards'],exam.get('sets')),
+    options=dict(src=str(core.TEMPLATE),exam=str(folder),title=exam['title'],records=cards_to_records(exam['cards'],exam.get('sets')),
         school=exam.get('school',''),subject=re.sub(r'\s*\((?:중|고등)학교\)$','',subject_name(exam['subject'])) if exam.get('subject') else exam['title'],passage_size=exam.get('passage_size','11'))
+    hml=gen.build(out=str(out/'문항지_초안.hml'),**options)
     assets=[]
     for c in exam['cards']:
         blocks=core.material_blocks(c); raws={}
@@ -172,18 +174,54 @@ def export_exam(exam, *, convert_hwpx=True):
                 big=[images.half_width(b,base(b),len(run)) if (b.get('image') or {}).get('file') else raws[b['id']] for b in run]
                 assets.append((c['no'],block['id'],images.side_by_side(big,[b['label'].strip() for b in run])))
             else: assets.append((c['no'],block['id'],raws[block['id']]))
+    layout=_balance_paper(out,exam,assets,options) if convert_hwpx else _conversion('skipped','테스트에서 단 균등 정렬을 건너뛰었습니다.')
+    hml=layout.pop('hml',hml)
     for student,name in [(True,'시험지_학생용.hml'),(False,'시험지_교사용.hml')]:
         (out/name).write_text(images.embed(hml,assets,student),encoding='utf-8')
     from .answers import build_answer_hml
     build_answer_hml(exam['title'],exam['cards'],out/'정답과해설.hml')
     core.export_xlsx(exam['cards'],out/'문항카드.xlsx')
     digest=core.export_digest(exam)
-    core.atomic(out/'검수기록.json',{'title':exam['title'],'created':core.now(),'revision':exam['revision'],'content_digest':digest,'report':report,'cards':exam['cards'],'hml_status':'XML·표·그림 검증 완료 / 한글 페이지 배치·수식 재계산 확인 필요'})
-    bundle={'id':stamp,'created':core.now(),'revision':exam['revision'],'content_digest':digest}
+    core.atomic(out/'검수기록.json',{'title':exam['title'],'created':core.now(),'revision':exam['revision'],'content_digest':digest,'report':report,'cards':exam['cards'],'layout':layout,'hml_status':'XML·표·그림 검증 완료 / 한글 페이지 배치·수식 재계산 확인 필요'})
+    bundle={'id':stamp,'created':core.now(),'revision':exam['revision'],'content_digest':digest,'layout':layout}
     return refresh_export_bundle(out,bundle,convert_hwpx=convert_hwpx)
 
 def _conversion(status,message):
     return {'status':status,'message':message}
+
+LAYOUT_SCRATCH=('.배치원본.hml','.배치measure.hml','.배치measure.pdf','.배치check.hml','.배치check.pdf')
+
+def _render_layout_pdf(folder,hml,name):
+    """균등 정렬 측정·확인용 시험지를 한글로 그린다. 수식 크기는 한글이 다시 계산한다(실제 출력과 같은 높이)."""
+    source=folder/f'.배치{name}.hml'; pdf=folder/f'.배치{name}.pdf'
+    source.write_text(hml,encoding='utf-8'); pdf.unlink(missing_ok=True)
+    command=[sys.executable,str(core.ROOT/'tools'/'layout_measure.py'),str(source),str(pdf)]
+    with HWP_CONVERSION_LOCK:
+        result=subprocess.run(command,capture_output=True,encoding='utf-8',errors='replace',timeout=240,
+                              creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
+    if result.returncode or not pdf.is_file():
+        raise paper_layout.LayoutError('한글로 시험지를 그리지 못했습니다. '+' '.join(x for x in (_tail(result.stdout),_tail(result.stderr)) if x))
+    return pdf
+
+def _balance_paper(folder,exam,assets,options):
+    """시험지 균등 정렬(2026-11-30 교사 지정): 한글로 문항 높이를 재어 단마다 고르게 놓는다. 못 하면 기본 배치로 둔다."""
+    if not hwp_conversion_available():
+        return _conversion('unavailable','이 PC에서 한글 자동 변환을 쓸 수 없어 단 균등 정렬 없이 만들었습니다.')
+    from tools import gen
+    build=lambda layout:gen.build(out=str(folder/'.배치원본.hml'),layout=layout,**options)
+    embed=lambda text:images.embed(text,assets,False)
+    render=lambda text,name:_render_layout_pdf(folder,text,name)
+    try:
+        hml,report=paper_layout.balance(build,embed,render,[c.get('set_id') or None for c in exam['cards']])
+    except (Exception,SystemExit) as exc:
+        return _conversion('failed',f'단 균등 정렬을 하지 못해 기본 배치로 만들었습니다. {exc}')
+    finally:
+        for name in LAYOUT_SCRATCH: (folder/name).unlink(missing_ok=True)
+    (folder/'문항지_초안.hml').write_text(hml,encoding='utf-8')
+    core.atomic(folder/LAYOUT_CACHE,{'version':2,'cards':[c['id'] for c in exam['cards']],'report':report})
+    layout=_conversion('balanced',f"단마다 문항을 고르게 놓았습니다({report['pages']}쪽, 단 {len(report['columns'])}개).")
+    layout['hml']=hml
+    return layout
 
 def _write_conversion_audit(folder,conversion):
     path=folder/'검수기록.json'
@@ -400,6 +438,19 @@ def refresh_export_bundle(folder,bundle,*,convert_hwpx=True):
         bundle['files']=_published_export_files(folder,conversion)
     return bundle
 
+LAYOUT_CACHE='.배치측정.json'
+
+def layout_proposal(exam,data):
+    """배치 순서 제안(2026-11-27, 2026-11-30 균등 정렬 기준): 출력할 때 한글로 잰 문항 높이로 새 순서를 찾는다. 시험 데이터는 바꾸지 않는다."""
+    export_id=str(data.get('export_id') or '')
+    bundle=next((item for item in exam.get('exports',[]) if item.get('id')==export_id),None)
+    if bundle is None: raise ValueError('출력 버전 오류')
+    if bundle.get('content_digest')!=core.export_digest(exam):
+        raise ValueError('현재 문항과 다른 출력본입니다. 시험지를 다시 만든 뒤 배치 순서를 제안받으세요.')
+    cache=core.exam_path(exam['id'])/'exports'/export_id/LAYOUT_CACHE
+    measured=json.loads(cache.read_text(encoding='utf-8')) if cache.is_file() else None
+    return layout_order.plan(exam['cards'],measured)
+
 def recalculate_export(exam,export_id):
     bundle=next((item for item in exam.get('exports',[]) if item.get('id')==export_id),None)
     if bundle is None: raise ValueError('출력 버전 오류')
@@ -566,6 +617,7 @@ def finalize_image(eid,card,override_validation_digest=None):
     validation_digest=core.image_validation_digest(card)
     if failed_checks and override_validation_digest!=validation_digest:
         raise ValueError('그림 제약 검사 결과를 확인하고 명시적으로 승인해 주세요.')
+    if core.image_plan_confirmed(card): im['context']=core.image_context(card)   # 교사가 지금 문항 내용으로 계획을 확인하고 그림을 확정했다
     base=asset_path(eid,im['file'])
     if hashlib.sha256(base.read_bytes()).hexdigest()!=im['sha256']: raise ValueError('배경 그림 파일이 변경되었습니다.')
     if card.get('image_scene') is not None:
@@ -872,8 +924,16 @@ def launch_job(eid, payload):
                 core.save_exam(current)
         raster=core.raster_mode(card) if kind=='image' else ''
         if raster and provider!='codex': raise ValueError('창작 요소 PNG는 Codex(ChatGPT 로그인)로만 만들 수 있습니다. 그림 방식을 SVG 선화로 바꾸거나 Codex를 골라 주세요.')
+        def staged_question():
+            """설계서 → 초안 → 기계 검증 → 비판 → 고치기(quality.generate, 2026-11-26)."""
+            def run(extra,schema,tag):
+                prompt=cli.prompt_for(card,'question',feedback,subject_name(exam['subject']),'',exam['subject'],context)+'\n\n'+extra
+                return cli.execute(provider,folder/f"{card['id']}-{tag}",prompt,schema,str(payload.get('model','')),cancel)
+            report=lambda text:(job.update(message=item_name+text),core.atomic(folder/'job.json',job))
+            return quality.generate(run,card,feedback,report)
         if raster and card.get('image_mode')=='flexible' and raster=='whole':
             result={'svg':images.WHOLE_PLACEHOLDER,'constraints':[],'review_note':''}     # 그림 전체가 PNG 한 장이면 배치용 SVG가 필요 없다
+        elif kind=='question' and card.get('authoring_mode')!='variant': result=staged_question()
         else: result=execute(kind)
         if cancel.is_set(): raise ValueError('작업을 취소했습니다.')
         if kind=='question':
@@ -1022,8 +1082,6 @@ class Handler(BaseHTTPRequestHandler):
                            'hwp_conversion_available':hwp_conversion_available(),'legacy':legacy}); return
             if p=='/api/standards': self.send(core.standards()); return
             if p=='/api/kice/index': self.send(variants.pack_index(q.get('subject',[''])[0])); return
-            if p=='/api/kice/status': self.send(kice.status()); return
-            if p=='/api/update/status': self.send(updates.check(q.get('force',[''])[0]=='1')); return
             if p=='/api/kice/image': self.send(variants.pack_image(q.get('key',[''])[0]),content_type='image/webp'); return
             if p.startswith('/api/sources/'):
                 _,_,_,eid,name=p.split('/')
@@ -1077,6 +1135,7 @@ class Handler(BaseHTTPRequestHandler):
             static.update({path:path.lstrip('/') for path in ('/favicon.ico','/favicon-192.png','/icons/studio.svg','/icons/testcraft.svg','/icons/icon-16.png','/icons/icon-24.png','/icons/icon-32.png','/icons/icon-48.png','/icons/icon-64.png','/icons/icon-128.png','/icons/icon-180.png','/icons/icon-192.png','/icons/icon-256.png','/icons/icon-512.png','/site.webmanifest')})
             static.update({path:path.lstrip('/') for path in ('/tutorials.js','/tutorials.css','/tutorials-manifest.json','/passage-sets.js','/passage-sets.css','/written.js','/map-editor.js','/formats.js','/variant.js','/variant.css','/update.js','/update.css','/map-editor.css','/spec-form.js','/spec-form.css')})
             # Bundled help videos, captions and posters (tools/media_v2/build_help.py); names are checked, not listed.
+            static.update({'/layout-order.js':'layout-order.js','/layout-order.css':'layout-order.css'})   # 문항 배치 정렬(2026-11-27)
             if re.fullmatch(r'/tutorials/[0-9]{2}-[a-z-]+\.(mp4|vtt|jpg)',p) and (core.ROOT/'app/static'/p.lstrip('/')).is_file():
                 static[p]=p.lstrip('/')
             if p not in static: self.send({'error':'페이지 없음'},404); return
@@ -1308,7 +1367,9 @@ class Handler(BaseHTTPRequestHandler):
                             else:
                                 if not core.cards_approved(exam): raise ValueError('문항카드 전체 승인이 필요합니다.')
                                 if not core.image_plan_confirmed(card): raise ValueError('그림 유형과 제작 범위를 먼저 확인해 주세요.')
-                                if not card['image'] or card['image'].get('context')!=core.image_context(card): raise ValueError('현재 문항의 그림을 먼저 생성해 주세요.')
+                                # 문항 글이 바뀐 뒤에도 교사가 제작 계획을 다시 확인했으면(계획 확인에 현재 문항 내용이 들어 있다) 기존 그림을 그대로 확정할 수 있다.
+                                # 예전에는 선지 글자 하나만 고쳐도 그림을 새로 만들어야 했다(2026-11-27 교사 보고).
+                                if not card['image']: raise ValueError('현재 문항의 그림을 먼저 생성해 주세요.')
                                 image_approval_preflight(eid,card)
                                 check_results=core.image_check_results(card['image'].get('checks') or [])
                                 failures=[item for item in check_results if not item['ok']]
@@ -1369,6 +1430,8 @@ class Handler(BaseHTTPRequestHandler):
                 if path=='/api/export':
                     exam=core.read_exam(eid); bundle=export_exam(exam)
                     exam['exports'].append(bundle); self.send(exam_for_client(core.save_exam(exam))); return
+                if path=='/api/layout-order':
+                    self.send(layout_proposal(core.read_exam(eid),data)); return
                 if path=='/api/recalculate':
                     exam=core.read_exam(eid); rid=data['export_id']
                     recalculate_export(exam,rid)

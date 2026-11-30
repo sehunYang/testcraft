@@ -205,6 +205,16 @@ class DiagramTests(unittest.TestCase):
         self.assertLess(at['소비량(TWh)'][0], at['기온(°C)'][0])          # 두 축 이름이 칸의 양 끝에
         self.assertTrue(any('y2' in e for e in diagrams.errors(spec(type='chart', chart='scatter', lines=[{'name': 'a', 'axis': 'right', 'points': [[0, 0], [1, 1]]}]))))
         self.assertEqual(ch._scale([1800, 2024], {'min': 1800, 'max': 2024, 'step': 50}), (1800, 2024, [1800, 1850, 1900, 1950, 2000]))
+        # 반 폭((가)(나))에서 두 축 이름이 한 줄에 안 들어가면 왼쪽 이름을 한 줄 위로 올린다
+        half = (0, 0, 480, 640); ya, yb = {'label': '혈중 항체 농도(상댓값)'}, {'label': '항체 Y(상댓값)'}
+        self.assertGreater(ch._lift_names(True, ya, yb, half, 26), 0)
+        self.assertEqual(ch._lift_names(True, ya, yb, (0, 0, 1000, 640), 26), 0)
+        self.assertEqual(ch._lift_names(False, ya, yb, half, 26), 0)
+        pair = spec(type='panels', layout='row', items=[dict(type='chart', chart='line', caption=f'({c})', categories=['1', '2'],
+                    series=[{'name': 'A', 'values': [1, 2]}, {'name': 'B', 'values': [3, 4], 'axis': 'right'}], y=ya, y2=yb) for c in '가나'])
+        _, labels = diagrams.render(pair)
+        for a, b in [(l, m) for l in labels if l['text'] == ya['label'] for m in labels if m['text'] == yb['label'] and abs(m['x'] - l['x']) < 500]:
+            self.assertGreaterEqual(abs(a['y'] - b['y']), a['size'])        # 같은 칸의 두 이름은 줄이 다르다
         # 그래프 전체를 자른다: 선은 자를 값에서 나뉘어 실제 기울기로 띠 가장자리에 닿고, 띠는 그림 폭 전체를 지운다
         self.assertEqual(ch._split_at([(0, -70), (100, 30)], [-65, -5]), [(0, -70), (5.0, -65), (65.0, -5), (100, 30)])
         self.assertIn('fill="white"', svg)

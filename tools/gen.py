@@ -6,6 +6,7 @@
   ※ 자세한 절차와 함정은 instructions/HWPML-문항지-생성-지침.md 참조
 """
 import io, os, re, sys, glob, copy, openpyxl, xml.etree.ElementTree as ET
+from decimal import Decimal, InvalidOperation
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -20,6 +21,8 @@ if not os.path.exists(TPL_PATH):
 with io.open(TPL_PATH, encoding='utf-8-sig') as template_file:
     TPL = template_file.read()
 # 한글을 글자 단위로 끊지 않는다. 줄은 어절(띄어쓰기) 단위로만 넘어간다.
+# HML BreakNonLatinWord="false"가 한글의 '어절' 줄나눔이다. HWPX로 바꾸면 이름이 거꾸로 보여 "false"→BREAK_WORD, "true"→KEEP_WORD가 되지만,
+# 실제 인쇄에서 KEEP_WORD 쪽이 낱말 중간("회랑/의")에서 끊긴다(2026-11-27 한글 PDF로 확인). 이름만 보고 바꾸지 말 것.
 HEAD = TPL[TPL.index('<HEAD '):TPL.index('</HEAD>')+7].replace('BreakNonLatinWord="true"', 'BreakNonLatinWord="false"')
 TROOT = ET.fromstring(TPL)
 TP = TROOT.find('.//SECTION').findall('P')
@@ -45,8 +48,9 @@ def markpen(text_el, color=HL_COLOR):
         if not txt.strip():
             continue
         ch.text = None
-        b = ET.SubElement(ch, 'MARKPENBEGIN', {'Color': color})
+        b = ET.Element('MARKPENBEGIN', {'Color': color})
         b.tail = txt
+        ch.insert(0, b)                                  # 묶음 빈칸(NBSPACE) 같은 자식이 있어도 맨 앞에서 시작한다
         ET.SubElement(ch, 'MARKPENEND')
 
 PS_ITEM, PS_NORM, PS_CENTER, PS_RIGHT = '46', '1', '20', '27'
@@ -76,6 +80,14 @@ def E_eq(script):
 
 # ── 텍스트($수식$ 포함) → TEXT 요소 목록 ────────────────────
 def runs(line, cs=CS_BODY):
+    # ⟦A⟧ 는 평가원처럼 테두리 친 네모 글자 빈칸 " A "로 인쇄한다(2026-11-26 교사 편집본).
+    if '⟦' in line:
+        out = []
+        for i, part in enumerate(re.split(r'⟦(.+?)⟧', line)):
+            if i % 2:
+                t = ET.Element('TEXT', {'CharShape': boxed_shape(cs)}); ET.SubElement(t, 'CHAR').text = f' {part} '; out.append(t)
+            elif part: out += runs(part, cs)
+        return out or runs('', cs)
     # [[구절]] in a passage is printed underlined (㉠·ⓐ marks the questions point at).
     if '[[' in line and cs in UNDERLINED:
         out = []
@@ -106,15 +118,43 @@ ADVANCE = {' ': 550, '.': 264, ',': 264, '?': 564, '!': 360, '(': 432, ')': 408,
            **dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', (877, 769, 769, 817, 745, 721, 817, 865, 372, 504, 865, 708, 1057, 865, 817, 696, 829, 781, 708, 853, 853, 865, 1141, 829, 841, 660))),
            **dict(zip('abcdefghijklmnopqrstuvwxyz', (564, 612, 528, 600, 528, 384, 649, 624, 300, 348, 612, 300, 937, 624, 564, 588, 612, 444, 528, 396, 612, 649, 925, 649, 624, 528))),
            **{d: 550 for d in '0123456789'}}          # 한양신명조 11pt 실측 (한글 PDF, hwpunit). 없는 글자는 전각.
-SQUEEZE_MAX, WIDEN_MAX, FIT_MARGIN = 6, 5, 120      # 줄일 자간 한도(%), 넓힐 자간 한도(%), 추정 오차 여유
+SQUEEZE_MAX, WIDEN_MAX, FIT_MARGIN = 10, 5, 120     # 줄일 자간 한도(%, 교사 편집본은 -13까지 써서 줄을 채움), 넓힐 자간 한도(%), 추정 오차 여유
 COLUMN_W = 31041                                    # 2단 한 단의 폭
 ITEM_HANG = 1000                                    # 문항 문단 둘째 줄부터 들여 쓰는 폭
 # 칸 안에서 글이 실제로 차지하는 폭 (한글 PDF 실측, hwpunit).
 BOX_W, BOGI_W, COND_W, LONG_W = 30600, 28000, 29800, 29400
 CHARS = {c.get('Id'): c for c in TROOT.find('.//CHARSHAPELIST')}
 PARAS = {p.get('Id'): p for p in TROOT.find('.//PARASHAPELIST')}
+# 발문 문단: 첫 줄만 문두 둘째 줄과 같은 자리(ITEM_HANG)에서 시작하고, 다음 줄부터는 단 왼쪽 끝에서 시작한다
+# (2026-11-27 교사 지적: 1학기 시험지처럼 발문 첫 줄만 들여 쓴다).
+# HML 문단 여백은 HWPX의 두 배 단위다(문항 문단 Indent -2000 → HWPX intent -1000).
+_QUESTION = copy.deepcopy(PARAS['1'])
+PS_QUESTION = str(max(int(i) for i in PARAS) + 1)
+_QUESTION.set('Id', PS_QUESTION); _QUESTION.set('BreakNonLatinWord', 'false')
+_QUESTION.find('PARAMARGIN').set('Left', '0'); _QUESTION.find('PARAMARGIN').set('Indent', str(ITEM_HANG * 2))
+PARAS[PS_QUESTION] = _QUESTION
+HEAD = HEAD.replace('</PARASHAPELIST>', ET.tostring(_QUESTION, encoding='unicode') + '</PARASHAPELIST>')
+# '바탕글' 스타일의 정의만은 학교 양식 그대로(한글 줄 나눔 = 글자) 둔다(2026-11-30 교사 지정).
+# 한글은 붙여 넣을 때 원본 스타일과 값이 같은 문단 속성을 대상 문서 스타일의 값으로 바꾼다. 스타일까지 어절로 두면
+# 학교 양식에 붙이는 순간 모든 문단이 글자 단위로 바뀌어 줄별 자간이 어긋난다. 스타일과 다른 값(문단 직접 서식)은 그대로 남는다.
+_STYLE_BASE = copy.deepcopy(PARAS['1'])
+PS_STYLE_BASE = str(max(int(i) for i in PARAS) + 1)
+_STYLE_BASE.set('Id', PS_STYLE_BASE)
+assert _STYLE_BASE.get('BreakNonLatinWord') == 'true', '학교 양식의 바탕글 줄 나눔 기준이 바뀌었습니다.'
+PARAS[PS_STYLE_BASE] = _STYLE_BASE
+HEAD = HEAD.replace('</PARASHAPELIST>', ET.tostring(_STYLE_BASE, encoding='unicode') + '</PARASHAPELIST>')
+HEAD, _styled = re.subn(r'(<STYLE [^>]*\bId="0"[^>]*\bParaShape=")1(")', rf'\g<1>{PS_STYLE_BASE}\2', HEAD)
+assert _styled == 1, '바탕글 스타일을 찾지 못했습니다.'
+HEAD = re.sub(r'<PARASHAPELIST Count="\d+"', f'<PARASHAPELIST Count="{len(PARAS)}"', HEAD)
 _SPACED, _KEEP = {}, {}
 _CENTERED = set()
+
+def score_text(value):
+    """배점 표기(2026-11-30 교사 지정): 정수도 소수 한 자리로(4 → 4.0). 둘째 자리가 있으면 그대로(4.25). 저장값은 바꾸지 않는다."""
+    text = str(value if value is not None else '').strip()
+    try: number = Decimal(text).normalize()
+    except InvalidOperation: return text
+    return f'{number:.1f}' if number.as_tuple().exponent >= -1 else format(number, 'f')
 
 def font_size(cs): return int(CHARS[cs].get('Height'))
 
@@ -132,6 +172,18 @@ def spaced(cs, pct):
         _SPACED[key] = shape
     return _SPACED[key].get('Id')
 
+BOX_BORDER = '3'                                    # 양식의 실선 테두리(0.12 mm 네 변)
+
+def boxed_shape(cs):
+    """같은 글자 모양에 글자 테두리만 친 글자 모양 번호(네모 글자 빈칸). 머리에는 spaced()와 함께 들어간다."""
+    key = (cs, 'box')
+    if key not in _SPACED:
+        shape = copy.deepcopy(CHARS[cs])
+        shape.set('Id', str(max(int(i) for i in CHARS) + 1 + len(_SPACED)))
+        shape.set('BorderFillId', BOX_BORDER)
+        _SPACED[key] = shape
+    return _SPACED[key].get('Id')
+
 def text_width(text, cs):
     # 자간은 글자마다 그 글자 폭의 비율로 줄고 는다 (실측).
     size, gap = font_size(cs), base_spacing(cs)
@@ -141,9 +193,14 @@ def _tokens(line, cs, style=''):
     """띄어쓰기로 나눈 어절 목록. 어절은 글자·수식 조각을 묶고, 뒤따르는 공백 폭을 따로 안다.
     glyphs 는 자간의 영향을 받는 글자 폭의 합이다(수식은 자간을 따르지 않는다)."""
     tokens = [dict(parts=[], width=0.0, glyphs=0, space=0.0)]
-    for i, chunk in enumerate(re.split(r'\[\[(.+?)\]\]', line)):
+    for i, chunk in enumerate(re.split(r'(\[\[.+?\]\]|⟦.+?⟧)', line)):
         if not chunk: continue
-        mark = 'u' if i % 2 else style
+        mark = style
+        if i % 2 and chunk.startswith('⟦'):                 # 네모 글자 빈칸: 띄어 쓴 한 덩어리로 앉힌다
+            boxed = f' {chunk[1:-1]} '
+            tokens[-1]['parts'].append(('text', boxed, 'x')); tokens[-1]['width'] += text_width(boxed, cs); tokens[-1]['glyphs'] += text_width(boxed, cs)
+            continue
+        if i % 2: chunk, mark = chunk[2:-2], 'u'
         for kind, part in math_segments(chunk):
             if kind == 'math':
                 tokens[-1]['parts'].append(('math', part, mark)); tokens[-1]['width'] += eq_metrics(eqscript(part))[0]
@@ -154,14 +211,54 @@ def _tokens(line, cs, style=''):
                     # 밑줄 구절 바로 뒤의 띄어쓰기는 밑줄을 잇지 않는다(같은 모양일 때만 앞 조각에 붙인다)
                     if tokens[-1]['parts'] and tokens[-1]['parts'][-1][0] == 'text' and tokens[-1]['parts'][-1][2] == mark: tokens[-1]['parts'][-1] = ('text', tokens[-1]['parts'][-1][1] + piece, mark)
                     else: tokens[-1]['parts'].append(('text', piece, mark))
-                    tokens[-1]['space'] += text_width(piece, cs); tokens[-1]['glyphs'] += text_width(piece, cs)
+                    tokens[-1]['space'] += text_width(piece, cs)   # 띄어쓰기는 자간으로 줄거나 늘지 않는다고 보고 glyphs에서 뺀다(2026-11-27)
                     tokens.append(dict(parts=[], width=0.0, glyphs=0, space=0.0))
                 else:
                     tokens[-1]['parts'].append(('text', piece, mark)); tokens[-1]['width'] += text_width(piece, cs); tokens[-1]['glyphs'] += text_width(piece, cs)
     return [t for t in tokens if t['parts']]
 
+UNIT = re.compile(r'(?:\\mathrm\{)?(?:k?g|mg|[kcm]?m|s|ms|h|min|k?J|K|N|W|k?Pa|m?L|mol|Hz|V|A|Ω|℃|°C|%|cm/s|m/s|m/s²|m/s\^\{?2\}?|kg·m/s)(?![A-Za-z])')
+LABEL = re.compile(r"^\(?(?:[A-Z](?:_\{?\w{1,3}\}?)?|[a-z]_\{?\w{1,3}\}?)'?\)?[가-힣]{0,2}[,.]?$")
+PARTICLE_END = tuple('은는이가을를에의와과도로서고며면다여요')
+BOUND = re.compile(r'^(?:것|수|때|만큼|뿐|데)(?:이다|이고|이며|이|을|를|은|는|에|에서|도|의|과|와|만|으로|로)?[.,]?$')
+GLUE_MAX = 0.3                                      # 붙여 둔 덩어리가 한 줄의 이 비율을 넘으면 붙이지 않는다(길면 앞줄 띄어쓰기가 크게 벌어진다)
+NOT_NOUN = ('동안', '사이', '때', '후', '뒤', '중', '전', '각각', '모두', '또는', '및', '그리고', '각')
+
+def _plain(token):
+    return ''.join(part if kind == 'text' else part.replace('$', '') for kind, part, _ in token['parts']).strip()
+
+def _glued(a, b):
+    """a 와 b 사이에서 줄을 넘기지 않는다(교사 편집본에서 뽑은 의미 단위, 2026-11-27):
+    수와 단위(90 g), 기호 나열(A, B, C의), 이름과 기호(유리구 A를, 점 P), 보조 용언(옳지 않은), 의존 명사(나타낸 것이다, 수 있다)."""
+    x, y = _plain(a), _plain(b)
+    if not x or not y: return False
+    x = x.split()[-1]                                   # 앞 덩어리의 마지막 어절
+    if x in NOT_NOUN: return False
+    last = a['parts'][-1] if a['parts'][-1][1].strip() else (a['parts'][-2] if len(a['parts']) > 1 else a['parts'][-1])
+    number = (last[0] == 'math' and re.fullmatch(r'[\d.\s{},\\-]+', last[1].strip())) or re.search(r'\d$', x)
+    if number and UNIT.match(y.lstrip('$')): return True
+    if LABEL.match(y) and (x.endswith(',') and LABEL.match(x) or re.fullmatch(r'[가-힣]{1,4}', x) and not x.endswith(PARTICLE_END)): return True
+    if x.endswith('지') and y.startswith('않'): return True
+    if x == '수' and y.startswith(('있', '없')): return True
+    if re.search(r'[ㄴ-ㅎ가-힣]$', x) and re.search(r'(?:[ㄴㄹ]|[은는을던할한된될낸릴인운울])$', x) and BOUND.match(y): return True
+    return False
+
+def _glue(tokens, limit):
+    out = []
+    for t in tokens:
+        if out and _glued(out[-1], t) and out[-1]['width'] + out[-1]['space'] + t['width'] <= limit * GLUE_MAX:
+            p = out[-1]
+            parts = list(p['parts'])
+            # 붙인 자리의 띄어쓰기는 한글의 묶음 빈칸으로 찍어 한글도 그 자리에서 줄을 넘기지 않게 한다
+            kind, text, mark = parts[-1]
+            if kind == 'text' and text.endswith(' '): parts[-1] = (kind, text.rstrip(' ') + NBSP, mark)
+            out[-1] = dict(parts=parts + t['parts'], width=p['width'] + p['space'] + t['width'], glyphs=p['glyphs'] + t['glyphs'], space=t['space'])
+        else: out.append(t)
+    return out
+
 def _lay_out(tokens, cs, first, rest, offset):
     """어절을 줄에 앉히고 줄마다 더할 자간(%)을 정한다. 마지막 줄은 그대로 둔다."""
+    tokens = _glue(tokens, min(first, rest))
     lines = []; line = []; used = offset; width = first - FIT_MARGIN
     def close(pct):
         nonlocal line, used, width
@@ -182,19 +279,30 @@ def _lay_out(tokens, cs, first, rest, offset):
     if line: lines.append((line, 0))
     return lines
 
+NBSP = '\u00a0'                                     # 글 속 표시: HML <NBSPACE/>(묶음 빈칸)로 찍는다
+
+def _char_add(char, text):
+    """CHAR에 글자를 잇는다. NBSP는 <NBSPACE/> 요소로 바꾼다."""
+    pieces = text.split(NBSP)
+    kids = list(char)
+    if kids: kids[-1].tail = (kids[-1].tail or '') + pieces[0]
+    else: char.text = (char.text or '') + pieces[0]
+    for piece in pieces[1:]:
+        ET.SubElement(char, 'NBSPACE').tail = piece
+
 def _emit(lines, cs):
     out = []
     for tokens, pct in lines:
         for token in tokens:
             for kind, part, mark in token['parts']:
                 base = UNDERLINED.get(cs, cs) if mark == 'u' else CS_BOLD if mark == 'b' else cs
-                shape = spaced(base, pct)
+                shape = boxed_shape(cs) if mark == 'x' else spaced(base, pct)
                 if kind == 'math':
                     t = ET.Element('TEXT', {'CharShape': shape}); t.append(E_eq(eqscript(part))); out.append(t)
                 elif out and out[-1].get('CharShape') == shape and out[-1].find('CHAR') is not None and out[-1].find('EQUATION') is None:
-                    out[-1].find('CHAR').text += part
+                    _char_add(out[-1].find('CHAR'), part)
                 else:
-                    t = ET.Element('TEXT', {'CharShape': shape}); ET.SubElement(t, 'CHAR').text = part; out.append(t)
+                    t = ET.Element('TEXT', {'CharShape': shape}); _char_add(ET.SubElement(t, 'CHAR'), part); out.append(t)
     return out or runs('', cs)
 
 def fit_runs(line, cs, first, rest=None, offset=0):
@@ -205,24 +313,27 @@ def question_paragraphs(line, tag, ps, prefix=None, tag_bold=False):
     """발문 + 배점. 배점이 그 줄에 온전히 들어가면 잇고, 아니면 다음 줄에 오른쪽 맞춤으로 둔다."""
     p = ET.Element('P', {'ParaShape': ps, 'Style': '0'})
     offset = 0; rest = COLUMN_W
+    first = COLUMN_W - ITEM_HANG if ps == PS_QUESTION else COLUMN_W   # 발문은 첫 줄만 들여 쓴다
     if prefix:
         t = ET.SubElement(p, 'TEXT', {'CharShape': CS_NUM}); ET.SubElement(t, 'CHAR').text = prefix
         offset = text_width(prefix, CS_NUM); rest = COLUMN_W - ITEM_HANG
     words = _tokens(line, CS_BODY)
     if words:
         tail = words[-1]
-        tail['parts'].append(('text', ' ', '')); tail['space'] += ADVANCE[' ']; tail['glyphs'] += ADVANCE[' ']
+        tail['parts'].append(('text', ' ', '')); tail['space'] += ADVANCE[' ']
     mark = 'b' if tag_bold else ''
     width = text_width(tag, CS_BOLD if tag_bold else CS_BODY)
     glued = dict(parts=[('text', tag, mark)], width=width, glyphs=width, space=0.0)
-    lines = _lay_out(words + [glued], CS_BODY, COLUMN_W, rest, offset)
-    if lines[-1][0][0] is not glued:                    # 배점이 온전히 이어진다
+    lines = _lay_out(words + [glued], CS_BODY, first, rest, offset)
+    tag_line = next((l for l in lines if glued in l[0]), None)
+    # 배점이 온전히 이어진다. 단 배점 줄을 자간으로 줄여야 들어가면 한글에서 넘치기 쉬우므로(2026-11-27 6번) 오른쪽 맞춤 줄로 뺀다.
+    if lines[-1][0][0] is not glued and tag_line is not None and tag_line[1] >= 0:
         for t in _emit(lines, CS_BODY): p.append(t)
         return [p]
     # 배점이 줄을 넘어가면 어절만 앉히고 배점은 오른쪽 맞춤 줄로 뺀다.
     if words:
-        words[-1]['parts'].pop(); words[-1]['space'] -= ADVANCE[' ']; words[-1]['glyphs'] -= ADVANCE[' ']
-    for t in _emit(_lay_out(words, CS_BODY, COLUMN_W, rest, offset), CS_BODY): p.append(t)
+        words[-1]['parts'].pop(); words[-1]['space'] -= ADVANCE[' ']
+    for t in _emit(_lay_out(words, CS_BODY, first, rest, offset), CS_BODY): p.append(t)
     right = ET.Element('P', {'ParaShape': PS_RIGHT, 'Style': '0'})
     t = ET.SubElement(right, 'TEXT', {'CharShape': CS_BOLD if tag_bold else CS_BODY}); ET.SubElement(t, 'CHAR').text = tag
     return [p, right]
@@ -325,6 +436,7 @@ def stacked_pair_table(header, rows, ans=None):
         row.append(cell(num_cell, r + 1, 0, num_w, NUM[r], hl=bool(ans and r == ans - 1)))
         for j in range(columns):
             row.append(cell(text_cell, r + 1, j + 1, text_w, values[j] if j < len(values) else ''))
+        for c in row.findall('CELL'): _CENTERED.add(id(c.find('PARALIST')))     # 번호·내용 칸 상하 가운데(2026-11-26 교사 편집)
     tb.set('RowCount', str(len(rows) + 1)); tb.set('ColCount', str(columns + 1))
     return tb
 
@@ -332,10 +444,9 @@ def pick_kind(kind, rows):
     """짧은/중간/긴 은 내용 폭에 맞춰 자동 선택 (짝짓기형은 그대로)"""
     if kind in ('짝2', '짝3'): return kind
     mx = max(_txt_w(c) for r in rows for c in r)
-    # 분수가 든 답지는 세로로 커서 '짧은' 표에 넣으면 잘린다 → 최소 '중간'
-    has_frac = any(' over ' in eqscript(m) for r in rows for c in r
-                   for m in re.findall(r'\$([^$]+)\$', c))
-    if mx <= 3700 and not has_frac: return '짧은'
+    # 들어가는 가장 작은 양식을 고른다. 분수 답지도 한 줄 '짧은' 표에서 칸 높이가 늘어 잘리지 않는다
+    # (2026-11-26 교사 편집본에서 분수 선지를 1행×11열 표로 옮겨 확인, 예전의 '분수면 최소 중간' 규칙 폐지).
+    if mx <= 3700: return '짧은'
     if mx <= 7200:  return '중간'
     return '긴'
 
@@ -348,8 +459,13 @@ def answer_table(kind, rows, header=None, ans=None):
         for j, cellidx in enumerate(h): set_cell(cs[cellidx], header[j % k])
     for r in range(5):
         set_cell(cs[ni[r]], NUM[r], hl=bool(ans and r == ans - 1))
+        one_line = kind != '긴' or all(_txt_w(x) <= LONG_W for x in rows[r])
+        # 번호 칸과 내용 칸을 상하 가운데로(2026-11-26 교사 편집: 위 정렬이면 분수 선지 옆 번호가 떠 보인다).
+        # 여러 줄인 긴 선지는 번호가 첫 줄에 오도록 위 정렬을 둔다.
+        if one_line: _CENTERED.add(id(cs[ni[r]].find('PARALIST')))
         for j, cellidx in enumerate(ci[r]):
             set_cell(cs[cellidx], rows[r][j] if j < len(rows[r]) else '', fit=(LONG_W,) if kind == '긴' else None)
+            if one_line: _CENTERED.add(id(cs[cellidx].find('PARALIST')))
     for b in BLANK.get(kind, []): set_cell(cs[b], '')
     return tb
 
@@ -405,6 +521,33 @@ def blank_labels(choices):
     first = next((x.strip() for x in str(choices or '').splitlines() if x.strip()), '')
     parts = [p.strip() for p in first.split('/')]
     return parts if len(parts) >= 2 and all(re.fullmatch(BLANK_LABEL, p) for p in parts) else []
+
+BOX_LABELS = set()                                  # 이번 시험지에서 네모 글자로 찍을 빈칸 이름(build가 정한다)
+SPACED_LABEL = r'\(\s?([A-Z])\s?\)'
+
+NEGATIVE = re.compile(r'(?<![가-힣\[])(않은|않는|아닌|없는)(?![가-힣\]])')
+
+def underline_negative(question):
+    """발문의 부정 표현(옳지 않은, 아닌, 없는)에 밑줄을 긋는다(평가원 꼴, 2026-11-27 교사 지정)."""
+    return NEGATIVE.sub(lambda m: f'[[{m.group(1)}]]', question)
+
+def box_labels(records):
+    """'들어갈 말'을 묻는 문항(불완전 문장형 제외)의 빈칸 이름 ( A )·(B). 지문의 그 빈칸은 네모 글자로 찍는다(2026-11-26 교사 편집본)."""
+    out = set()
+    for r in records:
+        question, kind = str(r[11] or ''), str(r[6] or '').strip()
+        if '들어갈' in question and kind != '불완전 문장형': out |= set(re.findall(SPACED_LABEL, question))
+    return out
+
+def box_blanks(line):
+    """지문의 ( A ) → 네모 글자 A."""
+    if not BOX_LABELS: return line
+    return re.sub(SPACED_LABEL, lambda m: f'⟦{m.group(1)}⟧' if m.group(1) in BOX_LABELS else m.group(0), line)
+
+def plain_labels(line):
+    """발문·선지 머리글의 ( A ) → A (교사 편집: "A, B, C에 들어갈 말로")."""
+    if not BOX_LABELS: return line
+    return re.sub(SPACED_LABEL, lambda m: m.group(1) if m.group(1) in BOX_LABELS else m.group(0), line)
 
 def blank_marks(line, labels):
     """글 속에 홀로 선 빈칸 이름 (A)를 밑줄 친 빈칸 '　　(A)　　'으로. 이미 밑줄 안이면 그대로 둔다."""
@@ -525,6 +668,16 @@ def table_widths(rows, columns, total):
     widths[-1] = total - sum(widths[:-1])
     return widths
 
+def _cell_lines(text, avail):
+    """표 칸 글이 칸 폭(avail, hwpunit)을 넘으면 어절 단위로 줄을 나눈다. 수식이 든 칸은 한글에 맡긴다."""
+    if '$' in text or ' ' not in text.strip() or text_width(text, CS_BODY) <= avail: return [text]
+    lines = ['']
+    for word in text.split():
+        trial = (lines[-1] + ' ' + word).strip()
+        if lines[-1] and text_width(trial, CS_BODY) > avail: lines.append(word)
+        else: lines[-1] = trial
+    return lines
+
 def data_table(rows, keep=False):
     """임의 행/열 표 — '데이터' 양식의 셀 속성을 그대로 사용.
     keep이면 짧은 표를 글자처럼 다뤄 단에서 나뉘지 않게 한다. 떠 있는 표는 문단 묶음(KeepWithNext)을 따르지 않는다."""
@@ -552,7 +705,15 @@ def data_table(rows, keep=False):
             c = copy.deepcopy(pcell)
             c.set('ColAddr', str(ci)); c.set('RowAddr', str(ri))
             c.set('Width', str(ws[ci])); c.set('Height', str(RH))
-            set_cell(c, row[ci] if ci < len(row) else '')
+            text = row[ci] if ci < len(row) else ''
+            parts = _cell_lines(text, ws[ci] - 1020 - 150)
+            set_cell(c, parts[0])
+            pl = c.find('PARALIST')
+            for extra in parts[1:]:                     # 칸이 좁으면 어절 사이에서 문단을 나눈다(2026-11-27: "고체 비/열" 방지)
+                p = copy.deepcopy(pl.find('P'))
+                for t in list(p): p.remove(t)
+                for t in runs(extra, CS_BODY): p.append(t)
+                pl.append(p)
             _CENTERED.add(id(c.find('PARALIST')))      # 자료 표 칸은 상하 가운데(2026-11-13 교사 요청: 줄 수가 다른 칸이 균형 있게)
             rw.append(c)
     return tb
@@ -668,7 +829,7 @@ def passage_set_paragraphs(info, passage_size='11'):
     out = [head]
     cs = PASSAGE_CS.get(str(passage_size), CS_BODY)
     for p in passages:
-        lines = str(p.get('content') or '').split('\n')
+        lines = [box_blanks(x) for x in str(p.get('content') or '').split('\n')]
         if p.get('label'): lines[0] = f"{p['label']} {lines[0]}"
         out.append(wrapP(box_table(lines, cs, p.get('source') or '')))
         out.append(mkP(''))                        # 박스와 문항 사이 한 줄
@@ -713,7 +874,45 @@ def default_src(exam):
     c = [x for x in c if not os.path.basename(x).startswith('~$')]
     return c[0] if c else None
 
-def build(src=None, out=None, exam=None, title=None, records=None, school='', subject='', passage_size='11'):
+LAYOUT_FILL = 110      # 측정용 시험지 끝에 붙이는 빈 줄 표시 수: 새 쪽 왼쪽 단(48줄)과 확인 사항 표 위 오른쪽 단을 다 채우고 남는다
+
+def _attach_closing(p, closing):
+    """확인 사항 표는 마지막 문단에 붙인다. 표만 든 문단이 따로 있으면 그 문단만 다음 쪽으로 밀려 표만 있는 쪽이 생긴다."""
+    for wrapped in closing:
+        run = ET.SubElement(p, 'TEXT', {'CharShape': CS_BODY})
+        run.extend(list(wrapped.find('TEXT')))
+
+def _units(body, starts):
+    """문항(세트 머리·지문 포함)마다 문단 묶음. 겹친 빈 줄과 끝의 빈 줄은 뺀다."""
+    out = []
+    for a, b in zip(starts, starts[1:] + [len(body)]):
+        unit = [p for i, p in enumerate(body[a:b]) if not (is_blank(p) and i and is_blank(body[a + i - 1]))]
+        while unit and is_blank(unit[-1]): unit.pop()
+        out.append(unit)
+    return out
+
+def balanced_body(body, starts, layout, closing):
+    """시험지 균등 정렬(2026-11-30 교사 지정, app/paper_layout.py).
+    measure: 문항마다 새 단 맨 위에서 시작하고 뒤에 @@E 표시 줄을 둔다. 끝에는 새 쪽부터 @@F 줄을 채워 줄 간격과 단 줄 수를 잰다.
+    final: 문항 사이·단 아래를 빈 줄(Enter)로 채운다. mark=True면 빈 줄 대신 같은 모양의 @@B 표시 줄을 찍어 한글 배치를 확인한다."""
+    head, units = body[:starts[0]], _units(body, starts)
+    if layout['mode'] == 'measure':
+        out = head + [mkP('@@E0')]
+        for i, unit in enumerate(units, 1):
+            unit[0].set('ColumnBreak', 'true')
+            out += unit + [mkP(f'@@E{i}')]
+        first = mkP('@@F1'); first.set('PageBreak', 'true'); _attach_closing(first, closing)
+        return out + [first] + [mkP(f'@@F{i}') for i in range(2, LAYOUT_FILL + 1)]
+    blanks, mark = layout['blanks'], layout.get('mark')
+    if len(blanks) != len(units): raise ValueError('균등 정렬 계획과 문항 수가 다릅니다.')
+    out = head + [mkP(f'@@L{j}' if mark else '') for j in range(layout.get('lead', 0))]
+    for i, unit in enumerate(units):
+        if i == len(units) - 1: _attach_closing(unit[-1], closing)
+        out += unit + [mkP(f'@@B{i}.{j}' if mark else '') for j in range(blanks[i])]
+    return out
+
+def build(src=None, out=None, exam=None, title=None, records=None, school='', subject='', passage_size='11', layout=None):
+    _CENTERED.clear()                                    # 지난 출력의 칸 id가 재사용되어 엉뚱한 칸이 가운데 정렬되지 않게
     exam = exam or exam_dir(exam)
     src = src or default_src(exam)
     out = out or os.path.join(exam, '03_paper', '문항지.hml')
@@ -731,10 +930,18 @@ def build(src=None, out=None, exam=None, title=None, records=None, school='', su
         records = [[ws.cell(r, c).value for c in range(1, 19)] + [ws.cell(r, 34).value]
                    for r in range(11, min(ws.max_row, 110) + 1)
                    if any(ws.cell(r, c).value for c in (9, 10, 11, 12, 13, 14))]
+    BOX_LABELS.clear(); BOX_LABELS.update(box_labels(records))
+    starts = []                                          # 문항마다 첫 문단 자리(세트 머리 포함): 균등 정렬이 쓴다
     for record in records:
+        starts.append(len(body))
         g = lambda c: record[c-1] if record[c-1] is not None else ''
         no, pt = g(2), g(15)
         J, K, L, M, N = [str(g(c)).strip() for c in (10, 11, 12, 13, 14)]
+        fill_blanks = '들어갈' in L and str(g(7)).strip() != '불완전 문장형' and bool(re.search(SPACED_LABEL, L))
+        if fill_blanks:                                   # 이 문항이 묻는 빈칸: 문두·글상자는 네모 글자, 발문·머리글은 이름만
+            J = '\n'.join(box_blanks(x) for x in J.split('\n'))
+            L = plain_labels(L)
+            if N: N = '\n'.join([plain_labels(N.split('\n')[0])] + N.split('\n')[1:])
         head_done = False
         set_info = record[21] if len(record) > 21 else None
         if set_info:
@@ -754,14 +961,14 @@ def build(src=None, out=None, exam=None, title=None, records=None, school='', su
         def question_line():
             if not L or L == '없음.': return
             pre = None if head_done else number
-            ps_line = PS_ITEM if pre else PS_NORM
-            text = (' ' if pre else '') + L
+            ps_line = PS_ITEM if pre else PS_QUESTION
+            text = (' ' if pre else '') + underline_negative(L)
             if written:
-                score = f"{float(pt):.1f}" if pt not in ('', None) else ''
+                score = score_text(pt)
                 extra = ', 부분점수 있음.' if written.get('partial') else ''
                 body.extend(question_paragraphs(text, f"[{written['kind']}-{score}점{extra}]", ps_line, pre, tag_bold=True))
             else:
-                body.extend(question_paragraphs(text, f'[{pt}점]', ps_line, pre))
+                body.extend(question_paragraphs(text, f'[{score_text(pt)}점]', ps_line, pre))
         if not head_done: question_line()
         # 불완전 문장형의 빈칸 (A)·(B)·(가)·(나)는 평가원처럼 밑줄 친 빈칸으로 인쇄한다(2026-11-12 교사 요청).
         # 어느 이름이 빈칸인지는 선택지 머리글("(A) / (B)")에서 읽는다.
@@ -794,6 +1001,7 @@ def build(src=None, out=None, exam=None, title=None, records=None, school='', su
                     lines=speaker_lines(lines)
                     if inline_label and lines and not lines[0].lstrip().startswith(label): lines[0]=f'{label} {lines[0]}'
                     if blanks: lines=[blank_marks(x, blanks) for x in lines]
+                    elif fill_blanks: lines=[box_blanks(x) for x in lines]
                     body.append(wrapP(box_table(lines or [''], keep=True)))
                     body.append(mkP(''))
                 elif kind=='table':
@@ -845,19 +1053,19 @@ def build(src=None, out=None, exam=None, title=None, records=None, school='', su
         while item and is_blank(item[-1]): item.pop()
         keep_together(item)       # 자료 뒤 빈 줄도 함께 묶어야 표 뒤에서 끊기지 않는다
         body.append(mkP(''))
-    body = [p for i, p in enumerate(body) if not (is_blank(p) and i and is_blank(body[i - 1]))]   # 빈 줄이 겹치지 않게
-    # 끝 표는 마지막 쪽 아래에 고정된다. 자리가 없어 다음 쪽으로 밀리면 마지막 문항도 함께 옮겨 표만 남은 쪽을 만들지 않는다.
-    tail = len(body)
-    while tail > 1 and is_blank(body[tail - 1]): tail -= 1
-    # 확인 사항 표는 마지막 문단에 붙인다. 표만 든 문단이 따로 있으면 그 문단만 다음 쪽으로 밀려 표만 있는 쪽이 생긴다.
     closing = end_tables(school, has_subjective)
-    if tail > 1:
-        del body[tail:]
-        for wrapped in closing:
-            run = ET.SubElement(body[-1], 'TEXT', {'CharShape': CS_BODY})
-            run.extend(list(wrapped.find('TEXT')))
+    if layout is not None and starts:
+        body = balanced_body(body, starts, layout, closing)
     else:
-        body.extend(closing)
+        body = [p for i, p in enumerate(body) if not (is_blank(p) and i and is_blank(body[i - 1]))]   # 빈 줄이 겹치지 않게
+        # 끝 표는 마지막 쪽 아래에 고정된다. 자리가 없어 다음 쪽으로 밀리면 마지막 문항도 함께 옮겨 표만 남은 쪽을 만들지 않는다.
+        tail = len(body)
+        while tail > 1 and is_blank(body[tail - 1]): tail -= 1
+        if tail > 1:
+            del body[tail:]
+            _attach_closing(body[-1], closing)
+        else:
+            body.extend(closing)
     sec = ET.Element('SECTION', {'Id': '0'})
     for p in body: sec.append(p)
     # 모든 표의 셀 세로 정렬을 '위'로

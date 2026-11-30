@@ -316,8 +316,12 @@ def embed(hml, assets, student=False):
     if before_eq-removed_eq!=len(list(section.iter('EQUATION'))) or kept_tables!=[ET.tostring(t) for t in section.iter('TABLE')]: raise ValueError('그림 삽입 중 수식 또는 표 구조 변경 감지')
     if student:
         for ch in root.iter('CHAR'):
-            if any(n.tag in ('MARKPENBEGIN','MARKPENEND') for n in ch):
-                text=''.join(ch.itertext()); ch.clear(); ch.text=text
+            for n in [n for n in ch if n.tag in ('MARKPENBEGIN','MARKPENEND')]:
+                # 형광펜 표시만 뺀다. 묶음 빈칸(NBSPACE) 같은 다른 자식은 남긴다(2026-11-27).
+                kids=list(ch); i=kids.index(n); tail=n.tail or ''
+                if i: kids[i-1].tail=(kids[i-1].tail or '')+tail
+                else: ch.text=(ch.text or '')+tail
+                ch.remove(n)
     result=ET.tostring(root,encoding='unicode')
     if '〔그림 프롬프트 시작' in result: raise ValueError('미삽입 그림이 남아 있습니다.')
     for idx,raw in enumerate(trimmed,1):

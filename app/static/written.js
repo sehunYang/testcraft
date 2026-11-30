@@ -5,7 +5,7 @@ function writtenOrder(card){const list=(state.exam?.cards||[]).filter(isSubjecti
 function printedNumber(card){return isSubjective(card)?`서답형 ${writtenOrder(card)||''}.`:`${card.no}.`}
 function printedPoints(card){
  if(!card.points)return isSubjective(card)?`[${esc(card.type)}]`:'';
- return isSubjective(card)?`<b>[${esc(card.type)}-${Number(card.points).toFixed(1)}점${card.partial_credit?', 부분점수 있음.':''}]</b>`:`[${esc(card.points)}점]`;
+ return isSubjective(card)?`<b>[${esc(card.type)}-${scoreText(card.points)}점${card.partial_credit?', 부분점수 있음.':''}]</b>`:`[${esc(scoreText(card.points))}점]`;
 }
 // tools/gen.py split_question 과 같다: 발문 칸의 상황 설명과 묻는 문장은 줄을 나눠 인쇄한다.
 function splitQuestion(text){

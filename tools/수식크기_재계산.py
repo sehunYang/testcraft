@@ -70,8 +70,8 @@ def convert_one(input_path, output_path, output_format=None):
     if not source.is_file():
         raise FileNotFoundError(f'파일을 찾을 수 없습니다: {source}')
     destination.parent.mkdir(parents=True, exist_ok=True)
-    fmt = output_format or ('HWPX' if destination.suffix.lower() == '.hwpx' else 'HWP')
-    if fmt not in ('HWP', 'HWPX'):
+    fmt = output_format or {'.hwpx': 'HWPX', '.pdf': 'PDF'}.get(destination.suffix.lower(), 'HWP')
+    if fmt not in ('HWP', 'HWPX', 'PDF'):   # PDF: 문항 배치 측정용(2026-11-30)
         raise ValueError(f'지원하지 않는 출력 형식입니다: {fmt}')
 
     hwp = None
