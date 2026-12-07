@@ -223,6 +223,17 @@ class QuestionWordingTests(unittest.TestCase):
         self.assertEqual(c['explanation'],'①가 옳다. ④은 틀렸다.')
         self.assertFalse(core.choices_out_of_order(c['choices']))
 
+    def test_combo_choices_follow_kice_order(self):
+        # 변형 시험(2026-12-07): 정답 번호를 옮기려고 ㄱ, ㄷ을 ㄱ, ㄴ보다 앞에 둔 배열
+        c=choice(1);c.update(choices='① ㄴ\n② ㄷ\n③ ㄱ, ㄷ\n④ ㄱ, ㄴ\n⑤ ㄱ, ㄴ, ㄷ',answer=4,explanation='옳은 것은 ㄱ, ㄴ이므로 정답은 ④이다. ③은 ㄷ을 참으로 본 경우이다.')
+        self.assertTrue(core.choices_out_of_order(c['choices']))
+        core.order_choices(c)
+        self.assertEqual(c['choices'],'① ㄴ\n② ㄷ\n③ ㄱ, ㄴ\n④ ㄱ, ㄷ\n⑤ ㄱ, ㄴ, ㄷ');self.assertEqual(c['answer'],3)
+        self.assertEqual(c['explanation'],'옳은 것은 ㄱ, ㄴ이므로 정답은 ③이다. ④은 ㄷ을 참으로 본 경우이다.')
+        for ok in ('① ㄱ\n② ㄷ\n③ ㄱ, ㄴ\n④ ㄴ, ㄷ\n⑤ ㄱ, ㄴ, ㄷ','① ㄱ\n② ㄴ\n③ ㄷ\n④ ㄱ, ㄴ\n⑤ ㄴ, ㄷ'):
+            self.assertFalse(core.choices_out_of_order(ok))
+        self.assertTrue(core.choices_out_of_order('① ㄱ, ㄴ\n② ㄱ\n③ ㄷ\n④ ㄴ, ㄷ\n⑤ ㄱ, ㄴ, ㄷ'))
+
     def test_values_and_formulas_keep_their_order(self):
         for choices in ('① $\\frac{1}{2}$\n② $1$\n③ $2$\n④ $3$\n⑤ $4$','① 1000\n② 200\n③ 30\n④ 4\n⑤ 5'):
             self.assertFalse(core.choices_out_of_order(choices))

@@ -581,18 +581,36 @@ def vague_wording(*texts):
     return sorted({x for t in texts for x in re.findall(r'적절|적당|바람직|타당|효과적|유리하|좋다|좋은|읽을 수 있', str(t or ''))})
 
 
+def _combo_key(line):
+    """합답형 선지(ㄱ, ㄴ, … 조합)의 평가원 순서 열쇠: 고른 개수가 적은 것부터, 같은 개수면 ㄱㄴㄷ 순. 조합이 아니면 None."""
+    text = line.strip()[1:].strip()
+    if not re.fullmatch(r'[ㄱ-ㅎ](\s*,\s*[ㄱ-ㅎ])*', text): return None
+    letters = re.findall(r'[ㄱ-ㅎ]', text)
+    return (len(letters), letters)
+
+def _choice_key(body):
+    """선지 배열의 기준. 모두 합답형 조합이면 조합 순서, 아니면 길이."""
+    combos = [_combo_key(x) for x in body]
+    if all(combos): return lambda i: combos[i]
+    return lambda i: _choice_width(body[i])
+
 def choices_out_of_order(choices):
-    """선택지는 짧은 것부터. 수식·수치 선지는 값의 순서를 따르므로 보지 않는다. 한 글자 안의 차이는 허용한다."""
+    """선택지는 짧은 것부터. 합답형 조합은 고른 개수가 적은 것부터, 같은 개수면 ㄱㄴㄷ 순(① ㄱ ② ㄷ ③ ㄱ, ㄴ ④ ㄱ, ㄷ …).
+    수식·수치 선지는 값의 순서를 따르므로 보지 않는다. 그 밖의 선지는 한 글자 안의 차이를 허용한다."""
     _, body = _choice_lines(choices)
-    if not body or any('$' in x or not re.search(r'[^\W\d_]', x.strip()[1:]) for x in body): return False
+    if not body: return False
+    if all(_combo_key(x) for x in body):
+        keys = [_combo_key(x) for x in body]
+        return any(a > b for a, b in zip(keys, keys[1:]))
+    if any('$' in x or not re.search(r'[^\W\d_]', x.strip()[1:]) for x in body): return False
     widths = [_choice_width(x) for x in body]
     return any(a - b > 1 for a, b in zip(widths, widths[1:]))
 
 def order_choices(card):
-    """AI 초안의 선택지를 짧은 것부터 놓는다. 정답 번호와 해설 속 번호를 함께 옮긴다."""
+    """AI 초안의 선택지를 짧은 것부터(합답형은 조합 순서로) 놓는다. 정답 번호와 해설 속 번호를 함께 옮긴다."""
     if not choices_out_of_order(card.get('choices')): return card
     head, body = _choice_lines(card['choices'])
-    order = sorted(range(5), key=lambda i: _choice_width(body[i]))     # 같은 길이는 원래 순서
+    order = sorted(range(5), key=_choice_key(body))     # 같은 열쇠는 원래 순서
     moved = {CIRCLED[old]: CIRCLED[new] for new, old in enumerate(order)}
     card['choices'] = '\n'.join([*head, *(CIRCLED[new] + body[old].strip()[1:] for new, old in enumerate(order))])
     if card.get('answer') in (1, 2, 3, 4, 5): card['answer'] = order.index(card['answer'] - 1) + 1
