@@ -1,27 +1,27 @@
 {
-  "version": "v1.3.1",
-  "published_at": "2026-12-07T00:59:28Z",
+  "version": "v1.3.2",
+  "published_at": "2026-12-07T01:31:57Z",
   "assets": [
     {
       "kind": "setup",
-      "name": "TestCraft-1.3.1-windows-x64-setup.exe",
-      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.1/TestCraft-1.3.1-windows-x64-setup.exe",
-      "size": 246519063,
-      "digest": "sha256:5afbdbd2a2597a5fd4a328204d43da0fcf53222ce4dae937c46e12802df44713"
+      "name": "TestCraft-1.3.2-windows-x64-setup.exe",
+      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.2/TestCraft-1.3.2-windows-x64-setup.exe",
+      "size": 246535244,
+      "digest": "sha256:6980fc03a02e53c4483f4e23176b33c88848daa7b45b6343140a10c1f0e6a256"
     },
     {
       "kind": "portable",
-      "name": "TestCraft-1.3.1-windows-x64-portable.zip",
-      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.1/TestCraft-1.3.1-windows-x64-portable.zip",
-      "size": 360764707,
-      "digest": "sha256:8c17c5ed16022ddb481f18449a83e76fc0f57809197c211574e45e4db7f217b7"
+      "name": "TestCraft-1.3.2-windows-x64-portable.zip",
+      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.2/TestCraft-1.3.2-windows-x64-portable.zip",
+      "size": 360765142,
+      "digest": "sha256:1db803280f1075d4abe06057acf6969798321dada72f1e0c69735903c554f588"
     },
     {
       "kind": "checksums",
       "name": "SHA256SUMS",
-      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.1/SHA256SUMS",
+      "url": "https://github.com/sehunYang/testcraft/releases/download/v1.3.2/SHA256SUMS",
       "size": 211,
-      "digest": "sha256:e2e58be9c922e213225eb229b0509a5bff8757daf3a94d6d91daf7b876e19871"
+      "digest": "sha256:f8a95d52de02154b4405ff5687e24a17434f1b3ae0ee7a7a5f19bf2e9fdff489"
     }
   ]
 }
