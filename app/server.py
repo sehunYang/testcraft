@@ -20,7 +20,7 @@ import urllib.parse
 import zipfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from . import core, cli, codex_setup, diagrams, formats, images, kice, labels, literature, maps, runtime, updates, variants, vectors
-from . import layout_order, paper_layout, quality
+from . import kice_curriculum, kice_typology, layout_order, paper_layout, quality
 from .catalog import subjects, subject_name, GROUP_OF
 from .hwpx import validate_hwpx_package
 
@@ -692,6 +692,9 @@ def record_variant(eid,card,result):
     """AI가 적은 바뀐 점을 카드에 두고, 원본 글과 많이 겹치면 검토 의견에 알린다."""
     v=card.setdefault('variant',{}) or {}
     v['changes']=[str(c)[:300] for c in (result.get('variant_changes') or [])][:12]
+    if variants.scope_items(card):                    # "변형 필요" 기출: 범위 밖 요소를 바꾼 기록을 카드에 남긴다
+        v['scope_changes']=[{k:str(c.get(k,''))[:400] for k in variants.SCOPE_FIELDS} for c in (result.get('scope_changes') or []) if isinstance(c,dict)][:8]
+        v['scope_feasible']=result.get('scope_feasible') is not False
     text_file=variants.source_file(core.exam_path(eid),v.get('source'),'.txt')
     v['overlap']=variants.overlap(text_file.read_text(encoding='utf-8'),card) if text_file else 0.0
     if v['overlap']>=variants.overlap_limit(card):
@@ -904,7 +907,7 @@ def launch_job(eid, payload):
                 source=variants.source_file(core.exam_path(eid),card['variant']['source'])
                 if not source: raise ValueError(f"{card['no']}번: 원본 기출 그림 파일이 없습니다. 원본을 다시 골라 주세요.")
                 images=(source,)
-            return cli.execute(provider,folder/f"{card['id']}-{material_id+'-' if material_id else ''}{step}",cli.prompt_for(card,step,feedback,subject_name(exam['subject']),extra,exam['subject'],context if step=='question' else ''),cli.schema_for(step,variant),str(payload.get('model','')),cancel,**({'images':images} if images else {}))
+            return cli.execute(provider,folder/f"{card['id']}-{material_id+'-' if material_id else ''}{step}",cli.prompt_for(card,step,feedback,subject_name(exam['subject']),extra,exam['subject'],context if step=='question' else ''),cli.schema_for(step,variant,variant and bool(variants.scope_items(card))),str(payload.get('model','')),cancel,**({'images':images} if images else {}))
         def persist():
             with core.LOCK:
                 current=core.read_exam(eid)
@@ -1082,7 +1085,14 @@ class Handler(BaseHTTPRequestHandler):
                            'hwp_conversion_available':hwp_conversion_available(),'legacy':legacy}); return
             if p=='/api/standards': self.send(core.standards()); return
             if p=='/api/kice/index': self.send(variants.pack_index(q.get('subject',[''])[0])); return
-            if p=='/api/kice/image': self.send(variants.pack_image(q.get('key',[''])[0]),content_type='image/webp'); return
+            if p=='/api/kice/typology':
+                self.send(kice_typology.browse(variants.pack_dir(), q.get('course',[''])[0])); return
+            if p=='/api/kice/curriculum-review': self.send({**kice_curriculum.snapshot(variants.pack_dir()),'token':TOKEN}); return
+            if p=='/api/kice/curriculum-export': self.send(kice_curriculum.load()); return
+            if p=='/api/kice/status': self.send(kice.status()); return
+            if p=='/api/update/status': self.send(updates.check(q.get('force',[''])[0]=='1')); return
+            if p=='/api/kice/image':
+                self.send(variants.pack_image(q.get('key',[''])[0], q.get('course',[''])[0]),content_type='image/webp'); return
             if p.startswith('/api/sources/'):
                 _,_,_,eid,name=p.split('/')
                 if not re.fullmatch('[a-f0-9]{16}',eid) or not variants.SOURCE_NAME.fullmatch(name): raise ValueError('원본 파일 이름 오류')
@@ -1135,6 +1145,7 @@ class Handler(BaseHTTPRequestHandler):
             static.update({path:path.lstrip('/') for path in ('/favicon.ico','/favicon-192.png','/icons/studio.svg','/icons/testcraft.svg','/icons/icon-16.png','/icons/icon-24.png','/icons/icon-32.png','/icons/icon-48.png','/icons/icon-64.png','/icons/icon-128.png','/icons/icon-180.png','/icons/icon-192.png','/icons/icon-256.png','/icons/icon-512.png','/site.webmanifest')})
             static.update({path:path.lstrip('/') for path in ('/tutorials.js','/tutorials.css','/tutorials-manifest.json','/passage-sets.js','/passage-sets.css','/written.js','/map-editor.js','/formats.js','/variant.js','/variant.css','/update.js','/update.css','/map-editor.css','/spec-form.js','/spec-form.css')})
             # Bundled help videos, captions and posters (tools/media_v2/build_help.py); names are checked, not listed.
+            static.update({path:path.lstrip('/') for path in ('/curriculum-review.html','/curriculum-review.js','/curriculum-review.css')})
             static.update({'/layout-order.js':'layout-order.js','/layout-order.css':'layout-order.css'})   # 문항 배치 정렬(2026-11-27)
             if re.fullmatch(r'/tutorials/[0-9]{2}-[a-z-]+\.(mp4|vtt|jpg)',p) and (core.ROOT/'app/static'/p.lstrip('/')).is_file():
                 static[p]=p.lstrip('/')
@@ -1162,6 +1173,12 @@ class Handler(BaseHTTPRequestHandler):
             if size>20_000_000: raise ValueError('요청 크기는 20MB 이하여야 합니다.')
             data=json.loads(self.rfile.read(size))
             path=urllib.parse.urlsplit(self.path).path
+            if path=='/api/kice/curriculum-review':
+                self.send(kice_curriculum.save_review(variants.pack_dir(),data)); return
+            if path=='/api/kice/curriculum-group-review':
+                self.send(kice_curriculum.save_group_review(variants.pack_dir(),data)); return
+            if path=='/api/kice/curriculum-import':
+                self.send(kice_curriculum.import_reviews(data.get('index'))); return
             if path=='/api/codex/install':
                 self.send(codex_setup.install(bool(data.get('repair')))); return
             if path in ('/api/codex/login','/api/codex/login/start'):

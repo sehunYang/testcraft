@@ -8,15 +8,30 @@ import json
 import re
 from pathlib import Path
 
-from . import runtime
+from . import runtime, kice_curriculum, kice_typology
 
 ROOT = Path(__file__).resolve().parents[1]
 METHODS = {
-    'numbers': ('수치·조건만 바꾸기', '같은 상황과 구조를 두고 주어진 수치·조건과 그에 따른 정답만 바꾼다. 묻는 개념과 풀이 단계 수는 원본과 같다.'),
+    'numbers': ('수치·조건만 바꾸기', '같은 상황과 구조를 두고 주어진 수치·조건과 그에 따른 정답만 바꾼다. 묻는 개념과 풀이 단계 수는 원본과 같다. 물체·물질·광물·생물·장치 같은 소재와 그 조합은 원본 그대로 두고 다른 것으로 바꾸지 않는다(범위 밖 요소를 바꾸느라 꼭 필요할 때만 예외로 하고, 그때는 scope_changes에 적는다).'),
     'situation': ('상황 바꾸고 원리 유지', '묻는 개념·원리와 풀이 구조는 원본과 같게 두고, 물리적 상황·소재·자료의 꼴을 새로 정한다.'),
     'form': ('유형·난이도 바꾸기', '교사가 정한 목표 유형과 난이도에 맞게 발문·선택지 구조와 사고 단계를 바꾼다.'),
 }
 SOURCE_NAME = re.compile(r'[a-f0-9]{16}\.png')
+# 통합과학 재유형화(2026-12-04)에서 "변형 필요"로 기록된 범위 밖 요소를 고치는 지시. 시범 20문항으로 다듬었다
+# (reference/kice-types/integrated-science-retype-2026-12-04/work/modify-pilot/, docs/intent/integrated-science-modify-variants.md).
+SCOPE_COURSES = ('10통과1', '10통과2')
+SCOPE_FIELDS = ('target', 'before', 'after', 'reason', 'basis')
+SCOPE_RULES = (
+    '이 원본은 통합과학 재유형화에서 "변형 필요"로 표시된 기출이다. 정답을 가르는 판단은 통합과학 범위 안이지만, 아래 요소는 통합과학 범위를 넘는다.',
+    '- 위 요소만 같은 문항 상황·자료에서 나오는 통합과학 성취기준 안의 판단으로 바꾼다. 문항과 상관없는 지식 문장을 붙이지 않는다.',
+    '- 바꾼 보기·선지의 참·거짓은 원래와 달라도 된다. 달라지면 정답과 선지를 맞게 고친다.',
+    '- 바꾼 보기는 다른 보기의 참·거짓에 기대지 않는 독립된 판단 하나로 쓴다. 다른 보기와 같은 판단을 반복하지 않는다.',
+    '- 범위 밖 계산 단계가 자료에 있으면 그 단계의 결과값을 자료에 직접 준다. 값은 원본에서 나오는 값을 쓰고 sympy로 검산한다.',
+    '- 위 요소가 아닌 부분은 범위 때문에 고치지 않는다. 교체 뒤 쓰이지 않게 된 자료(빈칸, 반응식 등)가 생기면 고치지 말고 review_note에 정리 제안으로 적는다.',
+    '- 교체로 난도가 크게 낮아지거나(예: 자료 해석이 지식 확인으로 바뀜), 교과서에 따라 범위 판단이 갈릴 수 있으면 review_note에 적고 대안 보기를 함께 제안한다.',
+    '- scope_changes에 바꾼 요소마다 대상(target), 원래 요소의 요지(before), 바꾼 문장(after), 원래 요소가 범위 밖인 이유(reason), 바꾼 문장의 참·거짓과 그 근거(basis)를 적는다.',
+    '- 같은 문항 상황에서 범위 안 판단으로 바꿀 수 없으면(범위 밖 요소가 발문·선지 전체를 이루거나 둘 이상 엮여 사실상 새 문항이 되는 경우) scope_feasible을 false로 하고 이유를 review_note 맨 앞에 "변형 불가:"로 적는다. 이때도 고른 변형 방식에 따라 문항은 만든다.',
+)
 MAX_UPLOAD = 25 * 1024 * 1024
 
 
@@ -34,6 +49,12 @@ def pack_index(subject=''):
         return {'available': False, 'subjects': [], 'questions': []}
     data = json.loads((folder / 'index.json').read_text(encoding='utf-8'))
     rows = [r for r in data['questions'] if not subject or r['subject'] == subject]
+    index = kice_curriculum.load() if rows else None
+    if index:
+        for row in rows:
+            path = folder / 'text' / f"{row['key']}.txt"
+            text = path.read_text(encoding='utf-8') if path.is_file() else None
+            row['curriculum_2022'] = kice_curriculum.annotation(row, text, index)
     return {'available': True, 'subjects': data['subjects'], 'questions': rows}
 
 
@@ -48,8 +69,10 @@ def _pack_row(key):
     return folder, row
 
 
-def pack_image(key):
+def pack_image(key, course=''):
     folder, row = _pack_row(key)
+    if course:
+        kice_typology.check_source(course, row, kice_typology.source_text(folder, key))
     return (folder / 'q' / f"{row['key']}.webp").read_bytes()
 
 
@@ -91,10 +114,16 @@ def save_source(folder, payload, new_id):
     name = f'{new_id}.png'
     if kind == 'kice':
         pack, row = _pack_row(str(payload.get('key', '')))
+        text = kice_typology.source_text(pack, row['key'])
+        course = str(payload.get('course') or '')
+        if course:
+            kice_typology.check_source(course, row, text)
         img = Image.open(pack / 'q' / f"{row['key']}.webp")
-        text_file = pack / 'text' / f"{row['key']}.txt"
-        text = text_file.read_text(encoding='utf-8') if text_file.is_file() else ''
         source = {'kind': 'kice', 'key': row['key'], 'label': row['label'], 'subject': row['subject'], 'form': row.get('form', '')}
+        if course in SCOPE_COURSES:
+            modify = kice_typology.load()['courses'][course]['questions'].get(row['key'], {}).get('modify') or []
+            if modify:
+                source['modify'] = list(modify)
     elif kind == 'upload':
         raw = base64.b64decode(str(payload.get('data', '')).split(',')[-1] or b'', validate=False)
         crop = payload.get('crop')
@@ -137,7 +166,10 @@ def normalize(card):
     methods = [m for m in METHODS if m in (value.get('methods') or [])]
     source = value.get('source') if isinstance(value.get('source'), dict) else None
     if source:
+        modify = [str(m)[:300] for m in (source.get('modify') or [])][:8]
         source = {k: str(source.get(k, ''))[:200] for k in ('kind', 'key', 'label', 'subject', 'form', 'image')}
+        if modify and source['kind'] == 'kice':
+            source['modify'] = modify
         if source['kind'] not in ('kice', 'upload') or not SOURCE_NAME.fullmatch(source['image']):
             source = None
     card['variant'] = {
@@ -146,6 +178,9 @@ def normalize(card):
         'source': source,
         'changes': [str(c)[:300] for c in (value.get('changes') or [])][:12],
         'overlap': float(value.get('overlap') or 0),
+        'scope_changes': [{k: str(c.get(k, ''))[:400] for k in SCOPE_FIELDS}
+                          for c in (value.get('scope_changes') or []) if isinstance(c, dict)][:8],
+        'scope_feasible': value.get('scope_feasible') is not False,
     }
 
 
@@ -175,9 +210,16 @@ def prompt(card):
         '- 성취기준 칸이 비어 있으면 원본이 다루는 내용에 맞는 성취기준을 추정해 standard 관련 내용을 review_note에 제안한다.',
         '- variant_changes에는 원본과 달라진 점을 교사가 확인할 수 있게 짧은 문장 목록으로 적는다(예: "질량 2 kg → 3 kg", "빗면 → 원형 궤도").',
     ]
+    if modify := scope_items(card):
+        lines += ['', SCOPE_RULES[0], *(f'  · {m}' for m in modify), *SCOPE_RULES[1:]]
     if v.get('memo'):
         lines.append(f"- 교사 메모: {v['memo']}")
     return '\n'.join(lines)
+
+
+def scope_items(card):
+    """원본이 "변형 필요" 기출이면 범위 밖 요소 목록, 아니면 빈 목록."""
+    return list(((card.get('variant') or {}).get('source') or {}).get('modify') or [])
 
 
 def _grams(text, n=6):

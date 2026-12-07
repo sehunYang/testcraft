@@ -44,6 +44,7 @@ class VariantTests(unittest.TestCase):
     def test_prompt_contains_only_chosen_methods(self):
         text = variants.prompt(self.card(methods=['numbers']))
         self.assertIn('수치·조건만 바꾸기', text)
+        self.assertIn('소재와 그 조합은 원본 그대로', text)
         self.assertNotIn('상황 바꾸고 원리 유지', text)
         self.assertIn('유형·난이도는 바꾸지 않는다', text)
         self.assertIn('상황·소재는 원본과 같은 종류', text)
@@ -63,6 +64,48 @@ class VariantTests(unittest.TestCase):
         self.assertEqual(set(variant['properties']) - {'variant_changes'}, set(cli.schema_for('question')['properties']))
         self.assertEqual(set(variant['required']), set(variant['properties']))
         self.assertNotIn('variant_changes', cli.schema_for('question')['properties'])
+
+    def scope_card(self):
+        card = self.card()
+        card['variant']['source'].update(key='2022-6월-화학Ⅰ-10', modify=['ㄷ 보기: 브뢴스테드·로리 염기'])
+        variants.normalize(card)
+        return card
+
+    def test_scope_source_adds_scope_rules_to_prompt(self):
+        text = variants.prompt(self.scope_card())
+        self.assertIn('"변형 필요"로 표시된 기출', text)
+        self.assertIn('ㄷ 보기: 브뢴스테드·로리 염기', text)
+        self.assertIn('참·거짓은 원래와 달라도 된다', text)
+        self.assertIn('scope_changes', text)
+        self.assertNotIn('"변형 필요"', variants.prompt(self.card()))
+
+    def test_normalize_keeps_modify_and_scope_record(self):
+        card = self.scope_card()
+        self.assertEqual(card['variant']['source']['modify'], ['ㄷ 보기: 브뢴스테드·로리 염기'])
+        self.assertTrue(card['variant']['scope_feasible'])
+        card['variant'].update(scope_changes=[{'target': 'ㄷ 보기', 'after': 'ㄷ. 새 보기', 'extra': 'x'}, 'bad'],
+                               scope_feasible=False)
+        variants.normalize(card)
+        self.assertEqual(card['variant']['scope_changes'],
+                         [{'target': 'ㄷ 보기', 'before': '', 'after': 'ㄷ. 새 보기', 'reason': '', 'basis': ''}])
+        self.assertFalse(card['variant']['scope_feasible'])
+        card['variant']['source']['kind'] = 'upload'           # 올린 원본에는 범위 기록이 붙지 않는다
+        variants.normalize(card)
+        self.assertNotIn('modify', card['variant']['source'])
+
+    def test_scope_schema_only_for_scope_sources(self):
+        schema = cli.schema_for('question', True, True)
+        self.assertIn('scope_changes', schema['properties'])
+        self.assertIn('scope_feasible', schema['required'])
+        self.assertEqual(set(schema['properties']['scope_changes']['items']['properties']), set(variants.SCOPE_FIELDS))
+        self.assertNotIn('scope_changes', cli.schema_for('question', True)['properties'])
+
+    def test_integrated_typology_carries_modify_only_for_integrated_courses(self):
+        from app import kice_typology
+        courses = kice_typology.load()['courses']
+        scoped = {c: sum(bool(q.get('modify')) for q in info['questions'].values()) for c, info in courses.items()}
+        self.assertTrue(all(scoped[c] for c in variants.SCOPE_COURSES))
+        self.assertFalse(any(n for c, n in scoped.items() if c not in variants.SCOPE_COURSES))
 
     def test_codex_command_puts_images_before_other_flags(self):
         with mock.patch.object(cli, 'discover', return_value='C:/x/codex.exe'):

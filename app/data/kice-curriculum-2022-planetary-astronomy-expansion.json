@@ -1,0 +1,2344 @@
+{
+  "schema_version": 1,
+  "curriculum": "2022",
+  "courses": [
+    "12행우"
+  ],
+  "questions": {
+    "2027-수능-지구과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "28174127c5422704f6f7838a1a5eb24cc9ea63e96742a5603c1febe5a5e767fc",
+      "source_pdf_sha256": "6d96ca46e1f98cbe6210c512431a89a23143ad887facc23d07201ecd43b1a977",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2027-수능-지구과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "81e68907473542762ddb707fd5e47ef6a46caf6340e34e3547b474f19cdc05c2",
+      "source_pdf_sha256": "6d96ca46e1f98cbe6210c512431a89a23143ad887facc23d07201ecd43b1a977",
+      "links": [
+        {
+          "code": "[12행우03-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "은하의 분광 자료와 적색 편이로 공간 배치 추론"
+        }
+      ],
+      "note": "후퇴 속도와 거리를 연결하여 앞뒤에 놓인 은하를 구별하고 관측 방향과 함께 공간 분포를 복원한다."
+    },
+    "2027-수능-지구과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "9f84462e4af5e449ab64c031f27143faf157f99bae0b0a57aa6c5f6970b1da25",
+      "source_pdf_sha256": "6d96ca46e1f98cbe6210c512431a89a23143ad887facc23d07201ecd43b1a977",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기 · 스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론 · 식 현상 시각과 파장 편이를 같은 공전 궤도에서 비교"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다. 시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다. 이 배치를 기준으로 전후의 공전 각도를 표시해 시선속도의 부호와 크기 또는 다음 식 시각을 비교한다."
+    },
+    "2027-수능-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "1a54a88b47c137ce50ea12493d39d1acc4387ff3537ac19247fc75b6f8b4df8e",
+      "source_pdf_sha256": "6d96ca46e1f98cbe6210c512431a89a23143ad887facc23d07201ecd43b1a977",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2017-수능-지구과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "12bf6515ccd3e323e6476094bef181cf6dfb45042bb7dec512a8581a718f8020",
+      "source_pdf_sha256": "7a7f9dccc15c5de16955caabae98ab00bee1383376deae559ddc9555068a70ac",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2017-수능-지구과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3f26c7829d9bafcc50b3c724219a6e9483a31230c66e9bf83f25b24e0d9ec71f",
+      "source_pdf_sha256": "7a7f9dccc15c5de16955caabae98ab00bee1383376deae559ddc9555068a70ac",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "관측 파장·구경·대기 영향으로 망원경 비교"
+        }
+      ],
+      "note": "파장별 대기 투과율, 구경에 따른 집광력, 파장과 구경이 분해능에 미치는 영향을 적용한다."
+    },
+    "2017-수능-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "756e196a7779b4460361bc112b991225a014080cd8102453133cfbba53c76324",
+      "source_pdf_sha256": "7a7f9dccc15c5de16955caabae98ab00bee1383376deae559ddc9555068a70ac",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기 · 스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론 · 식 현상 시각과 파장 편이를 같은 공전 궤도에서 비교"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다. 시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다. 이 배치를 기준으로 전후의 공전 각도를 표시해 시선속도의 부호와 크기 또는 다음 식 시각을 비교한다."
+    },
+    "2017-9월-지구과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "082af70478908f7f79e62593c7bff2a690a3ad4ea47b11b0c7be7f612dbdc42a",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2017-9월-지구과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "082af70478908f7f79e62593c7bff2a690a3ad4ea47b11b0c7be7f612dbdc42a",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론"
+        }
+      ],
+      "note": "시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다."
+    },
+    "2017-9월-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "082af70478908f7f79e62593c7bff2a690a3ad4ea47b11b0c7be7f612dbdc42a",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2017-6월-지구과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e75030480f124496a542280d9197ba5978cd1bb55d80e12c45d676e661ed8039",
+      "source_pdf_sha256": "e5e417053962eb8fccc4c29d19a3d1407df7f201a74e194f43ad44dcf81bc8ae",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다."
+    },
+    "2017-6월-지구과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "dfc644b53b5c38574dbcd2e7ca4429e4ef7f4313c6a02238ccad7ff133af9b1e",
+      "source_pdf_sha256": "e5e417053962eb8fccc4c29d19a3d1407df7f201a74e194f43ad44dcf81bc8ae",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2016-수능-지구과학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "3654712b1aca711dfabac5ca9c9a4aebaa51a90ab4407c15e53b4f9a633e747b",
+      "source_pdf_sha256": "6a14d7563f705910a6420de95b213c38f9b5b13b21beb60af0cb55b55707a19c",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별"
+        },
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다. 궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다."
+    },
+    "2016-수능-지구과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2fae2030adfaa0fc8fde15c60f72152131ce91c28c7cb4f9ea9b56e95b8c99af",
+      "source_pdf_sha256": "6a14d7563f705910a6420de95b213c38f9b5b13b21beb60af0cb55b55707a19c",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2016-9월-지구과학Ⅰ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3f40bfc307f918ad8dca67a1ee298ceb8a1080335c7474a0b76d6efdb77a6c3a",
+      "source_pdf_sha256": "d8a0c13241ae6883815187d847608526a5fadd9433a6e97b5eb6a7ffe23394c9",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2016-9월-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "eca7ef88f06167d0b57fc3a59ea2f00bac3be623fba1b85192c50ac1b0cb37f7",
+      "source_pdf_sha256": "d8a0c13241ae6883815187d847608526a5fadd9433a6e97b5eb6a7ffe23394c9",
+      "links": [
+        {
+          "code": "[12행우03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "서로 다른 파장 영상에서 성간 기체와 티끌의 분포 판단"
+        },
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "관측 파장·구경·대기 영향으로 망원경 비교"
+        }
+      ],
+      "note": "21 cm 전파에서 중성 수소를, 가시광선과 적외선의 차에서 성간 티끌의 영향을 찾아 분포를 판단한다. 파장별 대기 투과율, 구경에 따른 집광력, 파장과 구경이 분해능에 미치는 영향을 적용한다."
+    },
+    "2016-9월-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6879471f6f709777f139b453f4c78b29af21c3a0a916a81a9c69dedb4bbf4b53",
+      "source_pdf_sha256": "d8a0c13241ae6883815187d847608526a5fadd9433a6e97b5eb6a7ffe23394c9",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론 · 별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기"
+        }
+      ],
+      "note": "시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다. 가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다."
+    },
+    "2016-6월-지구과학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b2b0111b4fc916da7b40f59e42d3bf25cab3c95e3861825f7adc598c2a9bc8f8",
+      "source_pdf_sha256": "38f8fdd325cc5133276329ed7d3385227bfde5dc4eea6704cd7eb6775a83c53f",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2016-6월-지구과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "37044967175bcfedf5367ebd4f47c239d570be9f4e3c1128b51d0f2e6393e8b8",
+      "source_pdf_sha256": "38f8fdd325cc5133276329ed7d3385227bfde5dc4eea6704cd7eb6775a83c53f",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "태양을 초점으로 놓고 근일점·원일점과 궤도 크기 구하기 · 같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산 · 두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "두 거리의 평균에서 긴반지름을 구하고 두 거리의 차 또는 초점의 거리에서 이심률을 판단한다. 면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다. 공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2015-수능-지구과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "054ddd75dfadb979d362f25a112ba4cd0f276ec42b45491178082f9eca865e3b",
+      "source_pdf_sha256": "e3b1d79ce0dd6d749b589d5cde3e463edcec08a50cf6503a13530990d10124d9",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다."
+    },
+    "2015-수능-지구과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "bab9888cf08ae50ec48f0529b706cb97a09e533ec9fdd29dad1be577ebb9bc36",
+      "source_pdf_sha256": "e3b1d79ce0dd6d749b589d5cde3e463edcec08a50cf6503a13530990d10124d9",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다."
+    },
+    "2015-수능-지구과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "adafdb4dfbf262b180664a9fff9d1636446baeec47441b41e35b27cb2616c4bd",
+      "source_pdf_sha256": "e3b1d79ce0dd6d749b589d5cde3e463edcec08a50cf6503a13530990d10124d9",
+      "links": [
+        {
+          "code": "[12행우01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "우주 잔해 자료에서 충돌 위험과 고도에 따른 제거 방법 판단"
+        }
+      ],
+      "note": "충돌로 생긴 잔해와 위성 파편의 규모를 판단하고, 고도가 낮아지면 대기 저항이 커져 궤도 수명이 짧아지는 관계로 제거 방법을 비교한다."
+    },
+    "2015-수능-지구과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b6e3b76343d01e0f8b04f2b098f9e3c3a0bdb9eb869108792b4e43d98aeae821",
+      "source_pdf_sha256": "e3b1d79ce0dd6d749b589d5cde3e463edcec08a50cf6503a13530990d10124d9",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2015-수능-지구과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "faff6d63924d45e5f4104f851f4599d7bb13a1cb5e2da59957995556f8a98b60",
+      "source_pdf_sha256": "e3b1d79ce0dd6d749b589d5cde3e463edcec08a50cf6503a13530990d10124d9",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2015-9월-지구과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "811226c3da772180290e8becd933bb3f0da8e2a75d8eb409adcff8fb38ee1608",
+      "source_pdf_sha256": "7b341fcd59542f495a16d1e3bd5f39ecf00b1dcc8a026e5525c1a16e291e4588",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2015-9월-지구과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "2a4ad41ea704f3bdd39c85ab75c07f0fe1149a63cd8f7134c01289904b0e9048",
+      "source_pdf_sha256": "7b341fcd59542f495a16d1e3bd5f39ecf00b1dcc8a026e5525c1a16e291e4588",
+      "links": [
+        {
+          "code": "[12행우01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "우주 잔해 자료에서 충돌 위험과 고도에 따른 제거 방법 판단"
+        }
+      ],
+      "note": "우주 잔해 분포와 고도에 따른 궤도 수명 표로 추적과 제거가 필요한 이유를 판단한다."
+    },
+    "2015-9월-지구과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0493acfe4e6fbb6bf1d452711e3c10f1f61a3a91a89083245ee3ad8a9285989f",
+      "source_pdf_sha256": "7b341fcd59542f495a16d1e3bd5f39ecf00b1dcc8a026e5525c1a16e291e4588",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론"
+        }
+      ],
+      "note": "시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다."
+    },
+    "2015-6월-지구과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "507ce5d032f9fabb3383dfca871fbafff13455634181a6bbb0ca66215dc3484d",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "온도·밀도와 관측 영상에서 광구와 태양 대기의 현상 구별"
+        }
+      ],
+      "note": "광구의 흑점·쌀알 무늬와 대기의 홍염·코로나 등 관측 특징을 온도와 구조에 대응한다."
+    },
+    "2015-6월-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "507ce5d032f9fabb3383dfca871fbafff13455634181a6bbb0ca66215dc3484d",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "태양을 초점으로 놓고 근일점·원일점과 궤도 크기 구하기 · 같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교"
+        }
+      ],
+      "note": "두 거리의 평균에서 긴반지름을 구하고 두 거리의 차 또는 초점의 거리에서 이심률을 판단한다. 면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다."
+    },
+    "2015-6월-지구과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "507ce5d032f9fabb3383dfca871fbafff13455634181a6bbb0ca66215dc3484d",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론"
+        }
+      ],
+      "note": "시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다."
+    },
+    "2014-수능-지구과학Ⅰ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6866ed3bf3fc1a6ef36ab1d5463c62a1e34d48c13e5b8b722e561a9c3221eb03",
+      "source_pdf_sha256": "14b6c92fcdf5c559dd13e3b91656cb80f9882ec5354b4f2a62c29f14385d0cfa",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결 · 관측 파장·구경·대기 영향으로 망원경 비교"
+        }
+      ],
+      "note": "궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다. 파장별 대기 투과율, 구경에 따른 집광력, 파장과 구경이 분해능에 미치는 영향을 적용한다."
+    },
+    "2014-수능-지구과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ed03ed50edc6bfb14f89e40d5b25af4d56302f3160dc7095ba75b85957434f78",
+      "source_pdf_sha256": "14b6c92fcdf5c559dd13e3b91656cb80f9882ec5354b4f2a62c29f14385d0cfa",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "온도·밀도와 관측 영상에서 광구와 태양 대기의 현상 구별 · 흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "광구의 흑점·쌀알 무늬와 대기의 홍염·코로나 등 관측 특징을 온도와 구조에 대응한다. 같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2014-수능-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ba2fc9c64ff5014149e9fcf4283c1d3b9e4024d35c31f211797d8e9b891c8e3c",
+      "source_pdf_sha256": "14b6c92fcdf5c559dd13e3b91656cb80f9882ec5354b4f2a62c29f14385d0cfa",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기 · 스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론 · 식 현상 시각과 파장 편이를 같은 공전 궤도에서 비교"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다. 시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다. 이 배치를 기준으로 전후의 공전 각도를 표시해 시선속도의 부호와 크기 또는 다음 식 시각을 비교한다."
+    },
+    "2014-수능-지구과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "bfca18e0ecec0f63cfa76cc5a2fffd25164977252a30f2c14356c5d9a523dae4",
+      "source_pdf_sha256": "14b6c92fcdf5c559dd13e3b91656cb80f9882ec5354b4f2a62c29f14385d0cfa",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "태양을 초점으로 놓고 근일점·원일점과 궤도 크기 구하기 · 같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "궤도 그림에서 각각의 긴반지름과 짧은반지름을 읽고 주기와 면적 속도를 비교한다. 지구의 우주 위험 감시 기준에는 연결하지 않는다."
+    },
+    "2014-9월-지구과학Ⅰ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7ad25e7e068f97edfa15a53f9de9f9427fdcb06478f28fee060a84609de1b00e",
+      "source_pdf_sha256": "f57f337697eaa28054386cb6bb8dda03d8e9fda44d34df2b587b3aaf381c53ee",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2014-6월-지구과학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d7fbdadbe5b11845f8bbcef7d3ad4e1d7c34fccf2b2dc75763f4cd1adba7c8df",
+      "source_pdf_sha256": "3f6b387ca9f1656323fe95400a299f16c240ec1f76f708f49f757aab99070a5d",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심별의 광도와 공전 거리에서 생명가능지대 판단"
+        }
+      ],
+      "note": "받는 복사량은 중심별의 광도에 비례하고 거리의 제곱에 반비례함을 이용해 액체 물이 가능할 거리 또는 경계의 변화를 판단한다."
+    },
+    "2014-6월-지구과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c59b436dd63d915d595eab170e6885027b040ccc4bb0956750d49d663b5ab398",
+      "source_pdf_sha256": "3f6b387ca9f1656323fe95400a299f16c240ec1f76f708f49f757aab99070a5d",
+      "links": [
+        {
+          "code": "[12행우01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "별빛이 줄어드는 깊이·간격으로 외계 행성 알아내기 · 스펙트럼의 편이에서 중심별의 운동과 동반 행성 추론"
+        }
+      ],
+      "note": "가려진 면적과 밝기 감소량을 비교해 반지름 비를 구하고 관측 시점과 공전 주기를 판단한다. 시선속도 곡선의 부호와 반복 간격 또는 진폭을 공통 질량 중심 주위의 운동과 연결한다."
+    },
+    "2014-6월-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "23ddc275649cff3d496aae16e502e4762708db97bba11dc5d5fcadd8c2cc9f2b",
+      "source_pdf_sha256": "3f6b387ca9f1656323fe95400a299f16c240ec1f76f708f49f757aab99070a5d",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2013-수능-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bf791a3f437599273c8d3da069e5eb21190faf0a1a547101b93ce2996920d9d6",
+      "source_pdf_sha256": "18427c29a50d2e64d8220d4ca6ff229e0111fba321d2d46a7aef6d29c1ab805a",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2013-수능-지구과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "dcc96876bf6f1f297784e8c8d1d0d777b56455f2400946628e3cc3a6d7f36ed6",
+      "source_pdf_sha256": "18427c29a50d2e64d8220d4ca6ff229e0111fba321d2d46a7aef6d29c1ab805a",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2013-9월-지구과학Ⅰ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "93b91b16e3491a3ca34ec2ef399e3b2fef3a0dc409956fd8655d5c056e71c559",
+      "source_pdf_sha256": "cdc8c8d1cfe30d670276a9a7ab563f4676ebb47b5eac2812d500ca9161b8af46",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다."
+    },
+    "2013-9월-지구과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4196615309d31bf868a2223091de3e0e8309cceda347a200d921f1cd0ee69572",
+      "source_pdf_sha256": "cdc8c8d1cfe30d670276a9a7ab563f4676ebb47b5eac2812d500ca9161b8af46",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2013-6월-지구과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9bc69e2da61de3bdd94d32243d1627421bf3356bf1b49943d8ea4c0fda1bfab4",
+      "source_pdf_sha256": "2abd9d5b02ddf4e126d15ed8fa39c4f35745b954edcefb1cbadb96a057cb9d18",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2013-6월-지구과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ac208df64412b94c6a4a01af04ca49d866abe45307b2062195737b9151f592b0",
+      "source_pdf_sha256": "2abd9d5b02ddf4e126d15ed8fa39c4f35745b954edcefb1cbadb96a057cb9d18",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2012-수능-지구과학Ⅰ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4c202d611d7f4c991e89784e890bd0b9cd2968ebc7039dfd76d703a2e83ea770",
+      "source_pdf_sha256": "7a0c5ed229959a84e997d53ac9a7dbec469054cc5e6725b3bb2b1166579cb45e",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다."
+    },
+    "2012-수능-지구과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e263902484a024750ab60549d9112275df07e534190025d4e571a4ca4fdec8cb",
+      "source_pdf_sha256": "7a0c5ed229959a84e997d53ac9a7dbec469054cc5e6725b3bb2b1166579cb45e",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2012-수능-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "74248d429059259d39409f7ab703012e3982c6ad24a4e85872e8430fb1e9a68f",
+      "source_pdf_sha256": "7a0c5ed229959a84e997d53ac9a7dbec469054cc5e6725b3bb2b1166579cb45e",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2012-9월-지구과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "97b0cb2784775c73bccef4a6f90ae1a3b083efaa82767a7cddcb21819e313e3b",
+      "source_pdf_sha256": "9c182be0fc2bb52f6f06a8571515f6d6005cfc52565832fe3d0d170d7e1caeeb",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2012-9월-지구과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "48410dc255550574ce018388581984ee9b9bd4e4c714bba8aa0b33b14b2d8b23",
+      "source_pdf_sha256": "9c182be0fc2bb52f6f06a8571515f6d6005cfc52565832fe3d0d170d7e1caeeb",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2012-9월-지구과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "64e45ea3b2d02faa3fa1abefea0a04e0c3eaf8c932147ae7751030f78dc35e09",
+      "source_pdf_sha256": "9c182be0fc2bb52f6f06a8571515f6d6005cfc52565832fe3d0d170d7e1caeeb",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별 · 자전에 따른 단면적 변화로 소행성의 밝기 변화 설명"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다. 관측 방향에서 보이는 넓이의 변화와 밝기 변화를 연결한다. 짧은 자전 시간 동안 공전으로 인한 거리 변화의 영향은 구별한다."
+    },
+    "2012-6월-지구과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "009ff5117557df8707e9e60b1c38d81c55ec427f4d017001975e5337687f386f",
+      "source_pdf_sha256": "f5c23b68563beefafe2fbd629f66f64ea3f997af2bdab973ba7fc74a36ad7dd8",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2011-수능-지구과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d6eddb0c443d95c24f8fe6d0d7e29bef9a065524c59c553e7b20bfdd6846d3d9",
+      "source_pdf_sha256": "4fbc041c5859ad980ad490844043240bb1ad2af3a9dd974abc507b1077e03d1e",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다."
+    },
+    "2011-9월-지구과학Ⅰ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cab540ec86407c96c84c48cd229e263e4e06e2b0f42b6fd5e90e1bd073462671",
+      "source_pdf_sha256": "a1e8f7672ed380ad1c39d5893214f83c9a5c6f4f9ecaf4f43519a599f41e7152",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2011-9월-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "25d67b6258830f6766c3afbdcd7a058b13db85ec88a4c1d491246d55f299ebaf",
+      "source_pdf_sha256": "a1e8f7672ed380ad1c39d5893214f83c9a5c6f4f9ecaf4f43519a599f41e7152",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "관측 파장·구경·대기 영향으로 망원경 비교"
+        }
+      ],
+      "note": "파장별 대기 투과율, 구경에 따른 집광력, 파장과 구경이 분해능에 미치는 영향을 적용한다."
+    },
+    "2011-6월-지구과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7a8485a272b5cb3864ab8b830c5eda498126f2753c380bbdd345e4f1b81b1152",
+      "source_pdf_sha256": "35a402976ff22e6c30a00700338f51957dfb3f5412dd0739162c4959894e29da",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다."
+    },
+    "2011-6월-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4f8bdcd8d34a605355c4ef402c49a57a229b4e3d2b016503d0e0ee765c107523",
+      "source_pdf_sha256": "35a402976ff22e6c30a00700338f51957dfb3f5412dd0739162c4959894e29da",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2010-수능-지구과학Ⅰ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5a4d5f5ffe7c0f7efc5f88a5d19e0bac4e137059b9c1926bd33d3a4e9e5d8d5d",
+      "source_pdf_sha256": "c1700b89119330c050c1acfd28654377fcf4dc97d727447152b5aa70701b448f",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결"
+        }
+      ],
+      "note": "궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다."
+    },
+    "2010-수능-지구과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f85e6e67e875bfa09596f2ed496e3490af2b846040db742ae687e8314405b691",
+      "source_pdf_sha256": "c1700b89119330c050c1acfd28654377fcf4dc97d727447152b5aa70701b448f",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산 · 연주시차에서 별까지의 거리 계산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다. 시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다."
+    },
+    "2010-9월-지구과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "85c8c889d0aca498299e12407c84d7233fe5547e7dfe82b0612183d11e4226f9",
+      "source_pdf_sha256": "4f55f67db6fea74bd0671ce4fcd609a1f3f7f5524472d2c967e6279628e3fbc5",
+      "links": [
+        {
+          "code": "[12행우01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "천체의 궤도·모양·조성으로 행성과 소천체 구별 · 자전에 따른 단면적 변화로 소행성의 밝기 변화 설명"
+        }
+      ],
+      "note": "왜소행성·소행성·혜성·운석의 특징을 대응시키고 관측 자료로 원시 물질인지 분화된 물질인지 판단한다. 관측 방향에서 보이는 넓이의 변화와 밝기 변화를 연결한다. 짧은 자전 시간 동안 공전으로 인한 거리 변화의 영향은 구별한다."
+    },
+    "2010-9월-지구과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "70f01aaf0280545c0b2ae8e2d0e00a0cd593fe95d318ebf771200df79c4a0dcb",
+      "source_pdf_sha256": "4f55f67db6fea74bd0671ce4fcd609a1f3f7f5524472d2c967e6279628e3fbc5",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2010-9월-지구과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d7a1a0a353f784e747b3a5c5b42d93557afcebc03f0cf7ff6ab6180ac8c2d8c9",
+      "source_pdf_sha256": "4f55f67db6fea74bd0671ce4fcd609a1f3f7f5524472d2c967e6279628e3fbc5",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2010-6월-지구과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "38830410a1fa6bc0bd4ce070c5fe29373a806dd8639dfed6a4de16e47c81d318",
+      "source_pdf_sha256": "3eef874e30aaa5222edb991229d95ce27c0fa6598a7101e03a7c0d608cad86a1",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2009-수능-지구과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "65f0e9681b0f9e540be80bbd9eed71f0abeb0f77ad3f3b7d66ab949bdf8f91a6",
+      "source_pdf_sha256": "69039db41936478b230ebb7c988eb9753d9c8cfbeab05c578f5fd54bc9d4eec4",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2009-9월-지구과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a74e227e2af83c49ec8c7a2769d860312ef8d3bf25c91a13371e73698349c3d6",
+      "source_pdf_sha256": "cf4658e8b3bb582ce6842d9f06afa164d40675b185a240dd8a4d23c9f1461b49",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결"
+        }
+      ],
+      "note": "궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다."
+    },
+    "2009-6월-지구과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "edbdfb96bc31f09914d24085da633e738e20752eec8a1af80c1e705093569366",
+      "source_pdf_sha256": "272f4b7f08a46119d18f73e27b09174bff3a6efdbdd998cbcf2e9cf90771a7b7",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결"
+        }
+      ],
+      "note": "궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다."
+    },
+    "2009-6월-지구과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9d240980d14c4ca0f8cd80b1d3d24587ab3eb35548873112cf5057eb5c0c3da4",
+      "source_pdf_sha256": "272f4b7f08a46119d18f73e27b09174bff3a6efdbdd998cbcf2e9cf90771a7b7",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2008-수능-지구과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c4cd6d84ff7ca13fad1a7f75cd0956642c71dab77a7bfadc4e7d3d5a90b3f174",
+      "source_pdf_sha256": "bfc5e140b4f19d1ebc9a144baad3cb854be02ed98883447df4b9e3ae86176933",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2008-9월-지구과학Ⅰ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "650714c6f4dcd42e74d0bc9b41f4beeabf164b3fa3b0c923fecd8a4999c966af",
+      "links": [
+        {
+          "code": "[12행우01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "탐사선이 얻은 자료를 탐사 대상과 성과에 연결"
+        }
+      ],
+      "note": "궤도 관측·착륙·시료 분석 등 관측 방법이 대상의 성질을 밝히는 데 어떤 정보를 주는지 판단한다."
+    },
+    "2008-9월-지구과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "650714c6f4dcd42e74d0bc9b41f4beeabf164b3fa3b0c923fecd8a4999c966af",
+      "links": [
+        {
+          "code": "[12행우02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "흑점의 이동·개수와 코로나의 모습으로 자전·활동 판단"
+        }
+      ],
+      "note": "같은 시간 동안 이동 각도를 비교해 위도별 자전 주기를 판단하고, 흑점 수 또는 코로나의 범위로 태양 활동의 강약과 주기를 판단한다."
+    },
+    "2008-9월-지구과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "650714c6f4dcd42e74d0bc9b41f4beeabf164b3fa3b0c923fecd8a4999c966af",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2027-수능-지구과학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "1ff2aac6f8e008897f9f43e430fc60b5783bb50cb324713c8f36d57a8ce0a131",
+      "source_pdf_sha256": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+      "links": [
+        {
+          "code": "[12행우03-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "은하의 밀집도와 공간 규모로 거대 구조 구별"
+        }
+      ],
+      "note": "은하가 모인 규모와 분포 형태를 기준으로 은하군·은하단, 초은하단, 장성, 거대 공동을 구별한다."
+    },
+    "2027-수능-지구과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "fb8ffb8976cb4bd69dacb686c5982ccc9328f54e7abd2fe8fb86e633ef001ad3",
+      "source_pdf_sha256": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "최대 이각에서 접선을 그려 내행성의 궤도 반지름 구하기 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "직각삼각형에서 지구의 궤도 반지름에 최대 이각의 사인값을 곱해 내행성의 궤도 반지름을 구한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2027-수능-지구과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "88a13d1574ce94d5e1ad5fd4ee3667af4f3c734fde2a73e497b12ece085b174e",
+      "source_pdf_sha256": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "회전 속도와 반지름으로 은하의 질량 분포 계산 · 회전하는 천체의 속도를 시선 방향에 투영"
+        }
+      ],
+      "note": "중력이 구심력을 제공한다는 조건에서 궤도 반지름 안 질량이 속력의 제곱과 반지름의 곱에 비례함을 이용한다. 속도의 차를 시선 방향에 투영하여 적색 편이와 청색 편이를 구분하고 회전 속도 자료와 비교한다."
+    },
+    "2027-수능-지구과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "76388d834cbc2077ca401fa2959ef22a582e01b79db673e3656143d4189bc8ce",
+      "source_pdf_sha256": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표준 주계열과 성단의 색-등급도를 맞춰 거리 계산"
+        },
+        {
+          "code": "[12행우03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색초과와 등급 변화를 보정해 원래 밝기와 거리 추론"
+        }
+      ],
+      "note": "성간 소광과 색초과를 보정하고 표준 주계열과 대응시켜 성단의 거리를 계산한다."
+    },
+    "2027-수능-지구과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "dec9afb4f07b5c51064dac28d4ee27041662c30483dbcc7dfd9e0d418c609b55",
+      "source_pdf_sha256": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "태양을 초점으로 놓고 근일점·원일점과 궤도 크기 구하기 · 같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "두 거리의 평균에서 긴반지름을 구하고 두 거리의 차 또는 초점의 거리에서 이심률을 판단한다. 면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2017-수능-지구과학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "8b101ae5ef9d8be0797a82f572c42a59dc569328e80a897a318bec78f9b1c48b",
+      "source_pdf_sha256": "810493eb4a503fd89ff3f1a05420605e1668658bb87f9a91c5104e1706b7077d",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색-등급도의 전향점으로 성단의 나이 비교 · 표준 주계열과 성단의 색-등급도를 맞춰 거리 계산"
+        }
+      ],
+      "note": "아직 주계열에 남아 있는 별의 온도 또는 질량을 비교해 먼저 진화한 별의 범위와 성단의 나이를 판단한다. 두 곡선의 등급 차로 거리지수를 구한다. 성간 소광이 있으면 색지수와 등급 변화를 보정한 뒤 맞춘다."
+    },
+    "2017-수능-지구과학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "543c7f4cfb0ec4dbdbe167ac281af3178e88ec80c62d65995c066ed8b26670a3",
+      "source_pdf_sha256": "810493eb4a503fd89ff3f1a05420605e1668658bb87f9a91c5104e1706b7077d",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2017-수능-지구과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "48ba4cc063e1868a530319f415e1dd82575f810995e5727a1550fac26785150d",
+      "source_pdf_sha256": "810493eb4a503fd89ff3f1a05420605e1668658bb87f9a91c5104e1706b7077d",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "회전하는 천체의 속도를 시선 방향에 투영"
+        }
+      ],
+      "note": "속도의 차를 시선 방향에 투영하여 적색 편이와 청색 편이를 구분하고 회전 속도 자료와 비교한다."
+    },
+    "2017-수능-지구과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "02d70120ab3aa06580b6eabf5feef2c6816028017c482188cacf76289aa7eaf4",
+      "source_pdf_sha256": "810493eb4a503fd89ff3f1a05420605e1668658bb87f9a91c5104e1706b7077d",
+      "links": [
+        {
+          "code": "[12행우03-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "은하의 분광 자료와 적색 편이로 공간 배치 추론"
+        },
+        {
+          "code": "[12행우03-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "은하의 밀집도와 공간 규모로 거대 구조 구별"
+        }
+      ],
+      "note": "후퇴 속도와 거리를 연결하여 앞뒤에 놓인 은하를 구별하고 관측 방향과 함께 공간 분포를 복원한다. 은하가 모인 규모와 분포 형태를 기준으로 은하군·은하단, 초은하단, 장성, 거대 공동을 구별한다."
+    },
+    "2017-수능-지구과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "540152c5c59559bcd4eca7478f570c1a445e1fc7d98dedca9a106cb44d179c0b",
+      "source_pdf_sha256": "810493eb4a503fd89ff3f1a05420605e1668658bb87f9a91c5104e1706b7077d",
+      "links": [
+        {
+          "code": "[12행우02-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "초신성의 적색 편이와 거리지수로 우주 팽창 모형 비교"
+        }
+      ],
+      "note": "Ia형 초신성의 일정한 절대 등급과 거리 자료를 직접 이용해 두 모형을 비교한다."
+    },
+    "2017-9월-지구과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "ab62cd458fc486e38204b9a0469374ff17553486b3fd5c2a73fe685bbceddcbe",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색-등급도의 전향점으로 성단의 나이 비교"
+        }
+      ],
+      "note": "아직 주계열에 남아 있는 별의 온도 또는 질량을 비교해 먼저 진화한 별의 범위와 성단의 나이를 판단한다."
+    },
+    "2017-9월-지구과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "ab62cd458fc486e38204b9a0469374ff17553486b3fd5c2a73fe685bbceddcbe",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "관측 회전 곡선과 밝기로 예상한 곡선의 차이 해석"
+        }
+      ],
+      "note": "바깥쪽 회전 속도가 예상보다 큰 곳에서 필요한 질량이 얼마나 더 있는지 판단한다."
+    },
+    "2017-9월-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "ab62cd458fc486e38204b9a0469374ff17553486b3fd5c2a73fe685bbceddcbe",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2016-수능-지구과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "eefae9c183f6ff5339d54b10f7fa0f9b14817e7811b81cfe5480a0d61ffb1505",
+      "source_pdf_sha256": "efb07618cde32785f5f576ea8bc7070a8f6f3750f82740dbe287b8036b3ef62a",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "회전 속도와 반지름으로 은하의 질량 분포 계산"
+        }
+      ],
+      "note": "중력이 구심력을 제공한다는 조건에서 궤도 반지름 안 질량이 속력의 제곱과 반지름의 곱에 비례함을 이용한다."
+    },
+    "2016-수능-지구과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "11a2709246b08a556a98af9f852e7105013ece0ac41ee17f80ea9fb76c3e692d",
+      "source_pdf_sha256": "efb07618cde32785f5f576ea8bc7070a8f6f3750f82740dbe287b8036b3ef62a",
+      "links": [
+        {
+          "code": "[12행우02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "공통 질량 중심과 궤도 자료로 쌍성 질량 판단"
+        }
+      ],
+      "note": "같은 주기와 공통 질량 중심을 이용해 질량비를 구하고, 두 궤도의 상대적 크기와 주기로 총질량을 판단한다."
+    },
+    "2016-9월-지구과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9a8772e0954cff22230cb77a5ff5bb19d7dcdf7db0eb567ef750410a3ce084da",
+      "source_pdf_sha256": "94a1792fbc8671196d31877eccab129f732119130e6ccef487460fa0d0a63249",
+      "links": [
+        {
+          "code": "[12행우03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색초과와 등급 변화를 보정해 원래 밝기와 거리 추론"
+        }
+      ],
+      "note": "여분의 색지수와 어두워진 등급을 빼 원래 값으로 환산하고, 거리지수나 두 관측값의 차에 미치는 영향을 판단한다."
+    },
+    "2016-9월-지구과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "71573599bfd78e4925e906d8d8df97113398fd5f563364e05d2d6a6f411344e4",
+      "source_pdf_sha256": "94a1792fbc8671196d31877eccab129f732119130e6ccef487460fa0d0a63249",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "세페이드 변광 주기로 절대 등급을 구해 거리 추론"
+        }
+      ],
+      "note": "변광 주기로 절대 등급을 구하고 평균 겉보기 등급과 비교해 천체나 그 천체가 속한 은하까지의 거리를 판단한다."
+    },
+    "2016-9월-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "acfe119a4e5b52443733fb484290da8c8f3727894e27639ead7f529b9eb0863e",
+      "source_pdf_sha256": "94a1792fbc8671196d31877eccab129f732119130e6ccef487460fa0d0a63249",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표준 주계열과 성단의 색-등급도를 맞춰 거리 계산"
+        },
+        {
+          "code": "[12행우02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "주계열성의 광도에서 질량 비교"
+        }
+      ],
+      "note": "두 곡선의 등급 차로 거리지수를 구한다. 성간 소광이 있으면 색지수와 등급 변화를 보정한 뒤 맞춘다. 광도 또는 절대 등급으로 어느 별이 더 밝은지 구한 뒤 질량-광도 관계에 대입해 질량을 판단한다."
+    },
+    "2015-수능-지구과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "713dfa236a5fdfcc14b0701772aedd4c3d0a6faed94244466bbd8bf2ac3e6bc2",
+      "source_pdf_sha256": "92628ce837340431c6a10949fce464b42c4ddd6c77e60ec85c8979d2b04f7579",
+      "links": [
+        {
+          "code": "[12행우02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "주계열성의 광도에서 질량 비교"
+        }
+      ],
+      "note": "광도 또는 절대 등급으로 어느 별이 더 밝은지 구한 뒤 질량-광도 관계에 대입해 질량을 판단한다."
+    },
+    "2015-수능-지구과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e9848c86dbac56a67d600178f87ba0da0bfc239c4bb5b5d746e0b51b67d60408",
+      "source_pdf_sha256": "92628ce837340431c6a10949fce464b42c4ddd6c77e60ec85c8979d2b04f7579",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "회전하는 천체의 속도를 시선 방향에 투영"
+        }
+      ],
+      "note": "속도의 차를 시선 방향에 투영하여 적색 편이와 청색 편이를 구분하고 회전 속도 자료와 비교한다."
+    },
+    "2015-수능-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "78f1b80196c6372d4948d86f76f785be2ac95f4e3f067b7a2cbe5b06b5459ff9",
+      "source_pdf_sha256": "92628ce837340431c6a10949fce464b42c4ddd6c77e60ec85c8979d2b04f7579",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "세페이드 변광 주기로 절대 등급을 구해 거리 추론"
+        }
+      ],
+      "note": "변광 주기로 절대 등급을 구하고 평균 겉보기 등급과 비교해 천체나 그 천체가 속한 은하까지의 거리를 판단한다."
+    },
+    "2015-9월-지구과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "50a6e39637783b47152ff2b895537ed8320095926781b5fc1a0f1830305e4a60",
+      "source_pdf_sha256": "02b960115b3a62fd23780f88ab47623d3cd64bfd262fc62e662e28e43eaac090",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2015-9월-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8e9673bc47ec7045c1c4e6cb78f529ffa452d24922cf1634be666fbfbad0c382",
+      "source_pdf_sha256": "02b960115b3a62fd23780f88ab47623d3cd64bfd262fc62e662e28e43eaac090",
+      "links": [
+        {
+          "code": "[12행우03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "회전하는 천체의 속도를 시선 방향에 투영 · 관측 회전 곡선과 밝기로 예상한 곡선의 차이 해석"
+        }
+      ],
+      "note": "속도의 차를 시선 방향에 투영하여 적색 편이와 청색 편이를 구분하고 회전 속도 자료와 비교한다. 바깥쪽 회전 속도가 예상보다 큰 곳에서 필요한 질량이 얼마나 더 있는지 판단한다."
+    },
+    "2014-수능-지구과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b25f932e8cd40d0b5234b381d9fc1c0629c9d0fec5b155b7edaeb26f49bbbb4f",
+      "source_pdf_sha256": "a61edce548ca8ff5d5173b840a2bc3ca3dc3d4da46828ab0ed4d430a61bb7b6d",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색-등급도의 전향점으로 성단의 나이 비교"
+        }
+      ],
+      "note": "아직 주계열에 남아 있는 별의 온도 또는 질량을 비교해 먼저 진화한 별의 범위와 성단의 나이를 판단한다."
+    },
+    "2014-수능-지구과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bd8a77d55fbd6ee3984c743c5cb875a07c8ee96880f5ebc7777a44b9da9d4240",
+      "source_pdf_sha256": "a61edce548ca8ff5d5173b840a2bc3ca3dc3d4da46828ab0ed4d430a61bb7b6d",
+      "links": [
+        {
+          "code": "[12행우03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색초과와 등급 변화를 보정해 원래 밝기와 거리 추론"
+        },
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산"
+        }
+      ],
+      "note": "여분의 색지수와 어두워진 등급을 빼 원래 값으로 환산하고, 거리지수나 두 관측값의 차에 미치는 영향을 판단한다. 시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다."
+    },
+    "2014-9월-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c6e6b205d42a0766c440f0ec3c42dd685e975f575e4f82d8600db6f8a91a3656",
+      "source_pdf_sha256": "89fb28dca41ae7f2c5734f6c31c8b8ca282fa57fa42bf69c4f5391af814534c5",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다."
+    },
+    "2014-9월-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "09cb1bb39abaa66a34a04976dfbffddf719f632cbcd182e61f0d7f0d6695f71a",
+      "source_pdf_sha256": "89fb28dca41ae7f2c5734f6c31c8b8ca282fa57fa42bf69c4f5391af814534c5",
+      "links": [
+        {
+          "code": "[12행우03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색초과와 등급 변화를 보정해 원래 밝기와 거리 추론"
+        }
+      ],
+      "note": "여분의 색지수와 어두워진 등급을 빼 원래 값으로 환산하고, 거리지수나 두 관측값의 차에 미치는 영향을 판단한다."
+    },
+    "2013-수능-지구과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7fbae450a9f81587f3d99541f906c3f354ebf3a9f5022bc21cc236088585334a",
+      "source_pdf_sha256": "50279775eebd138e66b5667f530ce3b956dc7a90d7a81b5b38ef0faff52537c6",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "태양을 초점으로 놓고 근일점·원일점과 궤도 크기 구하기 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "두 거리의 평균에서 긴반지름을 구하고 두 거리의 차 또는 초점의 거리에서 이심률을 판단한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2013-수능-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4ac7e51c6512d1867b14d24ece8c42e974de0bdbc734a99d27de265921498bd2",
+      "source_pdf_sha256": "50279775eebd138e66b5667f530ce3b956dc7a90d7a81b5b38ef0faff52537c6",
+      "links": [
+        {
+          "code": "[12행우02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "고유 운동과 스펙트럼의 편이를 공간 속도로 환산"
+        }
+      ],
+      "note": "거리와 고유 운동에서 접선속도를, 파장 편이에서 시선속도를 구한다. 두 성분이 모두 주어지면 서로 수직인 벡터로 합한다."
+    },
+    "2013-9월-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1f121bf54e18b6480936237242a4723afd144bf5b854e84ba37e17af7a74823b",
+      "source_pdf_sha256": "59d2a96435047532f719c79a9906cc1cb2b92852882832e1ee46bd40db555749",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2013-9월-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bf2f0b91dae9ff15ff3c9da2ff14db5ad9470df9a41a1337a225076f03a24a3c",
+      "source_pdf_sha256": "59d2a96435047532f719c79a9906cc1cb2b92852882832e1ee46bd40db555749",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2012-수능-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c33f0adc1339685c401bb1a607266d7cb112c45fd7531361039d3cbb73f5ec8d",
+      "source_pdf_sha256": "75c31542fb5638b5ddc8be24ce49c3b2aab3080f9db4f1af028ea0f95aaa7deb",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2012-9월-지구과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "37baa1f462c429bb83477f572da48951215ece0c1a5d2eaf7f01bf9063e51093",
+      "source_pdf_sha256": "f3cefe61031e9644084cc42d55a3e4ac43e1ee8bf35003de852b051664df83fa",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교"
+        }
+      ],
+      "note": "면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다."
+    },
+    "2012-9월-지구과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c73ab6badbf7be213910ec149bba60b875e5d3d7064f2667b930be01bb51921c",
+      "source_pdf_sha256": "f3cefe61031e9644084cc42d55a3e4ac43e1ee8bf35003de852b051664df83fa",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2011-수능-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7e0c27ef1dc7a5895c93c0e3f4fa5a8bdc6c4fcad685ff462507ccc72e6d408a",
+      "source_pdf_sha256": "2fc4f3eee3dacdef9dc63976bd3c75ec5925c292a67fc9503fedff3c570c1bc3",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산 · 두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다. 공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2011-수능-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a1b182487f0b9b5ee907219eca0634696c7790a4bed45791b2badfa58b830128",
+      "source_pdf_sha256": "2fc4f3eee3dacdef9dc63976bd3c75ec5925c292a67fc9503fedff3c570c1bc3",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2011-9월-지구과학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9bfc906799b69ed9caeade169d69a7e0c22e176d8d4e9e1635718e40b5d58c93",
+      "source_pdf_sha256": "a66b5679c9400302ebd42608a8f72103109064bb99e06c05c97dd8c470de5acc",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2011-9월-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b2dbfc0cfaf888c29a498c53459b8a64d7721bddf573897bbf8a91c7731c0dc5",
+      "source_pdf_sha256": "a66b5679c9400302ebd42608a8f72103109064bb99e06c05c97dd8c470de5acc",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "세페이드 변광 주기로 절대 등급을 구해 거리 추론"
+        }
+      ],
+      "note": "변광 주기로 절대 등급을 구하고 평균 겉보기 등급과 비교해 천체나 그 천체가 속한 은하까지의 거리를 판단한다."
+    },
+    "2011-9월-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "f81d333cd88ae962a310416fc68042da93d0528ebe4b47559e814d1db9233649",
+      "source_pdf_sha256": "a66b5679c9400302ebd42608a8f72103109064bb99e06c05c97dd8c470de5acc",
+      "links": [
+        {
+          "code": "[12행우02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "고유 운동과 스펙트럼의 편이를 공간 속도로 환산"
+        }
+      ],
+      "note": "거리와 고유 운동에서 접선속도를, 파장 편이에서 시선속도를 구한다. 두 성분이 모두 주어지면 서로 수직인 벡터로 합한다."
+    },
+    "2010-수능-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fe86f776ba65dd55a6ed9011648471ff7ef46c09219eb62880fec030aa228cf7",
+      "source_pdf_sha256": "0d43976aebf0b7ed6c3d899fedcd967a015c3816e28027b32cf691c06e212588",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2010-9월-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6512318ca7e8fc75c7dfe6ca12428587f4d3b18bf29c6cbaba341ba6bb7510e8",
+      "source_pdf_sha256": "5d03c53ee3a728e8dc719214484002b0a52f3cc8e45347662f070e1e501b2630",
+      "links": [
+        {
+          "code": "[12행우02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "고유 운동과 스펙트럼의 편이를 공간 속도로 환산"
+        }
+      ],
+      "note": "거리와 고유 운동에서 접선속도를, 파장 편이에서 시선속도를 구한다. 두 성분이 모두 주어지면 서로 수직인 벡터로 합한다."
+    },
+    "2010-9월-지구과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "46c77071709c3d2342b04757b2b0052ac35daa592824310ed9f37d53edad49d5",
+      "source_pdf_sha256": "5d03c53ee3a728e8dc719214484002b0a52f3cc8e45347662f070e1e501b2630",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2010-9월-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "013d3d28536aa222b896c535227b9b4ef7cc4ed49895d56bf51a38fe1d51985f",
+      "source_pdf_sha256": "5d03c53ee3a728e8dc719214484002b0a52f3cc8e45347662f070e1e501b2630",
+      "links": [
+        {
+          "code": "[12행우02-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "광도 곡선에서 반복되는 변광과 일회성 폭발 구별"
+        }
+      ],
+      "note": "시간에 대한 밝기 변화의 모양을 비교하여 변광의 종류와 특성을 판단한다."
+    },
+    "2009-수능-지구과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a19d6b7a1dbd6ba9c05413db0d43df3971f353351670826ef08bfc15b19e55da",
+      "source_pdf_sha256": "faad64c177fd1dd4b5ae466df8bfd321c2fd5654f681e32ccc55f28bfa8c4c94",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "두 천체의 각속도 차로 상대 배치가 반복되는 시점 구하기"
+        }
+      ],
+      "note": "공전 속도의 차로 관측 배치의 반복 시간을 구해 케플러 법칙으로 얻은 궤도 크기·주기 또는 이각과 비교한다."
+    },
+    "2009-9월-지구과학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "009884e9594b58b8203eb2057babab57449549d56160804d84b1b57d5b2bb46b",
+      "source_pdf_sha256": "19df1dcfaf8d35eb712326ee5bb5cd904d9ac28bc1e3c78714fcfa2b45b9b5cd",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산 · 겉보기 등급·절대 등급·거리를 서로 환산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다. 거리지수나 거리 제곱에 반비례하는 관측 밝기의 관계를 적용해 거리·거리비, 절대 등급 또는 겉보기 등급을 구한다."
+    },
+    "2009-9월-지구과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "a5df7fe7f9982de82a9b1f0beb79baafb5afe5103b035fea3c2e39f73b4a63e4",
+      "source_pdf_sha256": "19df1dcfaf8d35eb712326ee5bb5cd904d9ac28bc1e3c78714fcfa2b45b9b5cd",
+      "links": [
+        {
+          "code": "[12행우03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색-등급도의 전향점으로 성단의 나이 비교"
+        }
+      ],
+      "note": "아직 주계열에 남아 있는 별의 온도 또는 질량을 비교해 먼저 진화한 별의 범위와 성단의 나이를 판단한다."
+    },
+    "2009-9월-지구과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "e78c6f87fb0a603e4e2425f0e28534402d3a5639bf4d899c58ee6d6d635e6b0f",
+      "source_pdf_sha256": "19df1dcfaf8d35eb712326ee5bb5cd904d9ac28bc1e3c78714fcfa2b45b9b5cd",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2008-수능-지구과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b4f882a6ba2d53eacf6d61826d5a93c9642bcddac8bcd27e24349d02082bcf8d",
+      "source_pdf_sha256": "c2ac70fe7e706d20a65724554b33c5ed1e8a078546e7638e20eec6cbac66a193",
+      "links": [
+        {
+          "code": "[12행우02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "연주시차에서 별까지의 거리 계산"
+        }
+      ],
+      "note": "시차를 초각으로 읽고 역수로 거리를 파섹 단위로 구하거나 두 별의 거리를 비교한다."
+    },
+    "2008-수능-지구과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "94aa6541860b34ca5d7fde84a5934589ccdff4fc36a8b407bd0b5bde5e243e54",
+      "source_pdf_sha256": "c2ac70fe7e706d20a65724554b33c5ed1e8a078546e7638e20eec6cbac66a193",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "같은 시간에 쓸고 지나간 면적으로 궤도 속력 비교 · 공전 주기와 궤도 긴반지름으로 미지의 궤도량 계산"
+        }
+      ],
+      "note": "면적이 같은 데 걸리는 시간이 같음을 적용하고 태양에 가까운 곳에서 더 빠르게 움직이는 관계를 비교한다. 공전 주기의 제곱은 궤도 긴반지름의 세제곱을 중심 천체 질량으로 나눈 값에 비례한다. 이 관계로 미지의 주기, 긴반지름 또는 중심 질량을 구한다."
+    },
+    "2008-수능-지구과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "54be3db0195bfd6ccecbba8bec8c123640299681a841bb1b036bef661207ca7f",
+      "source_pdf_sha256": "c2ac70fe7e706d20a65724554b33c5ed1e8a078546e7638e20eec6cbac66a193",
+      "links": [
+        {
+          "code": "[12행우03-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "은하의 분광 자료와 적색 편이로 공간 배치 추론"
+        }
+      ],
+      "note": "후퇴 속도와 거리를 연결하여 앞뒤에 놓인 은하를 구별하고 관측 방향과 함께 공간 분포를 복원한다."
+    },
+    "2008-9월-지구과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "7bf1a748f8c36e592ff8db40a1b90fb4ce593dd73d72339d6de40830c8ddc73a",
+      "links": [
+        {
+          "code": "[12행우01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "중심 천체 질량과 궤도 조건을 바꾸어 근일점 속력 비교"
+        }
+      ],
+      "note": "역학적 에너지와 중력으로 속력을 비교한다. 같은 긴반지름이라면 근일점이 가까울수록, 같은 궤도라면 중심 천체의 질량이 클수록 근일점 속력이 크다."
+    }
+  }
+}

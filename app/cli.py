@@ -203,9 +203,15 @@ QUESTION_SCHEMA['required']=list(QUESTION_SCHEMA['properties'])
 LABEL_SCHEMA=object_schema({'kind':{'type':'string','enum':['physics','math','korean']},'text':{'type':'string'},**{k:{'type':'number'} for k in ('x','y','size','rotation')}})
 LABELS_SCHEMA=object_schema({'labels':{'type':'array','items':LABEL_SCHEMA}})
 
-def schema_for(kind, variant=False):
+SCOPE_CHANGE=object_schema({k:{'type':'string'} for k in ('target','before','after','reason','basis')})
+
+
+def schema_for(kind, variant=False, scope=False):
     if kind=='question' and variant:                       # 질문 스키마가 다 만들어진 뒤에 덧붙인다
-        return object_schema({**QUESTION_SCHEMA['properties'],'variant_changes':{'type':'array','items':{'type':'string'}}})
+        extra={'variant_changes':{'type':'array','items':{'type':'string'}}}
+        if scope:                                          # "변형 필요" 기출: 범위 밖 요소를 바꾼 기록
+            extra.update(scope_changes={'type':'array','items':SCOPE_CHANGE},scope_feasible={'type':'boolean'})
+        return object_schema({**QUESTION_SCHEMA['properties'],**extra})
     return {'question':QUESTION_SCHEMA,'image':IMAGE_SCHEMA,'plan':PLAN_SCHEMA,'labels':LABELS_SCHEMA}[kind]
 
 IMAGE_POLICY = '''현재 그림·글씨 분리 규칙이 과거 지침의 라벨·문자 규칙보다 우선한다.

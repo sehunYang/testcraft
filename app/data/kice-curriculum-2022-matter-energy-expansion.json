@@ -1,0 +1,5566 @@
+{
+  "schema_version": 1,
+  "curriculum": "2022",
+  "courses": [
+    "12물에"
+  ],
+  "questions": {
+    "2027-수능-화학Ⅰ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "6636e90f6523b8cd8bb6c3756a28984d40df1348747672aaebbca9833e3a1b86",
+      "source_pdf_sha256": "7667a6ba4025844198565e2952732d92f807ccc551f78cf617cd1f29cac2c32d",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "같은 보기 안에서 MgCl₂의 결합 종류와 고체 Li의 전기 전도성을 판단하고 이온의 전하로 NaCl의 결합비를 확인한다."
+    },
+    "2027-수능-화학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "058fd4a93dba044e247e3c942ae8b071806b838345a33fae4ef93f0686ed0ae2",
+      "source_pdf_sha256": "7667a6ba4025844198565e2952732d92f807ccc551f78cf617cd1f29cac2c32d",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2017-9월-화학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "4aa8ab886ae1b2fe4fe29334de4375c524f122cb47f22348a6302e6293a9d9ae",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2017-9월-화학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "4aa8ab886ae1b2fe4fe29334de4375c524f122cb47f22348a6302e6293a9d9ae",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2015-수능-화학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d1bf6673851fea17d0f351a04cdbc8d9cae1b672de50d0409c282504aaea903e",
+      "source_pdf_sha256": "4686d7f746a9eb7ccb4562bd1d8f83fe805ede1409c14ad041aa9d83a3d6d591",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2014-수능-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "826a25dee41eff3d89e0a0f84d17eb4668ced40d15d15c49b060f613e8f583fc",
+      "source_pdf_sha256": "6f791b9f3c8129e52de78c5567853b12c316c98cefd9b583b528f80e75e61e99",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2014-6월-화학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0ad013b1620a33487cc632fae1d00d2db87d96da3b7f51a9808324b497cc4922",
+      "source_pdf_sha256": "585317b054515f6d3706e9bbeeadc1f8a95cd0b657aaebc22e645a0a3320bfda",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2013-수능-화학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "095fee8b3c8ebf4a66e21110b069f3e54c629e814d82f3377453e2a7a12fcfa0",
+      "source_pdf_sha256": "7bc6e4cefef0d83669ced54270893869bdec4f2e3a5329bc9a47af8ebb904c3f",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2013-수능-화학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "52a18f8b812c3d3bf37ea713e8ebfab3474adcf1b42e508b1c3d398f15c94cec",
+      "source_pdf_sha256": "7bc6e4cefef0d83669ced54270893869bdec4f2e3a5329bc9a47af8ebb904c3f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2013-수능-화학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8d21c32494e9bf0350e7285a325cae457884ff76ce65f054918b2a75e1bade5f",
+      "source_pdf_sha256": "7bc6e4cefef0d83669ced54270893869bdec4f2e3a5329bc9a47af8ebb904c3f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2013-9월-화학Ⅰ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a05bd18704d2b590c317d84e1b16069aa6c8db1e2d941cb2c174ab7d90fb8e1d",
+      "source_pdf_sha256": "c67ab177a58ac096b7441b1e13fa1745414fd5565f0c47c9b9fecb0c7b879d16",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2013-9월-화학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cac8ceaaf57d53d164807ffeb5dff3c6c56e44e550f89dea40607b60b503cdd1",
+      "source_pdf_sha256": "c67ab177a58ac096b7441b1e13fa1745414fd5565f0c47c9b9fecb0c7b879d16",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2013-6월-화학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "026ec639334234da39e78b5a3dc5f9e493c38d6301cf31ef5dccb0b2e4c02bb1",
+      "source_pdf_sha256": "7aa8b40e0bf647df3f8c42d31577db1ab41e76724e9ce313eb7d4d617971a676",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2013-6월-화학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "107593ccabd4cbe5a24ceabc1cbf563c1248c914264296cea1615eba13c51ba4",
+      "source_pdf_sha256": "7aa8b40e0bf647df3f8c42d31577db1ab41e76724e9ce313eb7d4d617971a676",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-수능-화학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f3fb92b7462773821dd1901b25b81180a309832c1e2a517ac0fc24b4604ede3f",
+      "source_pdf_sha256": "def6d3d74e44cc9a6626df0c70cfc32b7fd23f031e6af11b0b05ac6ac3f6260e",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2012-수능-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e373fbcebd0bc068a1821ec3dac4acf7b15f369c99dd79e015dec6bfbb23255a",
+      "source_pdf_sha256": "def6d3d74e44cc9a6626df0c70cfc32b7fd23f031e6af11b0b05ac6ac3f6260e",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2012-수능-화학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "717995dcad33ad223d65e3979c9fd88cfd743844ee7f7cbf5a1172b5862efe80",
+      "source_pdf_sha256": "def6d3d74e44cc9a6626df0c70cfc32b7fd23f031e6af11b0b05ac6ac3f6260e",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-9월-화학Ⅰ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "da12028e9888fa844e23f435cbf1eb7531aba17bf7ae79ccaf5b4f11eaba0a3d",
+      "source_pdf_sha256": "8243243fd1be1cd56ee8498f5a5a38510c0984c8e3f21450c7400fbb654e366b",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2012-9월-화학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "038b07c962bc5550357fd93e74a77f4253e8f058f540e6e7425142a12ad024bf",
+      "source_pdf_sha256": "8243243fd1be1cd56ee8498f5a5a38510c0984c8e3f21450c7400fbb654e366b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2012-6월-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d827d53bac41b9a96e080a56dceb6a9907a9fe56a1bd38fbe7648432ec5572ed",
+      "source_pdf_sha256": "026de395d75798152c612676bee5d1f53c48f8192b0ea03f2737a4aaad03b340",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2012-6월-화학Ⅰ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a4d48b578e66ca5ceb1140601655c0e0c8e300a98286afa3425e70946037388e",
+      "source_pdf_sha256": "026de395d75798152c612676bee5d1f53c48f8192b0ea03f2737a4aaad03b340",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2012-6월-화학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "01d1a39a94650cffb56ac134f120d27be09f08faf29c54f5c4e537711bea3056",
+      "source_pdf_sha256": "026de395d75798152c612676bee5d1f53c48f8192b0ea03f2737a4aaad03b340",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-6월-화학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f66a2931f73a6be0f444d5c74593987e5cde03cdeb53bc448aa78fa79aeeeeb9",
+      "source_pdf_sha256": "026de395d75798152c612676bee5d1f53c48f8192b0ea03f2737a4aaad03b340",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-수능-화학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ff9e4ec9d32b62b570776f996055e890448947470b6a8de8d429f1963ea3b96b",
+      "source_pdf_sha256": "d36af2bf88d159a8fd86ed9aff6b5f78ddebdbd6a16ba6a613aa7887a1862021",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2011-수능-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "08634fab47a02411c420bc72b88c5e4e9e5cf2194c58d2e3c32ba49197713009",
+      "source_pdf_sha256": "d36af2bf88d159a8fd86ed9aff6b5f78ddebdbd6a16ba6a613aa7887a1862021",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-수능-화학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "39d55e25b6854979128ca70b343b5a91c727bff556737efb7ada8a2f188a7565",
+      "source_pdf_sha256": "d36af2bf88d159a8fd86ed9aff6b5f78ddebdbd6a16ba6a613aa7887a1862021",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2011-9월-화학Ⅰ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "da7e2a2d31478a517ec6377bbd00250f946259752bbd3b2138c006b36248cedd",
+      "source_pdf_sha256": "4edda9377290bf598e02bccba85f09e9f6c9ad3f34fa9fe61d3a5505171153bb",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2011-9월-화학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "daf789a9b95ba6edeaa1bde01f1f7c05cd1d4f0ce29540e8b29fdf49c6e0ed8f",
+      "source_pdf_sha256": "4edda9377290bf598e02bccba85f09e9f6c9ad3f34fa9fe61d3a5505171153bb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-9월-화학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ed7257515697d552b1aaa0c6f89406e4349f0807c4713654e3a7313f4a6f8be4",
+      "source_pdf_sha256": "4edda9377290bf598e02bccba85f09e9f6c9ad3f34fa9fe61d3a5505171153bb",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        },
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다. 반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2011-9월-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "17da1fce84ebcaded2275bb0a8def940b1d239c914158736b8270904212c4450",
+      "source_pdf_sha256": "4edda9377290bf598e02bccba85f09e9f6c9ad3f34fa9fe61d3a5505171153bb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-9월-화학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4237067fb31d1d14e02178b8680fe97e5b6a22734000484ce3b2dbe3cf9e3c38",
+      "source_pdf_sha256": "4edda9377290bf598e02bccba85f09e9f6c9ad3f34fa9fe61d3a5505171153bb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2011-6월-화학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4299ac31af8f2a8d063f502c580ac81b7a05c05a35ea1d3b5f2dc2c01d2648e8",
+      "source_pdf_sha256": "c50f631a4b9a2ee218e435c2491a539f40d795fdc60462d4d69c497d2a12881b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-6월-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ec73d8deccde0b99907de3e2bbbcd5b1e5d622ad12e5e9e31b4c65a36881685a",
+      "source_pdf_sha256": "c50f631a4b9a2ee218e435c2491a539f40d795fdc60462d4d69c497d2a12881b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2011-6월-화학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6ce7e0f81277be4f79d43c9a14d9a808da39f056d694d53292f971bed9fba928",
+      "source_pdf_sha256": "c50f631a4b9a2ee218e435c2491a539f40d795fdc60462d4d69c497d2a12881b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2010-수능-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f5b0fd861dca4b501bc09261636597ec5ec18916ff8b63a053d944266c2c7e77",
+      "source_pdf_sha256": "32ce4104ed7e1bf40d4cb1a3637d7bd2e64face3a3ce773c484e39e5de77211d",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2010-9월-화학Ⅰ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d039982c1921bfd85d636ba90c826a0a23f4fa1880e95e7218e743c12571b46d",
+      "source_pdf_sha256": "1fe73da942f7cab639791b849bd58e127e5adb8f8805b7421c5e23bdcd61fe88",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2010-9월-화학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "677902b07ea3fd8d3aba307fe570706f10d3502a8a79fbe88f3695bd8deee4c1",
+      "source_pdf_sha256": "1fe73da942f7cab639791b849bd58e127e5adb8f8805b7421c5e23bdcd61fe88",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2010-6월-화학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b652457e693183392b612c21b8b8fa82e260e7e72a124f1eadd3331268f70ca5",
+      "source_pdf_sha256": "bf98c5f7c77a18b52214c8dfc555c39085ae63538d8c31a0d75860ddffd39c43",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2010-6월-화학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ba309d8f67b63f58c05d4c7945ef2215a801bb5f00913fe3eec720e8e57126c7",
+      "source_pdf_sha256": "bf98c5f7c77a18b52214c8dfc555c39085ae63538d8c31a0d75860ddffd39c43",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2010-6월-화학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f2e364569ab1cf388eb4c9df5e7fedf639f6bd3f7786b1f1c70461ce00d11583",
+      "source_pdf_sha256": "bf98c5f7c77a18b52214c8dfc555c39085ae63538d8c31a0d75860ddffd39c43",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-수능-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9776a84e700e41b202870e1c8b43f924ea805832aa8323af649b06791a0b798f",
+      "source_pdf_sha256": "25107b90b387250fa8930f6ff0e0bcd396c208db6edc2a9ef4424f6e62c222d5",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2009-수능-화학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fca23edfff747970e1afda668f8aeffe8a758fa05e23b0c019fbb2c0917e818f",
+      "source_pdf_sha256": "25107b90b387250fa8930f6ff0e0bcd396c208db6edc2a9ef4424f6e62c222d5",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        },
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        },
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다. 반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2009-수능-화학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a6f30de1d7ff50f3c91b365de61b9b49da3d78b11631c3481d63a4db14332030",
+      "source_pdf_sha256": "25107b90b387250fa8930f6ff0e0bcd396c208db6edc2a9ef4424f6e62c222d5",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2009-수능-화학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1aed0ae4beeed496e1252268d42c7227c1ded3713dc5e687b5cf4c866a913eba",
+      "source_pdf_sha256": "25107b90b387250fa8930f6ff0e0bcd396c208db6edc2a9ef4424f6e62c222d5",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2009-9월-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7393c92f0764dc250f28a1c3c94b61302ed32f9e7963fdf7553b5860ed5db575",
+      "source_pdf_sha256": "3e7ca41290b5adea72f7c93eb5dafb2e2eb1c76a69ee4fd8c57bc48cc2bdd252",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2009-9월-화학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c1e4ca82bed9ac6ca1976deb728b77d11865299bc9c4c8c307f55b2e27ef4314",
+      "source_pdf_sha256": "3e7ca41290b5adea72f7c93eb5dafb2e2eb1c76a69ee4fd8c57bc48cc2bdd252",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2009-6월-화학Ⅰ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a41126d70c8cfb5f85b4d195e8309951feb5e6547ae62cacd9abbf78b57c1571",
+      "source_pdf_sha256": "765881929ed2c4cb1b0f6f694f4d71e141a4448ba1c491152d3f6722ef05f549",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2009-6월-화학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5c5be39648b8809e9a7a64d9550a7f12f8724c9b10d17dac2286547a39f9d99c",
+      "source_pdf_sha256": "765881929ed2c4cb1b0f6f694f4d71e141a4448ba1c491152d3f6722ef05f549",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-6월-화학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b5635d82eefa87d2f560f5446465c686638ac4f9bb55368eb23183861fcae207",
+      "source_pdf_sha256": "765881929ed2c4cb1b0f6f694f4d71e141a4448ba1c491152d3f6722ef05f549",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2008-수능-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "48c537dbfb9a12b1a1c1242672c9550d7ea3b51838a47966ff2f32c9a54eb4a9",
+      "source_pdf_sha256": "abd0e817c4be0659724d26744f6163f59fc39fbd8a596cdecaf10a2510b93aae",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2008-수능-화학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e7a80e1c9d6f7345f44ae83e6d63d3dba65e30ffa5ea0ec663b70cc9b3f6a2af",
+      "source_pdf_sha256": "abd0e817c4be0659724d26744f6163f59fc39fbd8a596cdecaf10a2510b93aae",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2008-9월-화학Ⅰ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "91732a94e1a73b903bb568555456881bac4b59b55114aa7538af3777c9078de5",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2008-9월-화학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "91732a94e1a73b903bb568555456881bac4b59b55114aa7538af3777c9078de5",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2008-9월-화학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "91732a94e1a73b903bb568555456881bac4b59b55114aa7538af3777c9078de5",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2008-6월-화학Ⅰ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "0b6c73787ca7508d78039cba0c0dc6d0eaa0320f598f4caf3067da39ae0ff6ce",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2008-6월-화학Ⅰ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "0b6c73787ca7508d78039cba0c0dc6d0eaa0320f598f4caf3067da39ae0ff6ce",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2008-6월-화학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "0b6c73787ca7508d78039cba0c0dc6d0eaa0320f598f4caf3067da39ae0ff6ce",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2027-수능-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "aa47037bfb25eb24612f2a6f87a3aec1d9028e14041a6a98fc0b2ea88d5afa2d",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2027-수능-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "223395ea92fb860035c67958ad45d0af2dede5b9742a868101c97cdca509604a",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        },
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다. 출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다."
+    },
+    "2027-수능-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "8352ca84ff2c8f6c29810477a7fd2abad56408dd02b6d5bdcae337bf9a20f6b0",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2027-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d48dc2e5c138e4e514c77b661f4c7ddb8d0069aa206de9260ea7926ce2a6e49f",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2027-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "12312a422323c95ec82cf434b285df7e555f3887af127b4177cfc5667b498f9a",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        },
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다. 기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2027-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "f4883dd577ff649bb685398d7c82969f528a623754d9d1c91c7e62094e0d686d",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2027-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2b0f1359ac1bfaddcd6177bf462e4e3d68e71e1d94918706630a4c7b5b450fae",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합 · 생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다. 반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2027-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "7410b2294d73a296b8a7f34820b2672a9e91a954305d35c63da28ba7827af80b",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기 · 기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다. 상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2027-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "cbb3bdbff1c0fd47b2fd1ab9dc956033cd4ed063c28838a57897e1a270d8cf90",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 변화와 반응 계수로 속도 계산"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "농도 변화량과 시간 간격, 반응 계수를 이용해 물질별 변화 속도를 비교한다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다."
+    },
+    "2027-수능-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "e06cd53c678eb7ae1b7fb38c0521f82a244853d9fe902b687fbae5cf9ae1db09",
+      "source_pdf_sha256": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+      "links": [
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        },
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 압력으로 반응 진행량과 속도 구하기"
+        }
+      ],
+      "note": "반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다. 기체 반응의 부분 압력이나 전체 압력 자료와 농도를 서로 환산하고, 반응 계수비를 적용해 진행량 또는 반응 속도를 구한다."
+    },
+    "2017-수능-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "15edfd541ae527f58fbfd886645830412545cde18be0f6170db099346b2db5c6",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2017-수능-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "6c69e8502563ffc47947e454c994d2bf9967191609d90643f9649beb2e62c163",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "고체의 구성 입자와 결합을 찾고 분류하거나 전기 전도성 등 관련 성질을 설명한다."
+    },
+    "2017-수능-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e101af8e0d530bb61276c558f390d318a747660f927c917b959a45fb2b51d8a9",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2017-수능-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a80cc577f974d3d4b5bf07c34ccdb12efdaa6f8cbcc2875837499181fd803da9",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2017-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1ca8b723eb75c4e64c4e1d22705359bd73624381cce8eb0e1ccc727031964fad",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2017-수능-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "393b158d73ed43d9fa98c2c9e14d7ad42d782b13cc54d1c8b12677d279221bae",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2017-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a32f1178dc64a995065b496c6647311df17b2d782b57c4cdac6d01b23c3b63a5",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2017-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0f488641b521f1533830d5381a9231fb824206176fa2fefff11fff130fb2764c",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2017-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e22fa9b3e97f04f9a6f90645493dc77c299fb68b33d6ddad6d77fc8e68aaf802",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2017-수능-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a34ac610d2c40c28494c02534e7058d3653120b70eb4d585abd61e650c8beede",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2017-수능-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3b3f2a143ba390b26a7c9fb431b953546d7bfa8b260afad9abaeb222140509f4",
+      "source_pdf_sha256": "2978c215eb15786db8273a623db4a59fa521501b23ce84b8c024b58024a5c77f",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2017-9월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2017-9월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2017-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다."
+    },
+    "2017-9월-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2017-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2017-9월-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2017-9월-화학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2017-9월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2017-9월-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 압력으로 반응 진행량과 속도 구하기"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "기체 반응의 부분 압력이나 전체 압력 자료와 농도를 서로 환산하고, 반응 계수비를 적용해 진행량 또는 반응 속도를 구한다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다."
+    },
+    "2017-9월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6f5d045d2a06fd6e231c189a836a63fe0f284fee0b53609ed2580c3920b28676",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2017-6월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a678c1aab9c65dd055ef397a3eaaeee8f2d71d06f4d8d717f5cdfee4551e4ac4",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2017-6월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "6f2c2600c23f47654327b86547cdc5a43b419c3efc03a5a50784eef10ec7c811",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "고체의 구성 입자와 결합을 찾고 분류하거나 전기 전도성 등 관련 성질을 설명한다."
+    },
+    "2017-6월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "565b603f7a532fe0764a5382eb1ba9371a4c176a2b07043ebdfc88738056c48f",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2017-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2d61c336604d88010b2d98e0774b37ee7d370749656768a50b2245f6fb1dadaf",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2017-6월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "17d32ba1f50500aa9349ef8fec62f68ccde835166d86cbc4210ec642669ef7ee",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2017-6월-화학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1765cdff247292258a53b30a5d3a6b6cc702a7420a7451992121a1a0addc380f",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 차로 삼투 방향과 크기 비교"
+        }
+      ],
+      "note": "반투막 양쪽의 용질 입자 농도에서 용매 이동 방향이나 삼투압을 비교한다."
+    },
+    "2017-6월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "717aa75cc42a78245c8a514502c1c00187d7e993c5c7c50f566885743064191d",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2017-6월-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3ca9ffbbf3f26a8abc06c5bffe9c121345b805b9108b98b74d82dc00641cea7c",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2017-6월-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2d047bcc6b99dd19706c863d93f9427180712058409a6e04487ac5472ef32fc7",
+      "source_pdf_sha256": "5e3a4716acf50ad6f475fe9829dc246fd425088e0965d23ae155ad270340621d",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2016-수능-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "68dd328b89e3ab8c20b999944ba0e684c6bda68eec87cb59036e88d2b1360a5d",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2016-수능-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "67397e2c1c5e0162be128d340f96401837234bd73fa3d1c2435223df1a196743",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다."
+    },
+    "2016-수능-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fc89b77029aaded23d3527d361e7d30c01239bad5eb44d387e7bad228db6ef46",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2016-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "36ef92c3a9659b2609d2cccdfda2fc8e07ec448c775f622256e749c3966f29b2",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2016-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bc1a64d94f54d9d95e9dd0761b2bb85b3c8b1f27e1a396613fe1e10f03a653b6",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2016-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2dc1121de45715a426ae7e2dde20318168daf3626391c8ea0c25d2f577c23393",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2016-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4c17193127f93053cf4d93813f62b7acd5b28f4ef2ac769f1020ff6d618f24ad",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2016-수능-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "22868c1d5db53057633dd694911f8a9dd0c7bb1a497215d417c5572f4e181ffb",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2016-수능-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "94f038346c3bac8150d18b4917bf6b7f0bce0e98054414999c84ba5f4fcd7476",
+      "source_pdf_sha256": "27fac5196f6ebbfa6e00e7f1dbcd44215973c3ceea28784609a5f792578e0b1f",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 압력으로 반응 진행량과 속도 구하기 · 농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "기체의 전체 압력과 A·B의 반응 계수로 반응 진행량을 되짚고, 1차 반응의 농도 감소를 비교한다."
+    },
+    "2016-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1745d1435f79dd872eb6c2448b3d40aeaa812c98f112188a91640d34eb47b64c",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2016-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "937041d4a924573a81d9b7e6dee31f407d63d1836d8cfacf7883aab21f67c0dc",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2016-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "38a1f8de1305bc0b65367ce08f9f73f177ecff51a8969713031c7f255275f9ae",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2016-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2fe9300b318a500e66302cd4f80843e1f11bfc3daf044bd346702729906e5c89",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2016-9월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5c4544264607f76c3e6d325b4cf71cd081c70f5617bea0d623da464447ee42eb",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2016-9월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e997bbaf9fe33e7e4c0a7689187e001f5f0df7b1c6268b6524f952fff9137afe",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2016-9월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5a6c69f76d621ebb7d3a96e47b4de0fb1c1be9b56a60fd0a566191c8e34591f8",
+      "source_pdf_sha256": "b560658cb466333353bc03f1f12b84b8ab26872c6ee70f5c5f5a403cb9d049a0",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 변화와 반응 계수로 속도 계산 · 기체 압력으로 반응 진행량과 속도 구하기"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "생성물 농도 그래프에서 반응 계수와 진행량을 찾고, 전체 기체의 양과 압력 변화·구간 평균 속도를 비교한다."
+    },
+    "2016-6월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "562e40932f43e09048760da04b5ad3229341547cc1284ab2abd5a0691e81a956",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2016-6월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ec129146453fa78d9ebbf2b3d3bcc52ff9ca2567dcc371d2273eddfbe8fba666",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2016-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5ddd070f48dc3a5c98776628b2c8f24472ff4e93de39d11b8f32459c1d6731fe",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2016-6월-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7ae63c57a9ea1298088d4a9e4ec27c8e0ee19bc5e30ec79190cf20409268abcc",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        },
+        {
+          "code": "[12물에02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 차로 삼투 방향과 크기 비교"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다. 반투막 양쪽의 용질 입자 농도에서 용매 이동 방향이나 삼투압을 비교한다."
+    },
+    "2016-6월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "975508c708bef9ea2036bf3ffe97dfccb8e77ddfb9c1a2bf9dfeabd3b58c0556",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2016-6월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cb96680d1118ee543ba4155ea2356536ee17668965a66d16068928800d328fc5",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2016-6월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a28362454239ec201d39dadf97e2f4007cade8652ae5141735529931f085d5f9",
+      "source_pdf_sha256": "f00b8de0aeb6cae0ef83687cd15f962deade7f9fb352ffbc95ef580ce7728bf3",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2015-수능-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "29be41dd9a83d609d6cbb6133b0d50d7c2b625a23681f0511f67b68be395b271",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2015-수능-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "25e47fdeb4c212e5367a594eb1131103791c113b01bf5635d7be0bb7180b58ac",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2015-수능-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "85e7b87756cb34b54aaf42487d2c392b02fa461f98f717945f5ffe76d5374adb",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2015-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "19518ffa5828625851143f3084953b50b37bacf228a4506c441b1a1733835652",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2015-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "58b08e787b263275518c953a7d11d65c4d5843e0d42febc25ccd6c0a1d4c4ed5",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2015-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cbf3d2af5278bc47f2a798fbf273dda6332b497ed2cfb65d8823d39877b14f55",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2015-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fead6450aebabc4350adb11f1005f26ee14c58339c7c07454a14a2ab6dddfdec",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2015-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "474d20ab5bd04ec06368b980899ada0c4f15bf482666052b05f499b7ba9f4fba",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2015-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4a9c0f88b1ae3e170a84d44f0936ca2e0e3695dfde736a86610f54fca693c6ad",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2015-수능-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a3493f21cf8cb70e21bb3fdb802137855c9e3a302ec47939008125743a78f06b",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2015-수능-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d3b747e2f8c36f763e573b82c7684259714b6a1ba1a3a2e6b9320e4fd2e00ec8",
+      "source_pdf_sha256": "6a3e18b5db592a535bd847281a2010b21c2ee484732cb9ca641a7fa5e436fd5c",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2015-9월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "af4c65f119237f8c50d2e2266cc8be31542546bbeae727c895563c0f6194cd5f",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2015-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "662425b5bd7a0f22e724ce791d110636527948214ca0a1f756f9e7f5ef83059f",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2015-9월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "211057068462c1035fcafe83f252c3aceabfc4dc92062bc16d7ee8b27b1234ba",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다."
+    },
+    "2015-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "477f94a2a66bce5ceb5acc21f3a1892d38894b62b927657f4ca8d3dfd6000957",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2015-9월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9cc11a1bdccb5c2f48948dd2c8e30222cc865c7095fda4ee943d8ba507263545",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2015-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4964c99799a38b3be3e865d24bc70a1b927b2436a2d3985d0a13e6e624ab7c7c",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2015-9월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3944bd0eb35d8370862b9f1efe27c5e75493470fa836aeefc3d39efd9d02d786",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2015-9월-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f923fe81b3396664f7503c270b8ffe4a752c27acece47af3893f127eeae275bd",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2015-9월-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5eac9b606f3edf10311787c7d5689783873d7fad430dd981e65aaff4757a18ce",
+      "source_pdf_sha256": "801d6d84d7f08be75383ebe1c32bdd7a89bff8741ee1e286081314df1f414f7f",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2015-6월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2015-6월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2015-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2015-6월-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2015-6월-화학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2015-6월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "cc402b85e962b1be482122470e31533cc8cdaccf609417388ce6963c66125485",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2014-수능-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "96b217f572b34df7ed98eaf91996bb7126b3760c72898f0db801064774b7584a",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열량계의 온도 변화로 반응열 판단"
+        }
+      ],
+      "note": "열량계의 온도 변화로 열의 흐름을 판단하고 수치 자료가 주어지면 반응열을 구한다."
+    },
+    "2014-수능-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "387357a57a16e8cfb3c0ad1c7a95729c8e966cdac72093f7ef38bea560462599",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2014-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "21688b3ee53f5872f6241c917a4fc1b33dc909e77c9706f154501616a38a05ee",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2014-수능-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a024072fed291259561cd2323c34f64b2f6817d167abe71c01dfa068c49efb9b",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합 · 생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다. 반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2014-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "37bf572826adcb247d7d0f1bdd9b7f138fad51b2d20bfe6f71bce6b44b21615c",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2014-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "680e3e27ca672a6b7c75aca70cbc11e044465b944cd42b5c51173be374f4c0a1",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2014-수능-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ff9c767782aea2da8df4f154abefa123116912d136c3be1859e3b45caf835cf6",
+      "source_pdf_sha256": "8a54619339472b1f6f8d5cb4de6de90c621a384946c38ee60e792976324ddc82",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 변화와 반응 계수로 속도 계산 · 기체 압력으로 반응 진행량과 속도 구하기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "용기를 가열한 뒤의 부분 압력에는 온도 변화도 반영된다. Pᵢ/(RT)로 온도 효과를 구분해 반응 속도를 판단한다."
+    },
+    "2014-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "70ebbcd98827e13bf22afb535d66b021b9cfe58dc01ce5eb501436be0478ee03",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2014-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "34891eac24c220b264d87bb8c706884f3f03ccdf8ca3907d2aa3c90bd0f87986",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2014-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f5f512ef03e0f758cdfc09f118209847e672dce00e093c512cd5863dd95ca900",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2014-9월-화학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d36640a0c8a7076cffe3ca28d004702ebcb225f2db73bf35a3960e87eeddbcd0",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2014-9월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "052d5ecb916b4604df29dbb38cb7343a88232fd75374a00cb2d49cb650b718f9",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 변화와 반응 계수로 속도 계산"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        },
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "농도 변화량과 시간 간격, 반응 계수를 이용해 물질별 변화 속도를 비교한다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다. 출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2014-9월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c9c664e03d808233c6c3a737f7a59f55c41f5f8411ec5364d62a8e610cf1bbbb",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다."
+    },
+    "2014-9월-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fc1bb5f20965df99d76689a3c85feb7af91cb720ec72f0ee0720d1766e1b2ac7",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2014-9월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ea5397b28a109af67f742ec332b8ea13ecc46e46e90876bebee2c53c09ef0401",
+      "source_pdf_sha256": "f28c862bd313d55c5762b9831e0a23e3832f3b1d01249fde77636b8517cf20d3",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2014-6월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0cf6576fb9f15a809d467ba55bc8371848c0ac88f77c2c36e73e633dccaf2bd2",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "수소 결합으로 물의 성질 설명"
+        }
+      ],
+      "note": "수소 결합을 이용해 물과 얼음의 부피·밀도나 물의 표면 장력을 설명한다."
+    },
+    "2014-6월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ed5a23b7825ad3ec37e7db98043bdb259ea41eec2fb8b77fb88ad4d33ab3c79a",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2014-6월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5213c0e44358072a2640f36e2c8a8661bdc0d0b0cfb7b333229e7ab4180daf3d",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2014-6월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1026b7cfea2516560544038b3105b208bcfe6b79623a3dbd0f2011058cb1549a",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다."
+    },
+    "2014-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "32a0684f9327d125094d9d0245c28cc5317bb512fa806be525d8ef5bebb8fc50",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2014-6월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "94f190caf66df6b64d8bbf361cb6c6945de4d6d3a2bc94ba8578b065a9287528",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2014-6월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4b33b99c3317717dca106e6d90d60927801d39119f78e22c8e351053c81be867",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2014-6월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c63068cb1a4c6ee7618c3d434b58bc52dba72b3796e1d9ae584e1fbf89762f62",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2014-6월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1e5c4daf719269f1aaadee8f9a3ff08cb9754119a9f2514f0626e2a8c4ce0c0f",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "입자 배열과 상태로 엔트로피 비교 · 열 출입과 엔트로피로 자발성 판단"
+        }
+      ],
+      "note": "입자가 분포할 수 있는 범위, 물질의 상태, 기체 입자 수로 엔트로피 변화의 방향을 판단한다. 엔탈피와 엔트로피 변화의 방향을 함께 보고 변화가 자발적으로 일어나는 까닭을 설명한다."
+    },
+    "2014-6월-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b7090b855d202ab0a9d534daad9480a277f106d1e01d07e39e2f932edb8ad033",
+      "source_pdf_sha256": "800adef2f7ec9903dac0498fbd29cbdac90737a4af4534c583cb3121ebb02ccb",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산 · 끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다. 반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2013-수능-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c3ab54e725aae770106fd37b94062408dc3a6ecaa4a7b29d5b753f8a7aa4a571",
+      "source_pdf_sha256": "6e67b52500fa2446db9b3632a7456b1c193da2cf8dd45b2482d1ee1fb652539d",
+      "links": [
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2013-수능-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7c8cf91e41dd5c9cb6b0268ef71e86ea9755577cba77f658c1a4a6354d0090a8",
+      "source_pdf_sha256": "6e67b52500fa2446db9b3632a7456b1c193da2cf8dd45b2482d1ee1fb652539d",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2013-수능-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "40fbdefa733fda7ec7ddbab3592cfbd99a388a60486f026c80775915e7469868",
+      "source_pdf_sha256": "6e67b52500fa2446db9b3632a7456b1c193da2cf8dd45b2482d1ee1fb652539d",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2013-수능-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "24555a07e81f92c6677780a66e8f96d71931a2e77ff272badbbf8a6bafb69d81",
+      "source_pdf_sha256": "6e67b52500fa2446db9b3632a7456b1c193da2cf8dd45b2482d1ee1fb652539d",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2013-9월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "933592a01aca890f681508080831b6763e3fadcc6e6fcab763a47b1a4b46d164",
+      "source_pdf_sha256": "a0eac897d17d0b2fdd04c2d7557484c9f20b4cabf94ff90b85da1b265d858cbd",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "고체의 구성 입자와 결합을 찾고 분류하거나 전기 전도성 등 관련 성질을 설명한다."
+    },
+    "2013-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cd6d6c15cb38809980bd02813b266005ccaea190cd61684c8565525a069dd6db",
+      "source_pdf_sha256": "a0eac897d17d0b2fdd04c2d7557484c9f20b4cabf94ff90b85da1b265d858cbd",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2013-9월-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4091476b6e7328beed1e12945a00f43ca54337c756679c1a33a38f901e75990a",
+      "source_pdf_sha256": "a0eac897d17d0b2fdd04c2d7557484c9f20b4cabf94ff90b85da1b265d858cbd",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2013-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c64041efe56842ae00e00de29e1a2135f9305cc9d6ca5d8d9a84dae8b2139054",
+      "source_pdf_sha256": "a0eac897d17d0b2fdd04c2d7557484c9f20b4cabf94ff90b85da1b265d858cbd",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2013-6월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "f0d480164ec9a816eaf5e3f0631865c8613a0bbc4f5a34f59b115aa62702b090",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "고체의 구성 입자와 결합을 찾고 분류하거나 전기 전도성 등 관련 성질을 설명한다."
+    },
+    "2013-6월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f7e6b481308aa7e8a7712354a882da306da4757a77762d3e3c48a41ad11c00e1",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2013-6월-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "004fb9d737eccd98d225d66307812dee5cdee5480388007f8af79253d506ec05",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2013-6월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9e989a1075996ee4e23c1c383e3db9ce7eafea12ec35c9640f8d03280cf60765",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2013-6월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6b96b03161099cce557d94fff5f9df202e5af22840c4088adec2e251ec249b62",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2013-6월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "242a85a9f3921c62cc00cbba2e7bf0aa3c867dcb22a15df2d972c42dac916701",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2013-6월-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "dc8d22b4a8e737a0a8981f4ea7ed6fe9fe88f5f6b62f30003e196c904ab576ee",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2013-6월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ee44f15acb3f19036b495d4af9d1112649b0a1a6bb79bfbc3f73ad2973fc8de8",
+      "source_pdf_sha256": "84cae425693672b9af788cda986b161867776c467e2a39300092ff6c471a8abb",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2012-수능-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5e8ac97cb2568c5061b07913e1c11a8bfbc48f406252c53de09f2c071d155355",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-수능-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6166f7005b135c4392c04dff7c6295e4e61d2dbad5369030b25f26479df1ca06",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "55b882222aa1fdc66c2f72e271503980a30c586b98e21ee35b4c885e9f91f3f0",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2012-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b475da66740d6a6ba5d0e3bbcaafafce66a9400be6015674d123dfbb76a596d0",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2012-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "749a51a2aeeccb3f645be57df4580af34dd9de259a351b822047e3fbe0fac97a",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2012-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "54c3c8001ae37b40e42fe68edffd0140714358c529ef95e8ea0f3522778e63a7",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2012-수능-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ead15d218a7e7182668af0e8c776a8d1d687bbf4fe495f824406134a57507abb",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2012-수능-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "125676b83fb22dd3708f22929b9f49f85549b0256ef7e6fc6b2accc20634e617",
+      "source_pdf_sha256": "fb4e6274877a571f8f6935781dcedc5123f8bc968df409f7416d1b609175bd7b",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다."
+    },
+    "2012-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "98ac117303af22fd5259fa1eee46c587326cc523e3a8c166be2edd4e224a00da",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2012-9월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c00e6cc616ddc06703b8863229fb7bec3e99c14ad6b8a8afa964294c32d7224f",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2012-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f8d6ccd114468cef0a67398d00cb84b799ad2b52e82004ed7942bfea540a172a",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2012-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "37130f125f60372d71b215163ad8264576062734a312aed92b7c341ee1be8ea4",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2012-9월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f90972b8704801d67bf2c9bd0885fc770a8ef3395532079a12a211c1591407a6",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2012-9월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0c2479850987df69c1302f6c3377e0cbb647973c6c4cf8e832c1a811030ab5d5",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열량계의 온도 변화로 반응열 판단"
+        },
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "열량계의 온도 변화로 열의 흐름을 판단하고 수치 자료가 주어지면 반응열을 구한다. 목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2012-9월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5061f7f710d4b959eaab9b4c35492c69f29dca79eb4ea523afcb0e5fcef89090",
+      "source_pdf_sha256": "92ba6a76889516263c88aeb8e9ef9293aa328b4acf2e7df70c6e18af8d53a5f6",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다."
+    },
+    "2012-6월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a37d080089d82944f81347e994ba3371f1a71f93768b962118ef95ba8b26dc87",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2012-6월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1bce92864abeece69f85d0f7099ab15f22ed247a50f9b24f811438f38d03399d",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2012-6월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5ea351c964ce76d66f6824cc5384976de8329f22b255cf864bad921c2bba3a2a",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2012-6월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "67995a2be853964661407ed2965b327a443c9468371b4318633bb505e92eede1",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2012-6월-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8f6708e39ea5ca17577689693eecb9b3fc153e4af8054ff5727043c18daac118",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2012-6월-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "99d1a4a781e82e4811f2dddf39fd7408e5abe9f874104515147574c64b45827c",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2012-6월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cca6fa837370e2177e606a04a0f6c674b43860c8f9828c3e95e2be6549648321",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2012-6월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a0fb52229c312cde8ffa77fc80b9218de452572e83cda16ffa50e072494d16b7",
+      "source_pdf_sha256": "91b9319a94fbe807835de93fe4733e63eb35b0cd9c4b51fc41f3ffffe13ded86",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 반응 전후의 몰수와 부분 압력 연결"
+        }
+      ],
+      "note": "반응 후 남은 기체와 새로 생긴 기체의 몰수를 재구성해 부분 압력·몰 분율을 계산한다."
+    },
+    "2011-수능-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3609ec86808bd1c6e67ce194e04081c6e3b98aa644497a36a279f09489313b5d",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다."
+    },
+    "2011-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5e3bc55f900f922f9d08dded35572f01fe8b48080f462fa1129a092654b6e8f0",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2011-수능-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "388245331344039983eb92085a93c55b877afe2197795ce85c1556787061f8d9",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2011-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9749d13a5799c82c57f53e7f3221b5c7e86d8ce29868e5c7d288698243ff16ac",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2011-수능-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4778dd5dba75294250a6780066efd4e948195b956d6a88891b23f8c546ea6c46",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2011-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "50309adc6ffe73129be062811411123d75be521fe55ec19adaa8255c9c7d091b",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        },
+        {
+          "code": "[12물에04-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반감기로 농도와 시간 구하기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다. 반응물이 일정 시간마다 반으로 줄어드는 관계를 이용해 농도·시간·생성량을 구한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2011-수능-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "a98d57eed830ca9b8b5d5ab42e8968d16b8248c80e488b4bf353f9bbf05e2d4b",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "증기압 차이로 두 용액 사이의 용매 이동 판단"
+        }
+      ],
+      "note": "공기를 공유하는 용액의 증기압 차이에서 용매의 순이동 방향을 찾고 증기압이 같아진 뒤의 농도를 비교한다."
+    },
+    "2011-수능-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "178bad921cfba6ff8be7907bd257cf4e8385bdc2a93ea0002e2c73ddafd49549",
+      "source_pdf_sha256": "849951cc9f0bbc68fd5d136c14e865de5c1e3cb3efae6497ed19242fb0ee609b",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 반응 전후의 몰수와 부분 압력 연결"
+        }
+      ],
+      "note": "반응 후 남은 기체와 새로 생긴 기체의 몰수를 재구성해 부분 압력·몰 분율을 계산한다."
+    },
+    "2011-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6b32c3ddbe3104b098578bc1bffbca4cec29099dbc5b1b627adaa188a3a01967",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열량계의 온도 변화로 반응열 판단"
+        }
+      ],
+      "note": "열량계의 온도 변화로 열의 흐름을 판단하고 수치 자료가 주어지면 반응열을 구한다."
+    },
+    "2011-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6b32c3ddbe3104b098578bc1bffbca4cec29099dbc5b1b627adaa188a3a01967",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2011-9월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6b32c3ddbe3104b098578bc1bffbca4cec29099dbc5b1b627adaa188a3a01967",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2011-9월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6b32c3ddbe3104b098578bc1bffbca4cec29099dbc5b1b627adaa188a3a01967",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "증기압 차이로 두 용액 사이의 용매 이동 판단 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "끓는점 오름 그래프의 기울기로 두 용질의 몰질량을 비교하고, 그 결과를 증기압 차이와 평형 뒤 질량 백분율에 적용한다."
+    },
+    "2011-9월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "6b32c3ddbe3104b098578bc1bffbca4cec29099dbc5b1b627adaa188a3a01967",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-6월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8ecf53ff3be34eba7138292c4d8099d6c6d2567f9d8ddd290c215cfd90556706",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2011-6월-화학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b6d533055a62ae197231eab4a9cf7676c6781aafb5cdfa5c78339c74a6549341",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2011-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "74955c94cf3c4a9772352e87af2e8a80e95590fdc1a9aa64567b99865893d4a4",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2011-6월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "88f1d958ac0585478f59860215aa3a521f64baf9bf884ddb92085526ac1b75b2",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2011-6월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7274c1f2539b435798f05ff5e97b2c9c87ec6f27298dffaa734e008c269a91a0",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2011-6월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fcd94a4ef54ca88225ef4f737e643b7c4bf8ab6415dc4374e3832f922704accb",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2011-6월-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b27b0945fc184a8a59af03fbd8603492a8a8262e3d86c0c12a2c8d2230bfff75",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2011-6월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e81c00601d4385400981008c7a7d4eb1d587bf803752fb72445f276fb425d51d",
+      "source_pdf_sha256": "2b70901c0acfe9ef461feda4c82c511f58000e8d90ee42ae29d53df990364ed2",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2010-수능-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c1a72cb33c86b9fe7881bf5d297ee74d8e357866417b7ffb5eb278380c42968d",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2010-수능-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c98f7e5d55b78ffc8724bd9e43aface7896e87e22ccda3e6903c9fe37cf9710b",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2010-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "efe1952f648bc3a63ad0aa58d632f8d6e7abd581bd95839ddb2d667cc0cba89e",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2010-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d956aaa4bcb7507fe8b678bfea3c90e60ed7c696d5aa798cc9076e4c556d92d7",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2010-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "300ab30de829604011af497f5d886eeba2da83d23c18a80e4632ab917d66663b",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2010-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "baf0532ab8830253bf1348fad185494b1569c9e5a3cde7b31c2e7004fb0c08ac",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식과 반응열 해석"
+        }
+      ],
+      "note": "반응의 방향·반응 계수·물질량과 출입하는 열의 부호 및 크기를 연결한다."
+    },
+    "2010-수능-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a1de2da82e00aa59518663dc627b608ab7221b56f61605b995b2dfd601b01b0f",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2010-수능-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "295e9dda4c3efb87e7482ea0b75ea9cf050ba5ecddfefdae7d6ed277af6e9a30",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2010-수능-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c5fa5a02adafb5d971e93cf36eebf2517290cda1731f1a7c968b4d7d76ad86fd",
+      "source_pdf_sha256": "44baf37215718b4fb3c6941053f2cb9d2641db1702de6faea4319badfba12e48",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2010-9월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b97bc9315a19c3fa58d358d67de7a0f5e1f946de9609bba870a51a1e54ef51f3",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다."
+    },
+    "2010-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bef006374ec0ee15a859ce9a5c975db8b3940a1a8c03aa016db5740359a1fd32",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2010-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "19f4b7a22d33367dd5c8bd7408634fdb07e9d172777559cd3947dc6ea54a6960",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2010-9월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f79459a9cb03ea91546588e0865c1fa3e4255db86fd66075520c9c800a2b2716",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2010-9월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "be9d85f7b0aae7478a860c50fc34d5b10d816940ed7b0a8d5f85e926cba74a61",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "증기압 차이로 두 용액 사이의 용매 이동 판단"
+        }
+      ],
+      "note": "같은 용액 질량에서 20%를 몰랄 농도로 바꾸어 두 용액의 출발 농도를 비교한다. 용기 안 순수한 물에서 증발한 용매가 공급되는 조건을 고려한다."
+    },
+    "2010-9월-화학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d5340c2231ee468737d0cf458e547649444b5449d6d60d79a4bbeb251458e8c2",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2010-9월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a8b42f688b17f457ee4ff65a962ed78f21e07cc6bf9ffafeae06cf6f3ae2db7b",
+      "source_pdf_sha256": "f2deefa94bfcbed1de48ade2357fd9e00490f62b5f4d85f7602f1eaa4095fee7",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2010-6월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "079098233c75030de0ad8d349754989ed127f357dc7ebe7d4278fff84cde0716",
+      "source_pdf_sha256": "50c065d467f409b88bb2c841cab3654938e25508f30dbf560889418ed1f5b776",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체의 밀도와 몰질량 연결"
+        }
+      ],
+      "note": "상태량에서 얻은 몰수와 질량 또는 밀도를 연결해 기체를 비교하거나 식별한다."
+    },
+    "2010-6월-화학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1a5b8ea4bb92ca13b9d4a27d117b7010489c59a6a904ced60990ee08147ba533",
+      "source_pdf_sha256": "50c065d467f409b88bb2c841cab3654938e25508f30dbf560889418ed1f5b776",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2010-6월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7bcb8e73de959a18c0d4d31bc79b90b0960db1c32e00b00745f427acf213a6b8",
+      "source_pdf_sha256": "50c065d467f409b88bb2c841cab3654938e25508f30dbf560889418ed1f5b776",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2010-6월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f04785f724e6b7e4867bb9bfaca57ba70023b1221372beca5a64083c6fe3ecb4",
+      "source_pdf_sha256": "50c065d467f409b88bb2c841cab3654938e25508f30dbf560889418ed1f5b776",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다."
+    },
+    "2009-수능-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "767c11153a73ae73152659b454eec2f05d8d554c734aad029d208f2ae44109af",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        },
+        {
+          "code": "[12물에04-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도·온도·촉매에 따른 속도 비교"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다. 실험에서 바꾼 조건을 확인하고 반응 속도나 반응 경로의 차이를 설명한다."
+    },
+    "2009-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d5a82b76977764747db75d76dbe94bb3284c218ab1d3ee63ae49b7c5913eef09",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2009-수능-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c2f649b79f29733769fd3bd6c15144f4ea339c305e9504306ccb29c605387119",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2009-수능-화학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e9727db6de39b62d79f4bce562726a3e317f007846383ebd12f09a9beeaec058",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2009-수능-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "dec66b629027d4453c08a9d943358051cd490537cb60cf395d4f1d1e7ea55b36",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-수능-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9c9c257d58cc9fcc1165da22e653a4992e9b38541f96a7c5add20e72b87a251e",
+      "source_pdf_sha256": "6839312e68db7483b2b1beaea319a30f386db9cb22113e1a9526ead2b91276f1",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-9월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d524aa947c924490ceb67c1046b44c224d44cf3003be6717447e872c6b15991f",
+      "source_pdf_sha256": "d0a158c3ceae7c096cc3db6d951cbe957688cbc5deacf9c6ffd7f4ae960fbe98",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구조에서 분자 사이 힘 판별 · 분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "분자의 극성과 결합 구조에서 분산력·쌍극자 사이 힘·수소 결합의 유무를 판단한다. 끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2009-9월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0b5af306cf158eb86e342e3d58be3fc70d75dd5d2867fcdf5b3f177ae71076b9",
+      "source_pdf_sha256": "d0a158c3ceae7c096cc3db6d951cbe957688cbc5deacf9c6ffd7f4ae960fbe98",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2009-9월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "7e7a4a75e008375d98b57926849b90b756a108e9860d87f4dff127b2154d5776",
+      "source_pdf_sha256": "d0a158c3ceae7c096cc3db6d951cbe957688cbc5deacf9c6ffd7f4ae960fbe98",
+      "links": [
+        {
+          "code": "[12물에01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "구성 입자와 결합으로 고체 분류"
+        }
+      ],
+      "note": "고체의 구성 입자와 결합을 찾고 분류하거나 전기 전도성 등 관련 성질을 설명한다."
+    },
+    "2009-9월-화학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8c25fc024b3b5497f7605c13828e6d518ff4e7b32da0600d3b685cfe50728c80",
+      "source_pdf_sha256": "d0a158c3ceae7c096cc3db6d951cbe957688cbc5deacf9c6ffd7f4ae960fbe98",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-9월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "85c1af8d2d3c87b516d54feb817ca98d8be04fd82807a39e9e348cbf7209ae67",
+      "source_pdf_sha256": "d0a158c3ceae7c096cc3db6d951cbe957688cbc5deacf9c6ffd7f4ae960fbe98",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "증기압 차이로 두 용액 사이의 용매 이동 판단"
+        }
+      ],
+      "note": "공기를 공유하는 용액의 증기압 차이에서 용매의 순이동 방향을 찾고 증기압이 같아진 뒤의 농도를 비교한다."
+    },
+    "2009-6월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e3470f1e1539487d191a13e194ca66f2271fe8ac66258d67304703fef8161006",
+      "source_pdf_sha256": "dbf89ea1d9b573dbee1e8a794a25eda1d7fee3edbb01eb434d0f72b77cb1b079",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "용매의 몰 분율과 용액의 증기압 · 몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용액의 증기압을 비교하거나 증기압 자료에서 용질과 용매의 양을 역으로 구한다. 용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2009-6월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ea8e36b9d2fc155bb1435024149f8d63f12fe79cd8365b5ccfc87706d7ce648b",
+      "source_pdf_sha256": "dbf89ea1d9b573dbee1e8a794a25eda1d7fee3edbb01eb434d0f72b77cb1b079",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2009-6월-화학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b8c5634b47e76286b396f1663cf3afd858ccf77098609a15cf09f8f3ecae4fae",
+      "source_pdf_sha256": "dbf89ea1d9b573dbee1e8a794a25eda1d7fee3edbb01eb434d0f72b77cb1b079",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2009-6월-화학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "58d4775e8493432db37dbc6fccfa9fb2444c55e787e404477f06c3a1b834ef48",
+      "source_pdf_sha256": "dbf89ea1d9b573dbee1e8a794a25eda1d7fee3edbb01eb434d0f72b77cb1b079",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2008-수능-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1ac5e54f1ba0c16bee92ed5da989786a9405d03829db39dccd88c8a9d70230be",
+      "source_pdf_sha256": "f056116c0b8b6955cbaedc97471caace9665b0a9b13f86c609e50b54d56c98ed",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2008-수능-화학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cc64f45ebcee4593a6f5be46b6040480f8cc6f7ae38bad74db071fc89cab2a6b",
+      "source_pdf_sha256": "f056116c0b8b6955cbaedc97471caace9665b0a9b13f86c609e50b54d56c98ed",
+      "links": [
+        {
+          "code": "[12물에04-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "에너지 그림에서 활성화 에너지 읽기"
+        }
+      ],
+      "note": "출발물과 에너지 장벽을 비교하여 활성화 에너지 또는 유효 충돌 조건을 판단한다."
+    },
+    "2008-수능-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7bcb35ff8a7f49b3d1b979fcdeae348af96036a8ad4ee0426a722b12e4139b45",
+      "source_pdf_sha256": "f056116c0b8b6955cbaedc97471caace9665b0a9b13f86c609e50b54d56c98ed",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2008-9월-화학Ⅱ-01": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2008-9월-화학Ⅱ-02": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    },
+    "2008-9월-화학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2008-9월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "기체 상태량의 비 구하기"
+        }
+      ],
+      "note": "기체의 압력·부피·절대 온도·몰수 중 일정한 양을 찾고 바뀐 상태량을 비교한다."
+    },
+    "2008-9월-화학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2008-9월-화학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "끊고 만드는 결합의 에너지 비교"
+        }
+      ],
+      "note": "반응 전후 결합의 종류와 수를 세어 반응 엔탈피나 결합 에너지를 역산한다."
+    },
+    "2008-9월-화학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "열화학 반응식 조합"
+        }
+      ],
+      "note": "목표 반응식에 맞춰 주어진 반응식의 방향과 계수를 바꾸고 엔탈피 변화를 합한다."
+    },
+    "2008-9월-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에04-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도와 속도 자료로 속도식 적용"
+        }
+      ],
+      "note": "농도 변화에 따른 속도비로 반응 차수와 속도 상수를 구하거나 자료의 빈칸을 찾는다."
+    },
+    "2008-9월-화학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "eb05594d3b7acbb9db2180992ff9afc7ed7fba4316c7e4bf4b64e4346a2c17fc",
+      "links": [
+        {
+          "code": "[12물에03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생성 엔탈피로 반응열 계산"
+        }
+      ],
+      "note": "반응물과 생성물의 생성 엔탈피를 반응 계수만큼 환산해 반응 엔탈피를 구한다."
+    },
+    "2008-6월-화학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a80b0300fb86de278232ff4c56e66a612915b42b0c1b2e24475deeb501c35055",
+      "links": [
+        {
+          "code": "[12물에01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰 분율과 부분 압력 구하기"
+        }
+      ],
+      "note": "혼합 기체에서 성분별 몰수와 전체 몰수의 비를 구하고 부분 압력을 연결한다."
+    },
+    "2008-6월-화학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a80b0300fb86de278232ff4c56e66a612915b42b0c1b2e24475deeb501c35055",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "몰랄 농도와 끓는점·어는점 변화"
+        }
+      ],
+      "note": "용매 질량당 용질 입자의 양을 이용해 끓는점이나 어는점의 변화량을 구하거나 비교한다."
+    },
+    "2008-6월-화학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a80b0300fb86de278232ff4c56e66a612915b42b0c1b2e24475deeb501c35055",
+      "links": [
+        {
+          "code": "[12물에02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "농도 차로 삼투 방향과 크기 비교"
+        }
+      ],
+      "note": "반투막 양쪽의 용질 입자 농도에서 용매 이동 방향이나 삼투압을 비교한다."
+    },
+    "2008-6월-화학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a80b0300fb86de278232ff4c56e66a612915b42b0c1b2e24475deeb501c35055",
+      "links": [
+        {
+          "code": "[12물에02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "증기압 차이로 두 용액 사이의 용매 이동 판단"
+        }
+      ],
+      "note": "공통 공간을 통한 순증발은 묽은 A에서, 순응축은 진한 B에서 일어나며 농도 차가 없어지면 양쪽 순증발량은 0에 가까워진다."
+    },
+    "2008-6월-화학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-27",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a80b0300fb86de278232ff4c56e66a612915b42b0c1b2e24475deeb501c35055",
+      "links": [
+        {
+          "code": "[12물에01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "분자 사이 인력과 끓는점 비교"
+        }
+      ],
+      "note": "끓는점·표면 장력 자료에서 분자 사이 인력을 비교하거나 그 차이를 설명한다."
+    }
+  }
+}

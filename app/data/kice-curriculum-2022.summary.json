@@ -1,0 +1,71 @@
+{
+  "questions": 4640,
+  "standards": 225,
+  "included": 3469,
+  "excluded": 1171,
+  "ai_included": 3469,
+  "ai_excluded": 843,
+  "teacher_done": 328,
+  "teacher_pending": 0,
+  "agent_pending": 0,
+  "additional_visual_reviews": 16,
+  "groups": {},
+  "courses": {
+    "통합과학1": {
+      "included": 87,
+      "pending": 0
+    },
+    "통합과학2": {
+      "included": 80,
+      "pending": 0
+    },
+    "물리학": {
+      "included": 425,
+      "pending": 0
+    },
+    "역학과 에너지": {
+      "included": 282,
+      "pending": 0
+    },
+    "전자기와 양자": {
+      "included": 199,
+      "pending": 0
+    },
+    "화학": {
+      "included": 372,
+      "pending": 0
+    },
+    "물질과 에너지": {
+      "included": 278,
+      "pending": 0
+    },
+    "화학 반응의 세계": {
+      "included": 114,
+      "pending": 0
+    },
+    "생명과학": {
+      "included": 436,
+      "pending": 0
+    },
+    "세포와 물질대사": {
+      "included": 265,
+      "pending": 0
+    },
+    "생물의 유전": {
+      "included": 211,
+      "pending": 0
+    },
+    "지구과학": {
+      "included": 366,
+      "pending": 0
+    },
+    "지구시스템과학": {
+      "included": 300,
+      "pending": 0
+    },
+    "행성우주과학": {
+      "included": 134,
+      "pending": 0
+    }
+  }
+}

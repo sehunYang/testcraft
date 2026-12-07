@@ -1,0 +1,4401 @@
+{
+  "schema_version": 1,
+  "curriculum": "2022",
+  "courses": [
+    "12유전"
+  ],
+  "questions": {
+    "2027-수능-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6d49654494a5518fab997e30f1cb82e23fa4c14e1fc5d7f2a98642b3a2b6a0f4",
+      "source_pdf_sha256": "f57fe7a67564af11898d1989c4aae5fc7cda408c3f4f4980dbcf1f27bc4d51b6",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2027-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "51bc23392e39d038935e70ccb17b1c14bb2643ff8d33de919fd7cb8a142fd58b",
+      "source_pdf_sha256": "f57fe7a67564af11898d1989c4aae5fc7cda408c3f4f4980dbcf1f27bc4d51b6",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2027-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c78d3c8c849413aa140ab96fceab1e253e525719756643332053e22e3ede19f5",
+      "source_pdf_sha256": "f57fe7a67564af11898d1989c4aae5fc7cda408c3f4f4980dbcf1f27bc4d51b6",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2027-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c51a12050ecdcdff2d9961fd8231efc40171b07e31f6b33c973e2514dfcdb1ba",
+      "source_pdf_sha256": "f57fe7a67564af11898d1989c4aae5fc7cda408c3f4f4980dbcf1f27bc4d51b6",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적 · 부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2017-수능-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e7e133e1f03f5d9981b848122d82ced0e55a744d8347a036aa5ad9b023a04fa8",
+      "source_pdf_sha256": "91732a1e3d6d7d605fa99cee8ad7f1205506fff9a9030b991236079e95e92117",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2017-수능-생명과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "61f3be21a14ccee23d2b363107ae4d2045d746764cbc79023775e9f09fc37441",
+      "source_pdf_sha256": "91732a1e3d6d7d605fa99cee8ad7f1205506fff9a9030b991236079e95e92117",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2017-수능-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c8dc067e8355860072613d3cde03c6d7b6ebc5dbdf0d9e3c28fa99a83c527c8a",
+      "source_pdf_sha256": "91732a1e3d6d7d605fa99cee8ad7f1205506fff9a9030b991236079e95e92117",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2017-수능-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "526deeab8653f370ae99265e74472cfc47046a268f99db688191a7359c4f95a0",
+      "source_pdf_sha256": "91732a1e3d6d7d605fa99cee8ad7f1205506fff9a9030b991236079e95e92117",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2017-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1263d5bde8fa31d7b7f9b7e6c318ae1bcd4fe33edc4662c5127d2ba08dd2a0e8",
+      "source_pdf_sha256": "91732a1e3d6d7d605fa99cee8ad7f1205506fff9a9030b991236079e95e92117",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2017-9월-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "864445d876acb08882405d3f39fb4ef5cbf4d3860926280e81808aaafa7d030b",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2017-9월-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "864445d876acb08882405d3f39fb4ef5cbf4d3860926280e81808aaafa7d030b",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2017-9월-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "864445d876acb08882405d3f39fb4ef5cbf4d3860926280e81808aaafa7d030b",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2017-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "864445d876acb08882405d3f39fb4ef5cbf4d3860926280e81808aaafa7d030b",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2017-9월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "864445d876acb08882405d3f39fb4ef5cbf4d3860926280e81808aaafa7d030b",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2017-6월-생명과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7b8ad1f1f858816d8489aa15c8d4f0c2c8cf96608593e22181650f87dc91c597",
+      "source_pdf_sha256": "680c4279791ad0f1b193d2abab206cff0134c8edd8845da086b17bddc0da2f9f",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2017-6월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "91055cf204722670ba60c7f75103c2ce47525173a4553d86bd5ed5e23269eb7f",
+      "source_pdf_sha256": "680c4279791ad0f1b193d2abab206cff0134c8edd8845da086b17bddc0da2f9f",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2017-6월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3b0de224ca6ebd443431d5d8c6588c298d1f1a8c8b5c2addffe041c1fa5a533e",
+      "source_pdf_sha256": "680c4279791ad0f1b193d2abab206cff0134c8edd8845da086b17bddc0da2f9f",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2017-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "95b6bc712f0138fdd7b71af652fbb914732dc558f8cdd0d48a5b366c5f6885a9",
+      "source_pdf_sha256": "680c4279791ad0f1b193d2abab206cff0134c8edd8845da086b17bddc0da2f9f",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-수능-생명과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "86365475efe392f74a8e26f5e7150abc6dd750028ed1214577fec5f4aff4a4a4",
+      "source_pdf_sha256": "21f115d370a491f21b42856007117935b53c899e2ecf773039438be82a790e45",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2016-수능-생명과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f7353ce1fac608be28a7c2a0727020e77c6d86a01e2f428e848ab6f252dda0c6",
+      "source_pdf_sha256": "21f115d370a491f21b42856007117935b53c899e2ecf773039438be82a790e45",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "비분리 단계에서 생식세포와 자손의 핵형 예측"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "비분리가 일어난 단계 또는 분열 그림을 보고 만들어지는 생식세포와 자손의 핵형을 구한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2016-수능-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "879d69bc94d98e4b2991d59e42605a9f27f6979a6d173663f62c409721d82df6",
+      "source_pdf_sha256": "21f115d370a491f21b42856007117935b53c899e2ecf773039438be82a790e45",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 색소 합성 경로로 유전자형과 표현형 연결"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 유전자형에 따라 어떤 색소가 만들어지거나 발현되는지 반응 순서와 비교해 표현형을 판단한다."
+    },
+    "2016-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4cf8d75e6d69cba9d1f244022d4f159c8269eabfee01756e113b52d55bffc581",
+      "source_pdf_sha256": "21f115d370a491f21b42856007117935b53c899e2ecf773039438be82a790e45",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2016-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "67a834c32aa1ec6b4358ff1d328efbe22071f63263d920bc65ea18b04c1f66a9",
+      "source_pdf_sha256": "21f115d370a491f21b42856007117935b53c899e2ecf773039438be82a790e45",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2016-9월-생명과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e02533afbf7f9dea22c8dbbc74c33b1775456c004633c5b2bb8108915ed732d8",
+      "source_pdf_sha256": "4e6db49de4c04332ccbd5a52c5b1144a67c3a1fba41afba6d9397bbeb51cc250",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-9월-생명과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "12ab2a8c1c85bc8a3d6c17af86e3d7b8be780f9ee8f6e2ce62899ef1f59b8cd0",
+      "source_pdf_sha256": "4e6db49de4c04332ccbd5a52c5b1144a67c3a1fba41afba6d9397bbeb51cc250",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c06ea423688d6b7da5c3f8d1c4c054e7010a0ca8daacae91d2f7ae7fc13795d6",
+      "source_pdf_sha256": "4e6db49de4c04332ccbd5a52c5b1144a67c3a1fba41afba6d9397bbeb51cc250",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2016-9월-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a8f4aa6731b39cbd1a100b4c0d90c2f55b0eca0836af700907e6bc5133618c14",
+      "source_pdf_sha256": "4e6db49de4c04332ccbd5a52c5b1144a67c3a1fba41afba6d9397bbeb51cc250",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-6월-생명과학Ⅰ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "42b50190c1db5edac7d1e5e7b1e33da600ed2f5314dd9e751470af133c9e8dd2",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2016-6월-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5f427b96fcd8069d078674d15312ce9a703b4ae532a97445481c0519f7896ae7",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2016-6월-생명과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "31670797e76a380edb540128855f098442817738ff02ff97f02d51ece512bf11",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-6월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f690cf4e78c753312a6e07a3345d890fe52894fe763f8aed7e952bdf042f02f9",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2016-6월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e190a058e062ff018969ab78721f622975c25f179d8e93c29941eedae731006d",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2016-6월-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "8ae0c7a3c834d54f0d7667be6dcf4b80ead40f45a3d989205bf41f9da848e350",
+      "source_pdf_sha256": "fc947ba4c2b9934a5c2f6576125ee8c098faa755f797b92542d5ce741f80a2c8",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2015-수능-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "141ef4a1eb55eb30ab800fa139b900bc260c51e84749a686508f44f5b8aa34a0",
+      "source_pdf_sha256": "cc34a82e9d2f05c5f2f56ae3afb188dc84ef503bbf8c164a584eae194ba192d9",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2015-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "92744de2adce44cda0793c74202992df5ff394211c38e40ccfc97aa29edb2c01",
+      "source_pdf_sha256": "cc34a82e9d2f05c5f2f56ae3afb188dc84ef503bbf8c164a584eae194ba192d9",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2015-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "99003369a020712fff51fb7374c8ade35e4812439649cd211c32d58964bdd17a",
+      "source_pdf_sha256": "cc34a82e9d2f05c5f2f56ae3afb188dc84ef503bbf8c164a584eae194ba192d9",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2015-수능-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0af01cb8a9fbb3a6524e80d639a35a379d7403532f41a127f7434062e9015efa",
+      "source_pdf_sha256": "cc34a82e9d2f05c5f2f56ae3afb188dc84ef503bbf8c164a584eae194ba192d9",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2015-9월-생명과학Ⅰ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "23746228a2880b0fc4e9134e69f0f50949bbd11b3641e66cf9f6ce1d3ea18c9d",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2015-9월-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "bcd7c0035d6d761b2c55ed5bd700bf4a960390d75b0858dff2adb510599f19fc",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2015-9월-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7682dc67a422482e708bd779e464e1aa759e9fd6af86babcb93c91f18eb83d0f",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2015-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e3d8de5a632764f4f4bd163aaade7764b43cd79d34870986ba9d20b297d1ded6",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2015-9월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "aec44c02161173e0422a882e79f36b6f218d15564f1d64e58ea451767718a283",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2015-9월-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5b36b345a38665d22cf75e8e2c571d76af4532a13919a47163cf0641dad164f2",
+      "source_pdf_sha256": "739ab18b2e51e39dfcfdfebffe4129879ab1fc6519d1f5d160aae26fa708bdad",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2015-6월-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "e10d0071e3e58dc3d52b7b727303b330e1dccfb52afa526d4d0451b3c5c49c4f",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2015-6월-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "e10d0071e3e58dc3d52b7b727303b330e1dccfb52afa526d4d0451b3c5c49c4f",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2015-6월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "e10d0071e3e58dc3d52b7b727303b330e1dccfb52afa526d4d0451b3c5c49c4f",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2015-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "e10d0071e3e58dc3d52b7b727303b330e1dccfb52afa526d4d0451b3c5c49c4f",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2014-수능-생명과학Ⅰ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4cbeb39fb9f9f79b8b6607cdd57f9eb68697450397578f86a8b06f90897d9d43",
+      "source_pdf_sha256": "ad251ca89d17e3c140e61456c70f1aaf740063401a41e00ab31cb145be3f5485",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2014-수능-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "e93ddf8cdef33b5dc0b2e6abf036e03f66ee86a9bf959c31201b6fe1f637d657",
+      "source_pdf_sha256": "ad251ca89d17e3c140e61456c70f1aaf740063401a41e00ab31cb145be3f5485",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2014-수능-생명과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fcfe7c1922f10a55e3d802bba0b369aa5ccfc89ebb28b9195e5eecd83afb2ba0",
+      "source_pdf_sha256": "ad251ca89d17e3c140e61456c70f1aaf740063401a41e00ab31cb145be3f5485",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2014-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d8c6b6dd902975d9e053bea9edfae359c39de4ee866d80d3feaf4759dd4e2b3d",
+      "source_pdf_sha256": "ad251ca89d17e3c140e61456c70f1aaf740063401a41e00ab31cb145be3f5485",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2014-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d67977b90f04637e3f17d777b578b3cc55d0da682f029ea105c3bd4c7c31ea7f",
+      "source_pdf_sha256": "ad251ca89d17e3c140e61456c70f1aaf740063401a41e00ab31cb145be3f5485",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2014-9월-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8f22ed346168a87d609ecf1a3af244ec5c68cc5bfbda710879b027ab5587cb09",
+      "source_pdf_sha256": "f931e50e1b76876c5ae0d9ac741e309cb8a048156001dda7cf7c0490daf62f8b",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2014-9월-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "27efe6ff65f0151ba29beefba8fbf2a169ca1954666263a4c67e5ca87d8661b2",
+      "source_pdf_sha256": "f931e50e1b76876c5ae0d9ac741e309cb8a048156001dda7cf7c0490daf62f8b",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2014-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c34f728e4bf4b49ba471a36ba5bec21af16e730fe27a4b57112c0e5d8ded50a9",
+      "source_pdf_sha256": "f931e50e1b76876c5ae0d9ac741e309cb8a048156001dda7cf7c0490daf62f8b",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2014-9월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0683c5834d792144d5b70192a651a4429db25709831f7b1143c22dc17d7141e5",
+      "source_pdf_sha256": "f931e50e1b76876c5ae0d9ac741e309cb8a048156001dda7cf7c0490daf62f8b",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2014-6월-생명과학Ⅰ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7b26ea21f9106691210e685427877711fe16925223e41d7a8c7ee148d5cde8f6",
+      "source_pdf_sha256": "eb23c1a9be4d220b821d015875544c0781847ba85f2378048d472127e9d0f1f1",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2014-6월-생명과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "aa49159e8bdafc8fbeb03cb54f79cb6cc5008ca7a9f21da4c647c79ed374937d",
+      "source_pdf_sha256": "eb23c1a9be4d220b821d015875544c0781847ba85f2378048d472127e9d0f1f1",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "비분리 단계에서 생식세포와 자손의 핵형 예측"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        }
+      ],
+      "note": "비분리가 일어난 단계 또는 분열 그림을 보고 만들어지는 생식세포와 자손의 핵형을 구한다. 부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다."
+    },
+    "2014-6월-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "327e5cd16ed6ef229ef2c169ba90ea66a1400a8d81787d17fdfb4b526cd77884",
+      "source_pdf_sha256": "eb23c1a9be4d220b821d015875544c0781847ba85f2378048d472127e9d0f1f1",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2014-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "89ee5bd014d2fd3ae995601c080ee0948a5836bfe4c789ef000c4289000882ea",
+      "source_pdf_sha256": "eb23c1a9be4d220b821d015875544c0781847ba85f2378048d472127e9d0f1f1",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2013-수능-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "cff9a378337665112d27cb004303b055316cf98e5e8bd45f2c590188f5ab5d93",
+      "source_pdf_sha256": "50447e4f8a27e48eb73944f9a59cedb69e1c05ad2eb29cde85d7b192731bc80a",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2013-수능-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e74b97b2211b1f2a0a745ef3db4aaa1dab6813b29d5787810c37d3d938a66502",
+      "source_pdf_sha256": "50447e4f8a27e48eb73944f9a59cedb69e1c05ad2eb29cde85d7b192731bc80a",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2013-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5501d7dc01ab49689a6991d491c829e0955103b86942ea9b02af112dbf019ff6",
+      "source_pdf_sha256": "50447e4f8a27e48eb73944f9a59cedb69e1c05ad2eb29cde85d7b192731bc80a",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기 · 표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2013-수능-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "08861f159609a572440cc9be6d9f72730d7f1c702f77c2e8c4dc7930e51596f8",
+      "source_pdf_sha256": "50447e4f8a27e48eb73944f9a59cedb69e1c05ad2eb29cde85d7b192731bc80a",
+      "links": [
+        {
+          "code": "[12유전03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "주요 생명공학 성과와 바뀐 연구 방법 연결"
+        }
+      ],
+      "note": "주요 기술과 그 기술을 이용해 처음 이루어진 성과 또는 역사적 활용 사례를 대응한다."
+    },
+    "2013-9월-생명과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "349c45f5eba3871425133b7ad427f824bea8c61ebab94a3b8076950aea1f0c46",
+      "source_pdf_sha256": "5ba668dfe40fecef628dbb6c1922a9837387cd0efb47a192e98618657a3c7916",
+      "links": [
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2013-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a633f3c000eec046f8e25585a58b1f1ee0add90b0d61cd73baa20072de027662",
+      "source_pdf_sha256": "5ba668dfe40fecef628dbb6c1922a9837387cd0efb47a192e98618657a3c7916",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2013-9월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f66df350e33a06ad0118f7a39a96b18a26683eb618a72a843783f1a0c0e73bfb",
+      "source_pdf_sha256": "5ba668dfe40fecef628dbb6c1922a9837387cd0efb47a192e98618657a3c7916",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기 · 자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다. 교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2013-6월-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "596efa58b387e8c3884314634f98f76bb1b6396a35a78fa71ff7bc894e349bfe",
+      "source_pdf_sha256": "7fb0a592d830fea8e8058a31e699194c34bc765fb71d0d6f0f4aec6de39d7fc7",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2013-6월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "11e29a5474d9a8af4a072d69da025c97a2d3814194dd76604793fc91db515c3c",
+      "source_pdf_sha256": "7fb0a592d830fea8e8058a31e699194c34bc765fb71d0d6f0f4aec6de39d7fc7",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2013-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6acb535ba13e4259cc67ebd1588b2d8d273122872dab2d7c2716de74ef9ecc33",
+      "source_pdf_sha256": "7fb0a592d830fea8e8058a31e699194c34bc765fb71d0d6f0f4aec6de39d7fc7",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2012-수능-생명과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c76e6c1cc34750c0d1cf3d02cca98ed9f997dbb9ec13d3f05a58bdebbd7d8470",
+      "source_pdf_sha256": "dab1ea2581ef8bd33ae91babc000c6b5526f4f53cf25f6533476e6598117fcdc",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2012-수능-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4a587cd119874ab4bf2bcb2730880fccf90c2455f49e83804e9517daa91b6ec8",
+      "source_pdf_sha256": "dab1ea2581ef8bd33ae91babc000c6b5526f4f53cf25f6533476e6598117fcdc",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2012-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "21f67817369b680e2ae7cdcc6be3c4b377c226d0897cc4bebea81743f931ca0d",
+      "source_pdf_sha256": "dab1ea2581ef8bd33ae91babc000c6b5526f4f53cf25f6533476e6598117fcdc",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2012-9월-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a5d0040811966b1e1d4f43d2a3cb8c0ce368e8f734d2e35e18de2c129b22ddb0",
+      "source_pdf_sha256": "e530adec2f73e8594164553dcebd0d95844be1b3ceac9ac22d9f43e9ca07cd2e",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2012-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5733f3303866ef5f337feca53e6aaab0417774728ad3195b261c02104ccd681f",
+      "source_pdf_sha256": "e530adec2f73e8594164553dcebd0d95844be1b3ceac9ac22d9f43e9ca07cd2e",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2012-9월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6036bde12ce0c21c02db6c170148e0f047fcd463d673968b3a724a472a74cc2c",
+      "source_pdf_sha256": "e530adec2f73e8594164553dcebd0d95844be1b3ceac9ac22d9f43e9ca07cd2e",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2012-6월-생명과학Ⅰ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "351827ca0efd150c12bd3dba93c0800a060b27144766467008900fb6f3994cdc",
+      "source_pdf_sha256": "9aaa90f42afce31179cbef14886ec887b46f04ba92b8ebabe05339c5c8f90894",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        },
+        {
+          "code": "[12유전01-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "여러 유전자의 효과를 합해 한 형질의 표현형 판단"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다. 여러 유전자 자리의 효과를 합해 한 형질의 표현형을 구하고, 같은 표현형을 만드는 조합을 판단한다. 염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2012-6월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7c12961ea39a49e8348cc60896ddeeced1682d98ab54464d9ec27e572c2785c7",
+      "source_pdf_sha256": "9aaa90f42afce31179cbef14886ec887b46f04ba92b8ebabe05339c5c8f90894",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2011-수능-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8c3821fc21ba450ddcebfd1ae762af768768f496996c4cc5c69665c6912f8a84",
+      "source_pdf_sha256": "5812caf0c2bda9912a90d33d39a24f482dd1de9350daeeed7640f52b63393b27",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론 · 핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다. 염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2011-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b1670df37d68120380cd2c7efc9164541be83f989b3151d896588f44f3697221",
+      "source_pdf_sha256": "5812caf0c2bda9912a90d33d39a24f482dd1de9350daeeed7640f52b63393b27",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2011-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "059ee4bd27b0ce4d111078da171684aca13149a2e42ea17e824a9281b57849d0",
+      "source_pdf_sha256": "5812caf0c2bda9912a90d33d39a24f482dd1de9350daeeed7640f52b63393b27",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2011-수능-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "9764dd16b2310639116b199bd0d01a1faaf11fafb63f041cf8a7e41bcc0260b8",
+      "source_pdf_sha256": "5812caf0c2bda9912a90d33d39a24f482dd1de9350daeeed7640f52b63393b27",
+      "links": [
+        {
+          "code": "[12유전03-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "주요 생명공학 성과와 바뀐 연구 방법 연결"
+        }
+      ],
+      "note": "주요 기술과 그 기술을 이용해 처음 이루어진 성과 또는 역사적 활용 사례를 대응한다."
+    },
+    "2011-9월-생명과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6484e6c1ba593608bfedb67676de606e9f7a8a2bc80075d856e46c0de5cff60b",
+      "source_pdf_sha256": "58e14d5c4079d7dd1225d715f90d825b5a5b697fa3e099f7542b5a53969dcac2",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2011-9월-생명과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1ef62f79bd6149cfde910cce10fa85b92452be7eea44d8ff8a19e668444b80d4",
+      "source_pdf_sha256": "58e14d5c4079d7dd1225d715f90d825b5a5b697fa3e099f7542b5a53969dcac2",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다."
+    },
+    "2011-9월-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "548f117edcd0a8e0bd5e008133df9933b7164817e7a4537efe558dafd161de28",
+      "source_pdf_sha256": "58e14d5c4079d7dd1225d715f90d825b5a5b697fa3e099f7542b5a53969dcac2",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2011-9월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1bf5b59356fea13d9238d69afe10ea9506b9f1a91e3d9328f85c615152deebbb",
+      "source_pdf_sha256": "58e14d5c4079d7dd1225d715f90d825b5a5b697fa3e099f7542b5a53969dcac2",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2011-9월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "65f7a97708a43f7d0019cd1b527069b61646aa44e6caf4ad8ecd195058181411",
+      "source_pdf_sha256": "58e14d5c4079d7dd1225d715f90d825b5a5b697fa3e099f7542b5a53969dcac2",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2011-6월-생명과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "028ecf47e651863de3dcfab4fb9b79617ca602c4fcb538f1ea6f99462e7c090e",
+      "source_pdf_sha256": "8eb5b663124a6f38e53d71a0ff81a1a4395524be7805cb51ad155c333c40c2b0",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2011-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "11c413a087eb2e8b8b3fde0f4c8e6574eca6da88a59f67d2b9cf410739267af8",
+      "source_pdf_sha256": "8eb5b663124a6f38e53d71a0ff81a1a4395524be7805cb51ad155c333c40c2b0",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2011-6월-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "246fc524b371301b62ca9b20315f0e95cb13439aeea172d742c6d73673db0f6e",
+      "source_pdf_sha256": "8eb5b663124a6f38e53d71a0ff81a1a4395524be7805cb51ad155c333c40c2b0",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2010-수능-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "07a2df2ec4ea633142b30b2cd290d23f80a354aa7f1ced2d8f4502be9421280e",
+      "source_pdf_sha256": "c1059aa4ebf689d327397ff8ae1d88bc9d1e25fa8b9e6a47c1a1d66b3ee4e2c0",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2010-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2a8cfe3f27524b9b08098d353b6b3c14f6453f604a0f098a88e5c738971a5ed6",
+      "source_pdf_sha256": "c1059aa4ebf689d327397ff8ae1d88bc9d1e25fa8b9e6a47c1a1d66b3ee4e2c0",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2010-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "f1722a9c2d31d4b0df2dfcb2dea6b36e0e680ae10b867d1749f427a48a2e449c",
+      "source_pdf_sha256": "c1059aa4ebf689d327397ff8ae1d88bc9d1e25fa8b9e6a47c1a1d66b3ee4e2c0",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2010-9월-생명과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "35199c8ce3ad2417e4eef1a38b5adf0e8fe3055a114a49bebdddae0813a1d882",
+      "source_pdf_sha256": "30d9c47da28450e56fe6a3b1109b8e6017d22283539442c4f5055eac04b2ae09",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2010-9월-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "afe6bfbea2479cb5722a5073d2569d7a70124347a1142899b3f084ac933bff86",
+      "source_pdf_sha256": "30d9c47da28450e56fe6a3b1109b8e6017d22283539442c4f5055eac04b2ae09",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2010-9월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0f584f79acce417e6bb3917a186f9bc27672df75b459bdf95991d37957615b62",
+      "source_pdf_sha256": "30d9c47da28450e56fe6a3b1109b8e6017d22283539442c4f5055eac04b2ae09",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "비분리 단계에서 생식세포와 자손의 핵형 예측"
+        },
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        }
+      ],
+      "note": "비분리가 일어난 단계 또는 분열 그림을 보고 만들어지는 생식세포와 자손의 핵형을 구한다. 부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다."
+    },
+    "2010-6월-생명과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "62c672b56a58203de095bdee28432768eba50408f4928d6023d2d7af76f5413c",
+      "source_pdf_sha256": "4e4e5fd6c5d8d94fa4666ca079c1478b1f99f1e3650de9222cf3998011e0a087",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2010-6월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ccc989472aa1ac1106c5a129f11cbca88beae55adb9294d98b2f58a7425352f5",
+      "source_pdf_sha256": "4e4e5fd6c5d8d94fa4666ca079c1478b1f99f1e3650de9222cf3998011e0a087",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2010-6월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "255b83f0b631218cc0e198d561c015a8b40b37837850eab27dd561651dec907d",
+      "source_pdf_sha256": "4e4e5fd6c5d8d94fa4666ca079c1478b1f99f1e3650de9222cf3998011e0a087",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기 · 가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2009-수능-생명과학Ⅰ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "899f5adaf5d1fa6e3e7d23e5ff4746b9b691d7f6a3f37c10ea3f7abf61acae99",
+      "source_pdf_sha256": "f156b9900c27d1ce110f65a4e5889073c0ecf6ebb5d750b7e130431f88ce0fad",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2009-수능-생명과학Ⅰ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "921423a9b8c89b4b4eefe6319e0d2cc5c59f43477d82c0b21bae695882aeb094",
+      "source_pdf_sha256": "f156b9900c27d1ce110f65a4e5889073c0ecf6ebb5d750b7e130431f88ce0fad",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2009-수능-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "557d3da2b2b4b71fce44349d3fe400b9a4c054e23891fd1eda844a0cdf9f2ebc",
+      "source_pdf_sha256": "f156b9900c27d1ce110f65a4e5889073c0ecf6ebb5d750b7e130431f88ce0fad",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2009-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2ae6abc423745906b73ae2d9bc5605f663e63cb9948756c87bfe575fb2234e77",
+      "source_pdf_sha256": "f156b9900c27d1ce110f65a4e5889073c0ecf6ebb5d750b7e130431f88ce0fad",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2009-9월-생명과학Ⅰ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "ef53d46eb368fb3169878b88b8e23fffba9716922fe1a48789ea80636045af4a",
+      "source_pdf_sha256": "183747fcb8b953dee91f2b9a9cd519fa96697700ec1cc7dec45a23dc22b6b3d0",
+      "links": [
+        {
+          "code": "[12유전03-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전자 변형 형질에서 사람과 생태계에 미치는 영향 판단"
+        }
+      ],
+      "note": "형질이 달라진 작물의 효과가 관찰된 집단을 실험 결과로 판단한다."
+    },
+    "2009-9월-생명과학Ⅰ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "77fe80882f485ff4de4531d18f87c25a1750edbd28a6be7b7be9afbdfcd22e56",
+      "source_pdf_sha256": "183747fcb8b953dee91f2b9a9cd519fa96697700ec1cc7dec45a23dc22b6b3d0",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2009-9월-생명과학Ⅰ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d202d9b4cd42ea8231b0712224fe0d94a1191657037564d2a2f4d4efc6fae769",
+      "source_pdf_sha256": "183747fcb8b953dee91f2b9a9cd519fa96697700ec1cc7dec45a23dc22b6b3d0",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2009-9월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "1f87615c92d7babd6447172f570102365c092abdfcf403cf665c693efddd5315",
+      "source_pdf_sha256": "183747fcb8b953dee91f2b9a9cd519fa96697700ec1cc7dec45a23dc22b6b3d0",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다."
+    },
+    "2009-6월-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "294ff453b42dc799783249a4ec321eaa523d59395ad87f7746bba7ef6bfc7739",
+      "source_pdf_sha256": "aea9e92541882b2e9f9e699a1aa7481d8a8d82f6e97a27879c576b933a46c46a",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "염색체 수 이상에서 비분리 단계와 부모의 기원 추론"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 정상 분리와 다른 결과를 보고 비분리가 일어난 분열 단계 또는 부모 쪽을 추론한다."
+    },
+    "2009-6월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7938d0a0ac04dfc6dbb1ab28df7cf12dac6c17779a3a85d43bd298bbb130bbfd",
+      "source_pdf_sha256": "aea9e92541882b2e9f9e699a1aa7481d8a8d82f6e97a27879c576b933a46c46a",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2009-6월-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "9c8d506a37539df9b8a8c09f3097b326c3d04ca80ed49c20b9cd422b4f9047ec",
+      "source_pdf_sha256": "aea9e92541882b2e9f9e699a1aa7481d8a8d82f6e97a27879c576b933a46c46a",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        }
+      ],
+      "note": "염색체 수와 구조 또는 개별 유전자의 변화 중 이상이 발생한 수준을 자료에서 찾아 원인과 연결한다."
+    },
+    "2009-6월-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "eff46c3f286a4dc597a5ba3230ca8ab307b670a483818a9cdd24c551dd621271",
+      "source_pdf_sha256": "aea9e92541882b2e9f9e699a1aa7481d8a8d82f6e97a27879c576b933a46c46a",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "핵형·유전 자료로 염색체와 유전자 이상 구분"
+        },
+        {
+          "code": "[12유전03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "치료 목적에서 항체·줄기세포·편집의 역할 판단"
+        }
+      ],
+      "note": "겸형 적혈구 빈혈증의 원인은 개별 유전자의 이상이다. 정상 기능을 회복하는 유전자 수준의 치료 원리를 묻는다."
+    },
+    "2009-6월-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b37c572c8587618e1c14efd4278aaffee806108f9acdf2e6be8f6afcbba77f23",
+      "source_pdf_sha256": "aea9e92541882b2e9f9e699a1aa7481d8a8d82f6e97a27879c576b933a46c46a",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2008-수능-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8dc63e2dc76a67ddc71c518d4ad0358d60e12d5d4070d7a671517b5a44cba10a",
+      "source_pdf_sha256": "43021c2cecb051237a01ea1a42f031ab0d2864dab38a352c7f81c471ab37fc4f",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2008-수능-생명과학Ⅰ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "8a8ca3177aaa32022b59acff3d4900f2cd36fcc7ec5a32977637483ad05e37e8",
+      "source_pdf_sha256": "43021c2cecb051237a01ea1a42f031ab0d2864dab38a352c7f81c471ab37fc4f",
+      "links": [
+        {
+          "code": "[12유전03-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "치료 목적에서 항체·줄기세포·편집의 역할 판단"
+        }
+      ],
+      "note": "암세포 항원에 결합하는 항체의 특이성을 이용해 항암제를 표적에 전달하는 치료 원리를 판단한다."
+    },
+    "2008-수능-생명과학Ⅰ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "426640716dd7bd28f864a067ed2d8c6ee01a9c14e0665ce86a4343ec1592e58a",
+      "source_pdf_sha256": "43021c2cecb051237a01ea1a42f031ab0d2864dab38a352c7f81c471ab37fc4f",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "가계도에서 모순이 없는 유전 방식과 유전자형 찾기 · 배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모·자녀 사례를 함께 써서 우열 관계 또는 유전자형과 맞지 않는 가정을 지운다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2008-수능-생명과학Ⅰ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "14cce968a21f0e49e53b1645a468a0796f3daeaac7ac7e83b4eb652bf55a2414",
+      "source_pdf_sha256": "43021c2cecb051237a01ea1a42f031ab0d2864dab38a352c7f81c471ab37fc4f",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "비분리 단계에서 생식세포와 자손의 핵형 예측"
+        }
+      ],
+      "note": "비분리가 일어난 단계 또는 분열 그림을 보고 만들어지는 생식세포와 자손의 핵형을 구한다."
+    },
+    "2008-9월-생명과학Ⅰ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "4c2115685b52fe04e9a5bc0078e95c37e0104c02c422bface3ab9f9efeb759a4",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "부모와 자손의 전달 경로로 상염색체·성염색체 유전 판별"
+        },
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "부모의 성과 자손의 유전자 보유 여부에서 전달 가능한 염색체를 가려낸다. 생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2008-9월-생명과학Ⅰ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "4c2115685b52fe04e9a5bc0078e95c37e0104c02c422bface3ab9f9efeb759a4",
+      "links": [
+        {
+          "code": "[12유전01-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "비분리 단계에서 생식세포와 자손의 핵형 예측"
+        }
+      ],
+      "note": "비분리가 일어난 단계 또는 분열 그림을 보고 만들어지는 생식세포와 자손의 핵형을 구한다."
+    },
+    "2008-9월-생명과학Ⅰ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "4c2115685b52fe04e9a5bc0078e95c37e0104c02c422bface3ab9f9efeb759a4",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2027-수능-생명과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "eca78cf86f5312f01e3fb540fa163cda9b05ed4c492109d6a0f97dd8bd1338f5",
+      "source_pdf_sha256": "b5a8be5c2f96f6f8a915389304805d60b9a2d10af40576a0cf0b2acd85ded899",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        },
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다. 주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다."
+    },
+    "2027-수능-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fe5dd4db4236dd34a48971baa201ff81fd900e35889203d3021523194f92fca9",
+      "source_pdf_sha256": "b5a8be5c2f96f6f8a915389304805d60b9a2d10af40576a0cf0b2acd85ded899",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2017-수능-생명과학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "14992cf1daf1ef06cc2a2d45da86aba8905214a76362a8880a228c9770226365",
+      "source_pdf_sha256": "522a9dd454fb50f664d96784638c10ee82612910c1052f78ea0aeff86f2f9a1b",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2017-수능-생명과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "7ebe781c6096214975b16b933e31186128da68404d595fe74d96c68d3386ffdc",
+      "source_pdf_sha256": "522a9dd454fb50f664d96784638c10ee82612910c1052f78ea0aeff86f2f9a1b",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        },
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "RNA 가공 전후를 비교해 번역되는 구간 찾기"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다. 가공에서 제거되는 RNA 구간과 남는 구간을 비교하고 성숙한 mRNA의 코돈에서 번역되는 구간을 찾는다."
+    },
+    "2017-9월-생명과학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "44ff24da6b4aeea87522f2dab1a7e86bd838e809ec837017890fedef777bb300",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2017-9월-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "44ff24da6b4aeea87522f2dab1a7e86bd838e809ec837017890fedef777bb300",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2017-9월-생명과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "44ff24da6b4aeea87522f2dab1a7e86bd838e809ec837017890fedef777bb300",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2017-9월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "44ff24da6b4aeea87522f2dab1a7e86bd838e809ec837017890fedef777bb300",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        },
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다. 같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2017-9월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "44ff24da6b4aeea87522f2dab1a7e86bd838e809ec837017890fedef777bb300",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "진행 중인 번역에서 개시와 폴리펩타이드 신장 구분"
+        }
+      ],
+      "note": "번역을 시작할 때 필요한 요소와 시작된 번역이 계속 길어지는 과정에 필요한 요소를 구분한다."
+    },
+    "2017-6월-생명과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7cabcbbd4f3217044784ed70b80554fde55c93097c78b19dd6a36c916786155c",
+      "source_pdf_sha256": "b00642b2227fdf11b4cfa0de3c77a2e818aec378feda9822a3bff35e400a5c31",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2017-6월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d0bdea3e016f7bc38e0aeb9757322343b94502736bca1dfb8775a7cfdca74f09",
+      "source_pdf_sha256": "b00642b2227fdf11b4cfa0de3c77a2e818aec378feda9822a3bff35e400a5c31",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2017-6월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "8c4c51aaeefcc78bf529c1cc803ff0e0253e5536e35ffeef99d6fb14a46c598a",
+      "source_pdf_sha256": "b00642b2227fdf11b4cfa0de3c77a2e818aec378feda9822a3bff35e400a5c31",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2016-수능-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7158b709cd9620ed3c8b8c1a404b14f267e75177e0268fb709119d13419d1f03",
+      "source_pdf_sha256": "1835cd731e8c4b045b6a0b3a04333e3cfed76dda2437aedfce4d11da468da37a",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2016-수능-생명과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "12df791b5eae0f3b209cb00924da4c7e3d53184665ee56a5515efeada67df5eb",
+      "source_pdf_sha256": "1835cd731e8c4b045b6a0b3a04333e3cfed76dda2437aedfce4d11da468da37a",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2016-수능-생명과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5676d624c94379b4ec5797685406557f9c0b23944fdad2db81a32ba27af59ccf",
+      "source_pdf_sha256": "1835cd731e8c4b045b6a0b3a04333e3cfed76dda2437aedfce4d11da468da37a",
+      "links": [
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2016-수능-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d143b2f9b9ce059a6d1bb4c18bbb045b8f92514e4bf1696661da590d9fb54ea1",
+      "source_pdf_sha256": "1835cd731e8c4b045b6a0b3a04333e3cfed76dda2437aedfce4d11da468da37a",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2016-9월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0bc68b6bf463d7edfc6e30b5a7d757598ea94bf4ce89bcfab26d61ee0f9e0377",
+      "source_pdf_sha256": "8e1892512071d840c254c1356d09a3a256b1a98e17cd2bd1b5a1d2d5bc6d9a43",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2016-9월-생명과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "83aebfed824c96a784a2766e782246927891f139ebb230bc6fa651e976faff9f",
+      "source_pdf_sha256": "8e1892512071d840c254c1356d09a3a256b1a98e17cd2bd1b5a1d2d5bc6d9a43",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        },
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다. 같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2016-9월-생명과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b3bace23615fca2671541b382351c14d4a2b1bcd226b523acd4cfdf18d47ba3b",
+      "source_pdf_sha256": "8e1892512071d840c254c1356d09a3a256b1a98e17cd2bd1b5a1d2d5bc6d9a43",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2016-9월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "006ea3718a4ac1442183e0adf11d77517a8483bacf9c0c97fcb74e788fbc577a",
+      "source_pdf_sha256": "8e1892512071d840c254c1356d09a3a256b1a98e17cd2bd1b5a1d2d5bc6d9a43",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반복 염기 서열과 번역 산물로 코돈 추론"
+        }
+      ],
+      "note": "반복되는 mRNA에서 읽기 시작한 위치에 따라 가능한 코돈을 구하고, 번역 결과와 대조해 코돈의 의미를 찾는다."
+    },
+    "2016-6월-생명과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6198bdcf7a146bfa8213e56c4aa9a8d9d62fcd923487a4f66231a474fe694eae",
+      "source_pdf_sha256": "681d226706d8820dcfcacd32f61b10365077e1b2a223d984c1dc801cc2e54e88",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2016-6월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "0608f1b3a7c0a6381b7fe15940fd52e3c991dce6798b5870ac7c3ba0bb9319d1",
+      "source_pdf_sha256": "681d226706d8820dcfcacd32f61b10365077e1b2a223d984c1dc801cc2e54e88",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        },
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        }
+      ],
+      "note": "주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다. 주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다."
+    },
+    "2016-6월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "a5af3af46356ddd41de1e80a029f295d1d211c79b4f691391845551ccd878c3b",
+      "source_pdf_sha256": "681d226706d8820dcfcacd32f61b10365077e1b2a223d984c1dc801cc2e54e88",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2016-6월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2a8c8bf69a4a5ef57f041d3fc0b52ce3760bcd54975dd127d2723d48f4b1f7fb",
+      "source_pdf_sha256": "681d226706d8820dcfcacd32f61b10365077e1b2a223d984c1dc801cc2e54e88",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2016-6월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e58b050b242fbae297c40a9fb03257c503cdb9d25c9b6a535a5ab33718c739d5",
+      "source_pdf_sha256": "681d226706d8820dcfcacd32f61b10365077e1b2a223d984c1dc801cc2e54e88",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2015-수능-생명과학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "bac1fa7a3eeeb0605fc8879479da311689e9afae0ef1554ef3d0f4222ed1890e",
+      "source_pdf_sha256": "7bb95476cdd11fdf88aa630792ff7a6ef4b6c096e6d77aaabbf2fe3827a90913",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2015-수능-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "78541e71e134b944e53a6696101a3517f61c8b25093b05173ea0c21a704c0e49",
+      "source_pdf_sha256": "7bb95476cdd11fdf88aa630792ff7a6ef4b6c096e6d77aaabbf2fe3827a90913",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2015-수능-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "9917f44bc7866c20e50462f3238d048f0ce14e87c6c91bccc81fd743b2ee78bb",
+      "source_pdf_sha256": "7bb95476cdd11fdf88aa630792ff7a6ef4b6c096e6d77aaabbf2fe3827a90913",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        },
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다. 각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2015-수능-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "43f13ad3855ce36c084993cc240fd1806dd379fdc3d6b4f6fad4dff9d83446f4",
+      "source_pdf_sha256": "7bb95476cdd11fdf88aa630792ff7a6ef4b6c096e6d77aaabbf2fe3827a90913",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        },
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        }
+      ],
+      "note": "주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다. 주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다."
+    },
+    "2015-수능-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "3405c9e8a855a7b3bac82309a679e8b776f87f703325df9b7c548395c1767e9c",
+      "source_pdf_sha256": "7bb95476cdd11fdf88aa630792ff7a6ef4b6c096e6d77aaabbf2fe3827a90913",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2015-9월-생명과학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "81ee3bd882fcc47999fa4a2784859566a1894312c7d1003ff32839e01e6f5fbe",
+      "source_pdf_sha256": "6d2921cc54b1858617d6560447e5de4f6fc2528002c80f7888459810a10151b4",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2015-9월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5d1ef229d3abadd60e4d25d4061226bb6953afad724119e1d72cb22e63d8ed75",
+      "source_pdf_sha256": "6d2921cc54b1858617d6560447e5de4f6fc2528002c80f7888459810a10151b4",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2015-9월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "93a309eec9c71111066fc2c29f29d9fcf38c8b2980dffde2badddd11ffb088ec",
+      "source_pdf_sha256": "6d2921cc54b1858617d6560447e5de4f6fc2528002c80f7888459810a10151b4",
+      "links": [
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2015-6월-생명과학Ⅱ-04": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a4b7ee64f8be79a43e9c0f38317bf81e6d62f327e7001a41b245996e6fc1464e",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다."
+    },
+    "2015-6월-생명과학Ⅱ-05": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a4b7ee64f8be79a43e9c0f38317bf81e6d62f327e7001a41b245996e6fc1464e",
+      "links": [
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2015-6월-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "a4b7ee64f8be79a43e9c0f38317bf81e6d62f327e7001a41b245996e6fc1464e",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        }
+      ],
+      "note": "주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다."
+    },
+    "2014-수능-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "95811429ccf160267bb33e10a65cc3e8d3d6c1c781a4bd0d041d5a9a4ef94b66",
+      "source_pdf_sha256": "cf16a0889360f2080379d36f6163107244bb0c55970911fcc25b126c0fe7b715",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2014-수능-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "7a90d7510c3f380093cffac15e14b016f004f57068afc8b1679bbb7089899bc0",
+      "source_pdf_sha256": "cf16a0889360f2080379d36f6163107244bb0c55970911fcc25b126c0fe7b715",
+      "links": [
+        {
+          "code": "[12유전02-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "발현되는 유전자에서 분화할 세포와 조직 판단"
+        }
+      ],
+      "note": "같은 유전체를 가진 세포에서 어느 유전자가 발현되는지 비교해 세포·조직의 분화를 판단한다."
+    },
+    "2014-수능-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "37f7da4fe332d8559941eb26bba9157893a9a49588bf5bc7f9013665ba091be6",
+      "source_pdf_sha256": "cf16a0889360f2080379d36f6163107244bb0c55970911fcc25b126c0fe7b715",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2014-9월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "58f5e7e1fcad1eda970c7ecbd47c9d0ca7c8cca0466dd393dacf79bdecaf6774",
+      "source_pdf_sha256": "4b4da48ebd70e3d73e8b0bddcc1b0d0dbabbdcdf0420e391319a84d3de30d7c3",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        }
+      ],
+      "note": "주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다."
+    },
+    "2014-9월-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f2842ea9c1915971b5b52363fe6994d0bcf1dbced50403953b01c985a8f6acff",
+      "source_pdf_sha256": "4b4da48ebd70e3d73e8b0bddcc1b0d0dbabbdcdf0420e391319a84d3de30d7c3",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2014-9월-생명과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "52adc8761c299c478b094348cf112aa65dbecd3109d96796fade9a62cee74a3d",
+      "source_pdf_sha256": "4b4da48ebd70e3d73e8b0bddcc1b0d0dbabbdcdf0420e391319a84d3de30d7c3",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        },
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "RNA 가공 전후를 비교해 번역되는 구간 찾기"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다. 가공에서 제거되는 RNA 구간과 남는 구간을 비교하고 성숙한 mRNA의 코돈에서 번역되는 구간을 찾는다."
+    },
+    "2014-6월-생명과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "88d214d7896b53625e590798d95c758d8da09f27aee85668dd40c5331f8121c6",
+      "source_pdf_sha256": "1b6d282e268679751860889a09c955d33e2b2f989f57aa8741b5602ca25595b9",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2014-6월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "a77032637f396ab136d13e46c196ba34f9871214c351452cb77561c52ad1ef61",
+      "source_pdf_sha256": "1b6d282e268679751860889a09c955d33e2b2f989f57aa8741b5602ca25595b9",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "전사 인자에 따른 진핵 유전자의 발현 여부 비교"
+        },
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "RNA 가공 전후를 비교해 번역되는 구간 찾기"
+        }
+      ],
+      "note": "주어진 인자와 발현 결과를 대조해 전사가 촉진되는 조건과 원핵 조절과의 기초 차이를 비교한다. 가공에서 제거되는 RNA 구간과 남는 구간을 비교하고 성숙한 mRNA의 코돈에서 번역되는 구간을 찾는다."
+    },
+    "2014-6월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "453e1613877df1be5eef1bf2b167d39379e2ed43f04a77ff274c39236f841fb1",
+      "source_pdf_sha256": "1b6d282e268679751860889a09c955d33e2b2f989f57aa8741b5602ca25595b9",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2013-수능-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "c1fdd4e72cacb5b524ba6252053903456f6d6d5fe39b92583ed8dde15c515813",
+      "source_pdf_sha256": "e8fe146583d8686696cb82c8cd805cace06f7d120deaca1d166bd020dc70974b",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2013-수능-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4a7a7183d4ea3db562c3722cb2743f3b2d204e1004bc497530dbcaccc9633a9d",
+      "source_pdf_sha256": "e8fe146583d8686696cb82c8cd805cace06f7d120deaca1d166bd020dc70974b",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2013-9월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6f16f0884b2299fc0a74f063f3938e105542bd0471b3c2faebd2f86a687575e5",
+      "source_pdf_sha256": "a6298d6d179822c371b9498e4facb0e695507230502abf4315361e64ab713f0c",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2013-9월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "5491682109211e445aed1e85988750dc7ed26136b2653a879fa8d455fb1e5b40",
+      "source_pdf_sha256": "a6298d6d179822c371b9498e4facb0e695507230502abf4315361e64ab713f0c",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2013-6월-생명과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "79c3982ea1e4d65e7570a545efd99b52617f016da6ae44ae614084c5654efb02",
+      "source_pdf_sha256": "40f2ce8c736f4cd02413e937d89cfaeae273bbf8a81d63266158341c619849f5",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다."
+    },
+    "2013-6월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "563d30034383550208e575975f8170e45150f4bced2110cc66dd032f6f500a6c",
+      "source_pdf_sha256": "40f2ce8c736f4cd02413e937d89cfaeae273bbf8a81d63266158341c619849f5",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2013-6월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "df7311166320d4c8cad294d361512d68db4519e5093a2b3816635f298c2f8006",
+      "source_pdf_sha256": "40f2ce8c736f4cd02413e937d89cfaeae273bbf8a81d63266158341c619849f5",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2012-수능-생명과학Ⅱ-08": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "653186fbf927b3ee3cd90e14a302626c347b1a8d967487744863b4ffa716a1c4",
+      "source_pdf_sha256": "a58c5513893434d64e5471ef75acf74f56e7e5050140b72ba3422acb738b2fc0",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2012-수능-생명과학Ⅱ-12": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "6717be9bf2fb89a85ecfd6d96a8f9c914ccc5ea5c9ad023ed51910e5a03f5a9d",
+      "source_pdf_sha256": "a58c5513893434d64e5471ef75acf74f56e7e5050140b72ba3422acb738b2fc0",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2012-수능-생명과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "135be47e333de97b24d5b65f04f4b00cec52bce30df19d733ae4c937344cbfe8",
+      "source_pdf_sha256": "a58c5513893434d64e5471ef75acf74f56e7e5050140b72ba3422acb738b2fc0",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2012-9월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "d74f61fd79346b1ec85df50f047ee5d292f3f0ad4a6505241bbb0e72f0029e0e",
+      "source_pdf_sha256": "2df957c4c1cb99c59daefd63260c172313b0a45667a3dbb85aa0b211b7d1cdc1",
+      "links": [
+        {
+          "code": "[12유전03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생활·산업의 목적과 생명공학기술이 하는 일 연결"
+        },
+        {
+          "code": "[12유전03-04]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전자 변형 형질에서 사람과 생태계에 미치는 영향 판단"
+        }
+      ],
+      "note": "효소의 발현을 억제하면 토마토가 무르는 특성이 달라진다는 생명공학의 농업 활용을 판단한다."
+    },
+    "2012-9월-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "869012c8785c4fe122cdf062975ecc6e93af67c079d9baf0743c9e1f0720081d",
+      "source_pdf_sha256": "2df957c4c1cb99c59daefd63260c172313b0a45667a3dbb85aa0b211b7d1cdc1",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2012-9월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "45d73573ab9a5320a06dfd4f3bbdf47123587f6285bbecfe97a25ff8fc14fcec",
+      "source_pdf_sha256": "2df957c4c1cb99c59daefd63260c172313b0a45667a3dbb85aa0b211b7d1cdc1",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2012-6월-생명과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4417abffec9536d8cbfa75027c108ff679555bb392c8d72599fac4f1bb880be1",
+      "source_pdf_sha256": "ca1cf7d0d8137e0cc8015a4de3228cf8beb76691ee7eb28d13d8355761def151",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2012-6월-생명과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a9366e679bd318fa2acb4138f20d079f5f8e7fce60efdd65f53325c829655216",
+      "source_pdf_sha256": "ca1cf7d0d8137e0cc8015a4de3228cf8beb76691ee7eb28d13d8355761def151",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        }
+      ],
+      "note": "주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다."
+    },
+    "2011-수능-생명과학Ⅱ-06": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a61ec282da0b46b68bf324493a99c0aec4cc0c9bc63c40ae785b1d58b6ab5372",
+      "source_pdf_sha256": "73b7fb8b909afaa00204018ec33bfbd808f5bdf7e3d86163e7e1a24c209497d6",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2011-수능-생명과학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "89b3f81b1d6177e9a8316ace90c0266a635a89f97db17efa4d7d16006fe7fc53",
+      "source_pdf_sha256": "73b7fb8b909afaa00204018ec33bfbd808f5bdf7e3d86163e7e1a24c209497d6",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2011-수능-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "469dd3f4f1b73f6beab2b646cd2a054db4128d2f0f6d93864206054b94dedaf6",
+      "source_pdf_sha256": "73b7fb8b909afaa00204018ec33bfbd808f5bdf7e3d86163e7e1a24c209497d6",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "표현형과 자손 자료로 우열 관계·유전자형 찾기"
+        }
+      ],
+      "note": "표현형만으로 가능한 유전자형이 여럿일 때, 자손이나 대립유전자 자료를 대입해 후보를 좁힌다."
+    },
+    "2011-9월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "a7da2a83968c6bb0f91982eb10c472981aaee8b4d7c6464d06ebc0d0d74a8685",
+      "source_pdf_sha256": "6f201730c6df7db88ff392757a6cb489d5ae1c9bb4f2a171ae21cb02ee0341b6",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2011-6월-생명과학Ⅱ-09": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "2e8949233adc59a97c0a8040ef2c28fc0689613a10da525d92eabf44472c0e5a",
+      "source_pdf_sha256": "ab98e97caadce95cf3434dc20d7ad6639a453181f896e6c309403cd254693291",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2011-6월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d32bbe3e247592b44fad97668e2985c327a38fb679a1ff1a7b62a0b2c7512ad8",
+      "source_pdf_sha256": "ab98e97caadce95cf3434dc20d7ad6639a453181f896e6c309403cd254693291",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2010-수능-생명과학Ⅱ-16": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "fdebf9b24af6d33e18872bfc92bfe9feeae704bb0fdff5911fca428dd1343e0c",
+      "source_pdf_sha256": "1d9396f63be583721fdf637956c21e2948dd149a3a78b9fa724ef23e63ccb1a1",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2010-수능-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "bcd7e646170f1901e77eec27cbbe571ff0183b17abaf2d2aac12a536a4420e18",
+      "source_pdf_sha256": "1d9396f63be583721fdf637956c21e2948dd149a3a78b9fa724ef23e63ccb1a1",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2010-수능-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "9959617241439fc19bc9cf308bb5e2cc8c76823cfb12e6a246ec78f2644a1337",
+      "source_pdf_sha256": "1d9396f63be583721fdf637956c21e2948dd149a3a78b9fa724ef23e63ccb1a1",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "반복 염기 서열과 번역 산물로 코돈 추론"
+        }
+      ],
+      "note": "반복되는 mRNA에서 읽기 시작한 위치에 따라 가능한 코돈을 구하고, 번역 결과와 대조해 코돈의 의미를 찾는다."
+    },
+    "2010-9월-생명과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "e758257d67b034259eae01abce227d64e260d34577a1510642afc991501eb91c",
+      "source_pdf_sha256": "7afc5b6c8482dc12199ec5f2f28809d9462939e785671f53a524644be3a17b6f",
+      "links": [
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "진행 중인 번역에서 개시와 폴리펩타이드 신장 구분"
+        }
+      ],
+      "note": "번역을 시작할 때 필요한 요소와 시작된 번역이 계속 길어지는 과정에 필요한 요소를 구분한다."
+    },
+    "2010-9월-생명과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "4ef3128abba78f6656de327f69de899f9a66517c7485ed6c432b1eea648f7615",
+      "source_pdf_sha256": "7afc5b6c8482dc12199ec5f2f28809d9462939e785671f53a524644be3a17b6f",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "배우자 조합을 세어 자손의 표현형과 확률 구하기"
+        }
+      ],
+      "note": "생식세포 조합과 교배 조건으로 자손의 형질 개수 또는 확률을 구한다."
+    },
+    "2010-9월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "92866ffa3b22cf55b934783e86d3c1f0f7d25f185c415886179726c5ca263112",
+      "source_pdf_sha256": "7afc5b6c8482dc12199ec5f2f28809d9462939e785671f53a524644be3a17b6f",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2010-9월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f0cf68cb7ee3c2484d45f4bdc4bd07ebd6938e649bcb3076533e8a385fd90727",
+      "source_pdf_sha256": "7afc5b6c8482dc12199ec5f2f28809d9462939e785671f53a524644be3a17b6f",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2010-6월-생명과학Ⅱ-07": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ca067c051dbdbc2d60491ec32c195c4cb41e50a272666e5337c4a519a9c0441b",
+      "source_pdf_sha256": "82bfcb2ba9f99e6384b72074f0c42191ccf00be5106fc07bb8b24498965396f0",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다."
+    },
+    "2010-6월-생명과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "b14a69c21d3b7b73ca7572e8869c25baccd0ef36f361bf9348f1ec2e1d9c59ca",
+      "source_pdf_sha256": "82bfcb2ba9f99e6384b72074f0c42191ccf00be5106fc07bb8b24498965396f0",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "자손의 분리비로 연관된 대립유전자 조합 찾기"
+        }
+      ],
+      "note": "교배 결과로 나타난 분리비·개체 수를 비교해 부모의 같은 염색체에 놓인 대립유전자 조합을 역으로 찾는다."
+    },
+    "2010-6월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "382d506078aec66197e689092dacf5915b3d85c64bc58b1983fcc8dffb05eade",
+      "source_pdf_sha256": "82bfcb2ba9f99e6384b72074f0c42191ccf00be5106fc07bb8b24498965396f0",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2009-9월-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "6a53abea5ca75cd9350d8137828cc2d05ae9f9be6d60050254e6944d7d752edc",
+      "source_pdf_sha256": "35b4d851307f4575c38e315b71a752a91c9fc66a1009e9e859895bd9f3ebecfa",
+      "links": [
+        {
+          "code": "[12유전03-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "생활·산업의 목적과 생명공학기술이 하는 일 연결"
+        }
+      ],
+      "note": "유용한 단백질인 인슐린을 생산한 실제 활용을 전혀 다른 기술의 활용 사례와 구별한다."
+    },
+    "2009-9월-생명과학Ⅱ-17": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "dfe358bb112002a9cb02979357c8b60590dc6d8360d2dc04490d1b00a9603eeb",
+      "source_pdf_sha256": "35b4d851307f4575c38e315b71a752a91c9fc66a1009e9e859895bd9f3ebecfa",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "복제 방식별 DNA 띠를 예측해 가설 판별"
+        }
+      ],
+      "note": "복제 가설마다 예상되는 DNA 분포를 관측 결과와 비교해 지지되거나 기각되는 가설을 구분한다."
+    },
+    "2009-9월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "d00d285fb0f66fc65efcef05e02c9183d04aeb308184932780831bc0842d6982",
+      "source_pdf_sha256": "35b4d851307f4575c38e315b71a752a91c9fc66a1009e9e859895bd9f3ebecfa",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2009-9월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f74b6adbb739a68d2cd23a0124e0b103cbd9b693750fb27dd019129eb4c82bfb",
+      "source_pdf_sha256": "35b4d851307f4575c38e315b71a752a91c9fc66a1009e9e859895bd9f3ebecfa",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2009-6월-생명과학Ⅱ-10": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "f0cffebd94692f48c0cd12980c16623d9b35cec12bdfc8e78bf015caaf37b01f",
+      "source_pdf_sha256": "fdd846d73473530be36f097b1f9cd94c8a469d874845f58b10e64cde82cfc237",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "실험 결과로 유전물질의 증거 판단"
+        }
+      ],
+      "note": "대조 조건과 결과에서 DNA가 유전 정보를 전달한다는 결론에 필요한 증거를 찾는다."
+    },
+    "2009-6월-생명과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "196624e4065929bbe84edefcf05deddeeb11e083041986b98e71e8f562a46c82",
+      "source_pdf_sha256": "fdd846d73473530be36f097b1f9cd94c8a469d874845f58b10e64cde82cfc237",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    },
+    "2009-6월-생명과학Ⅱ-19": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "8f2c79928e37cd1218f2dbcd2710940be84bd9bd6636812d9504761066cc3740",
+      "source_pdf_sha256": "fdd846d73473530be36f097b1f9cd94c8a469d874845f58b10e64cde82cfc237",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        },
+        {
+          "code": "[12유전02-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "DNA·RNA·폴리펩타이드의 전환 단계 대응"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다. 주형, 산물과 해당 장소를 보고 전사와 번역의 각 구성 요소를 대응시킨다."
+    },
+    "2009-6월-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "f1c5319a2986fabec3b8a7d06e6d041e4ca80288212d8ce182bca6ee6a5ca138",
+      "source_pdf_sha256": "fdd846d73473530be36f097b1f9cd94c8a469d874845f58b10e64cde82cfc237",
+      "links": [
+        {
+          "code": "[12유전01-05]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "상보적 염기쌍과 결합 관계에서 DNA 구조 판단"
+        }
+      ],
+      "note": "상보적 염기쌍·역평행 관계·기본 구조를 적용해 DNA 모형을 읽거나 염기와 결합의 개수를 구한다."
+    },
+    "2008-수능-생명과학Ⅱ-03": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "53428ff32f62f4b49e69e444738a27e543cbdad35451b861adc07e54e85c46ab",
+      "source_pdf_sha256": "4b3e7235b71d282ad5ee452f64a951d0144649e27420d605355ce9cd70a21b4a",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2008-수능-생명과학Ⅱ-11": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": true,
+      "source_text_sha256": "ac94558056bc854270b00da073e5246a0900f6d0ac122f3bff74d9f5734fff9e",
+      "source_pdf_sha256": "4b3e7235b71d282ad5ee452f64a951d0144649e27420d605355ce9cd70a21b4a",
+      "links": [
+        {
+          "code": "[12유전01-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "색소 합성 경로로 유전자형과 표현형 연결"
+        }
+      ],
+      "note": "유전자형에 따라 어떤 색소가 만들어지거나 발현되는지 반응 순서와 비교해 표현형을 판단한다."
+    },
+    "2008-수능-생명과학Ⅱ-20": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": true,
+      "source_text_sha256": "ba26204a502007e5dba247774b0645f881ced6b7915c6c1182f823913e68cbce",
+      "source_pdf_sha256": "4b3e7235b71d282ad5ee452f64a951d0144649e27420d605355ce9cd70a21b4a",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "유전 부호 표로 코돈과 아미노산 대응"
+        }
+      ],
+      "note": "가닥의 방향과 전사 결과를 확인하고 부호 표의 세 염기 단위로 아미노산을 결정한다."
+    },
+    "2008-9월-생명과학Ⅱ-14": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": true,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "f5566ffc55f59d304e609e0100eb9805c598a0c54b47e227a74c1129e93a013b",
+      "links": [
+        {
+          "code": "[12유전01-07]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "남아 있는 기존 DNA 가닥을 세대별로 추적"
+        }
+      ],
+      "note": "각 이중 가닥에서 이전 가닥과 새 가닥의 조합을 세대 순서에 따라 추적한다."
+    },
+    "2008-9월-생명과학Ⅱ-15": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "f5566ffc55f59d304e609e0100eb9805c598a0c54b47e227a74c1129e93a013b",
+      "links": [
+        {
+          "code": "[12유전02-03]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "젖당과 억제 단백질의 조건으로 전사 여부 판단"
+        }
+      ],
+      "note": "주어진 배지 조건과 조절 요소의 기능으로 젖당 오페론의 전사 여부 또는 관찰된 결과를 판단한다."
+    },
+    "2008-9월-생명과학Ⅱ-18": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "f5566ffc55f59d304e609e0100eb9805c598a0c54b47e227a74c1129e93a013b",
+      "links": [
+        {
+          "code": "[12유전02-02]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "아미노산 차이에서 읽는 틀과 염기 변화 역추론"
+        }
+      ],
+      "note": "돌연변이 전후의 산물을 비교해 읽는 틀과 주형 가닥 또는 염기 변화의 후보를 좁힌다."
+    },
+    "2008-6월-생명과학Ⅱ-13": {
+      "status": "reviewed",
+      "reviewed_by": "ai",
+      "review_queue": "none",
+      "reviewed_at": "2026-11-28",
+      "visual_reviewed": false,
+      "source_text_available": false,
+      "source_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_pdf_sha256": "9a6d5fb59d73252f2946876b0e9a931904704e92912f9c5582718c4f2d7add83",
+      "links": [
+        {
+          "code": "[12유전01-01]",
+          "role": "primary",
+          "fit": "direct",
+          "reason": "감수 분열 자료에서 대립유전자 위치와 분리 추적"
+        }
+      ],
+      "note": "여러 세포의 대립유전자 보유 여부와 DNA 상대량을 이용해 어느 염색체에 있었는지와 분리 방향을 판단한다."
+    }
+  }
+}
